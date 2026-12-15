@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Barbed Devil",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/barbed-devil.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Barbed Devil.md",
+    "size": 1,
+    "id": "token-583ac8cd-70ce-4d46-adcd-dfa794da4342",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/barbed-devil-bebaf420.webp"
+  }
+}

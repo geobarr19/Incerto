@@ -1,0 +1,16 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - type.containsAny("item", "tool", "Trinket", "Weapon", "Pouch", "Potion", "spellcasting focus", "clothing", "writing", "Light/Consumable", "Artisan’s Tools", "Camping", "Utility", "Light", "Container", "Ammunition", "Heavy Armor", "Shield", "Simple Melle Weapon", "Adventuring Gear", "Misc")
+    order:
+      - file.name
+      - Cost
+      - type
+      - Description
+    sort:
+      - property: file.name
+        direction: DESC
+      - property: Description
+        direction: ASC

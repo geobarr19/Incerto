@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Minotaur Skeleton",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "undead"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/minotaur-skeleton.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Minotaur Skeleton.md",
+    "size": 1.5,
+    "id": "token-dfbe6bde-3997-4f9a-979e-56c3827281b5",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/minotaur-skeleton-55fd8ebe.webp"
+  }
+}

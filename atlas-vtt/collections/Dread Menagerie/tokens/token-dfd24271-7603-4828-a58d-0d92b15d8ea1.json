@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Bandit",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/bandit.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Bandit.md",
+    "size": 1,
+    "id": "token-dfd24271-7603-4828-a58d-0d92b15d8ea1",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/bandit-d84c09cb.webp"
+  }
+}

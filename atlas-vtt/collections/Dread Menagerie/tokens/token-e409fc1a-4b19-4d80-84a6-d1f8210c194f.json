@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Pirate Captain",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/pirate-captain.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Pirate Captain.md",
+    "size": 1,
+    "id": "token-e409fc1a-4b19-4d80-84a6-d1f8210c194f",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/pirate-captain-b85d224d.webp"
+  }
+}

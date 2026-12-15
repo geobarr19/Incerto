@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-cockatrice",
+    "name": "Cockatrice",
+    "imagePath": "atlas-vtt/assets/Cockatrice_1793904621428_fsdm36.webp",
+    "collection": "Default",
+    "tags": [
+      "Monsters"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Cockatrice.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Cockatrice_1793904621428_fsdm36-5ab5acb5.webp"
+  }
+}

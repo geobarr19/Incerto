@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Hippopotamus",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/hippopotamus.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Hippopotamus.md",
+    "size": 1.5,
+    "id": "token-92d638d4-f124-4ce4-9166-47a4cb1be5ad",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/hippopotamus-aa54bb22.webp"
+  }
+}

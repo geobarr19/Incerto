@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "sound-w1m95t6w3e",
+  "name": "Scary Forest",
+  "tags": [
+    "Forest"
+  ],
+  "createdAt": 1793906909309,
+  "modifiedAt": 1795340258319,
+  "audioPath": "atlas-vtt/sounds/ambience/Scary Forest.opus",
+  "audioSize": 21906946,
+  "kind": "ambience"
+}

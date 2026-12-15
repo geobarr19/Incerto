@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Goblin Warrior",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fey"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/goblin-warrior.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Goblin Warrior.md",
+    "size": 1,
+    "id": "token-cfdb2c2b-a781-4e7a-9b07-96e6db6f0a38",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/goblin-warrior-2453eb61.webp"
+  }
+}

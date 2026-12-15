@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Cult Fanatic",
+    "imagePath": "atlas-vtt/assets/Cult_Fanatic_1793202460877_9fsnip.webp",
+    "size": 1,
+    "statblockPath": "Enemies & Hazards/Cult Fanatic.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Cult_Fanatic_1793202460877_9fsnip-f33f75b8.webp",
+    "id": "token-1793202460886-2z88z0",
+    "createdAt": 1793202460886,
+    "modifiedAt": 1793617660805
+  }
+}

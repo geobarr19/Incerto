@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Piranha",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/piranha.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Piranha.md",
+    "size": 1,
+    "id": "token-b1dce2ed-ead2-46cb-80b0-626252a04d69",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/piranha-3a8bb70a.webp"
+  }
+}

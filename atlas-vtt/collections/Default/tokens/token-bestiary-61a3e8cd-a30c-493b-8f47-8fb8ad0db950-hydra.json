@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-hydra",
+    "name": "Hydra",
+    "imagePath": "atlas-vtt/assets/Hydra_1793904621669_it615n.webp",
+    "collection": "Default",
+    "tags": [
+      "Monsters"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Hydra.md",
+    "size": 2,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Hydra_1793904621669_it615n-f7bc3b96.webp"
+  }
+}

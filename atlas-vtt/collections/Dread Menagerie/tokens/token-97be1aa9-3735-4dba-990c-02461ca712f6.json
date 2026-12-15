@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Hezrou",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/hezrou.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Hezrou.md",
+    "size": 1.5,
+    "id": "token-97be1aa9-3735-4dba-990c-02461ca712f6",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/hezrou-02783624.webp"
+  }
+}

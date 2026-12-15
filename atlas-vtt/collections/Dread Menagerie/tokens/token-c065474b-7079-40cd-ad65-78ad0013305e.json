@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "White Dragon Wyrmling",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "dragon"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/white-dragon-wyrmling.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/White Dragon Wyrmling.md",
+    "size": 1,
+    "id": "token-c065474b-7079-40cd-ad65-78ad0013305e",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/white-dragon-wyrmling-9e87b7d6.webp"
+  }
+}

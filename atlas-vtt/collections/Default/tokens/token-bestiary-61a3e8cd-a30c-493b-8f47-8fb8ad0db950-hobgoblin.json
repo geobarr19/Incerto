@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-hobgoblin",
+    "name": "Hobgoblin",
+    "imagePath": "atlas-vtt/assets/Hobgoblin_1793904621651_0aqa5n.webp",
+    "collection": "Default",
+    "tags": [
+      "Goblinkin"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Hobgoblin Warrior.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Hobgoblin_1793904621651_0aqa5n-ee7d8af0.webp"
+  }
+}

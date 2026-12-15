@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Dryad",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fey"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/dryad.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Dryad.md",
+    "size": 1,
+    "id": "token-7271ba82-2c44-4015-b653-c830ae228ffd",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/dryad-cbc6f973.webp"
+  }
+}

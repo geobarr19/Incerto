@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Sphinx of Wonder",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "celestial"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/sphinx-of-wonder.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Sphinx of Wonder.md",
+    "size": 1,
+    "id": "token-7421add8-565e-4af5-84ec-645ab26a7b8b",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/sphinx-of-wonder-f59f6461.webp"
+  }
+}

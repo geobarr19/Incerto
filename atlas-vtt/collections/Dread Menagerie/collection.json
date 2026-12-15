@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "author": "suspicious_turnip_47",
+  "description": "This collection contains all 336 Dungeons & Dragons 5.5e SRD creature statblocks, complete with illustrated tokens. All statblocks use the native Atlas format, and the statblock template for the 5e SRD is included. No separate statblock import, conversion, or Fantasy Statblocks plugin is required. The original token artwork and collection cover are dedicated to the public domain under CC0 1.0 Universal; no attribution is required for the artwork. SRD rules text is licensed under CC BY 4.0.",
+  "tags": {
+    "tokens:aberration": {
+      "id": "aberration",
+      "name": "Aberration",
+      "group": "tokens"
+    },
+    "tokens:beast": {
+      "id": "beast",
+      "name": "Beast",
+      "group": "tokens"
+    },
+    "tokens:celestial": {
+      "id": "celestial",
+      "name": "Celestial",
+      "group": "tokens"
+    },
+    "tokens:construct": {
+      "id": "construct",
+      "name": "Construct",
+      "group": "tokens"
+    },
+    "tokens:dragon": {
+      "id": "dragon",
+      "name": "Dragon",
+      "group": "tokens"
+    },
+    "tokens:elemental": {
+      "id": "elemental",
+      "name": "Elemental",
+      "group": "tokens"
+    },
+    "tokens:fey": {
+      "id": "fey",
+      "name": "Fey",
+      "group": "tokens"
+    },
+    "tokens:fiend": {
+      "id": "fiend",
+      "name": "Fiend",
+      "group": "tokens"
+    },
+    "tokens:giant": {
+      "id": "giant",
+      "name": "Giant",
+      "group": "tokens"
+    },
+    "tokens:humanoid": {
+      "id": "humanoid",
+      "name": "Humanoid",
+      "group": "tokens"
+    },
+    "tokens:monstrosity": {
+      "id": "monstrosity",
+      "name": "Monstrosity",
+      "group": "tokens"
+    },
+    "tokens:ooze": {
+      "id": "ooze",
+      "name": "Ooze",
+      "group": "tokens"
+    },
+    "tokens:plant": {
+      "id": "plant",
+      "name": "Plant",
+      "group": "tokens"
+    },
+    "tokens:undead": {
+      "id": "undead",
+      "name": "Undead",
+      "group": "tokens"
+    }
+  },
+  "settings": {
+    "conditions": [],
+    "resources": [
+      {
+        "key": "hp",
+        "name": "HP",
+        "field": "hp",
+        "direction": "drains",
+        "color": "#22c55e",
+        "defeatedWhenSpent": true,
+        "visibleToPlayers": false
+      }
+    ]
+  },
+  "uid": "9f31702b-c203-49aa-ae89-34aa834856d4",
+  "publisherId": "a93ed2cc-e19a-4d1a-a331-e4f6592d5a03",
+  "version": 1,
+  "createdAt": 1795887518721,
+  "modifiedAt": 1795887518721,
+  "releasedAt": 1792185002927,
+  "coverPath": "atlas-vtt/collections/Dread Menagerie/cover.webp"
+}

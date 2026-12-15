@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Wolf",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/wolf.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Wolf.md",
+    "size": 1,
+    "id": "token-ebb16162-3328-486a-a98d-301e9df6f8f1",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/wolf-4c6da3f5.webp"
+  }
+}

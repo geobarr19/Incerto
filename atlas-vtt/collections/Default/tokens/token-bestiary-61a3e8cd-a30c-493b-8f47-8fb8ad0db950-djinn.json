@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-djinn",
+    "name": "Djinn",
+    "imagePath": "atlas-vtt/assets/Djinn_1793904621455_1zq8hq.webp",
+    "collection": "Default",
+    "tags": [
+      "Elementals"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Djinni.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Djinn_1793904621455_1zq8hq-8d418350.webp"
+  }
+}

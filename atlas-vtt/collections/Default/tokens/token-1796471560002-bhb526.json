@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Moss kitten",
+    "imagePath": "atlas-vtt/assets/Moss_kitten_1796471559987_kunjfi.webp",
+    "size": 0.75,
+    "statblockPath": "05 NPCs/Moss Kitten.md",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Moss_kitten_1796471559987_kunjfi-5d1223bd.webp",
+    "id": "token-1796471560002-bhb526",
+    "createdAt": 1796471560002,
+    "modifiedAt": 1796471560002
+  }
+}

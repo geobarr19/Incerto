@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Young Black Dragon",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "dragon"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/young-black-dragon.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Young Black Dragon.md",
+    "size": 1.5,
+    "id": "token-b0fdb41e-edcd-437a-a527-a1c3fc363454",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/young-black-dragon-c00aca6b.webp"
+  }
+}

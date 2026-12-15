@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Killer Whale",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/killer-whale.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Killer Whale.md",
+    "size": 2,
+    "id": "token-4139a3b3-09f2-49f3-8a1f-1eca45af6c5a",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/killer-whale-620075dc.webp"
+  }
+}

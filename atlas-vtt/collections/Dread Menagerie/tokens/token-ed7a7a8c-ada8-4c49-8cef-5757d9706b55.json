@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Bearded Devil",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/bearded-devil.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Bearded Devil.md",
+    "size": 1,
+    "id": "token-ed7a7a8c-ada8-4c49-8cef-5757d9706b55",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/bearded-devil-eab603f7.webp"
+  }
+}

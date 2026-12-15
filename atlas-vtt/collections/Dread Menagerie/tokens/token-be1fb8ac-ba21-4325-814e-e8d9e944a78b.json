@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Ogre",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "giant"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/ogre.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Ogre.md",
+    "size": 1.5,
+    "id": "token-be1fb8ac-ba21-4325-814e-e8d9e944a78b",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/ogre-e72e80c8.webp"
+  }
+}

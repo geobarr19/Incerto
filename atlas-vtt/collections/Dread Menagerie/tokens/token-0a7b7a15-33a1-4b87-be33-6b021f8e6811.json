@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Crocodile",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/crocodile.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Crocodile.md",
+    "size": 1.5,
+    "id": "token-0a7b7a15-33a1-4b87-be33-6b021f8e6811",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/crocodile-67e5561b.webp"
+  }
+}

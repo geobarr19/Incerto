@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Animated Armor",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "construct"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/animated-armor.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Animated Armor.md",
+    "size": 1,
+    "id": "token-299a8d52-29c1-4950-a6e9-b4814c9a8b23",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/animated-armor-abe3405c.webp"
+  }
+}

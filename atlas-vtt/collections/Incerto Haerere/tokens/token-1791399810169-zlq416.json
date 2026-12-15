@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Herberus",
+    "imagePath": "atlas-vtt/assets/Herberus_1791399810162_4nxgdj.webp",
+    "size": 1.5,
+    "statblockPath": "Enemies & Hazards/Herberus.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Herberus_1791399810162_4nxgdj-8f33385c.webp",
+    "id": "token-1791399810169-zlq416",
+    "createdAt": 1791399810169,
+    "modifiedAt": 1791399837472
+  }
+}

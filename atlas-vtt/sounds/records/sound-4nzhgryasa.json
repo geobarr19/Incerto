@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "sound-4nzhgryasa",
+  "name": "Small Clock Ticking Fast Sound Effect",
+  "tags": [
+    "Sound Effect"
+  ],
+  "createdAt": 1794431156659,
+  "modifiedAt": 1794574973397,
+  "audioPath": "atlas-vtt/sounds/ambience/Small Clock Ticking Fast Sound Effect.opus",
+  "audioSize": 595993,
+  "kind": "ambience",
+  "trimDb": 1
+}

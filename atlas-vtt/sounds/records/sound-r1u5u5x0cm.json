@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "sound-r1u5u5x0cm",
+  "name": "Answer from the dark",
+  "tags": [
+    "Sound Effect"
+  ],
+  "createdAt": 1794574938950,
+  "modifiedAt": 1794574938950,
+  "audioPath": "atlas-vtt/sounds/ambience/Answer from the dark.opus",
+  "audioSize": 108295,
+  "kind": "ambience"
+}

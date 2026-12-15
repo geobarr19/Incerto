@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Salamander",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "elemental"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/salamander.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Salamander.md",
+    "size": 1.5,
+    "id": "token-1f20a884-9c35-4c00-860a-8ce26e933328",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/salamander-44069c45.webp"
+  }
+}

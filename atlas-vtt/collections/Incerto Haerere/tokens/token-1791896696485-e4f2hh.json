@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Banshee",
+    "imagePath": "atlas-vtt/assets/Banshee_1791896696469_smy2by.webp",
+    "size": 1,
+    "statblockPath": "Enemies & Hazards/Banshee.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Banshee_1791896696469_smy2by-5663ff6b.webp",
+    "id": "token-1791896696485-e4f2hh",
+    "createdAt": 1791896696485,
+    "modifiedAt": 1791896696485
+  }
+}

@@ -1,0 +1,28 @@
+filters:
+  and:
+    - file.folder == "Items/Armors/Armor"
+    - file.ext == "md"
+properties:
+  Category:
+    displayName: Category
+  Properties:
+    displayName: Properties
+  Value:
+    displayName: Value
+  Weight:
+    displayName: Weight
+  Name:
+    displayName: Name
+views:
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - Category
+      - Properties
+      - Value
+      - Weight
+      - Name
+    sort:
+      - property: Category
+        direction: ASC

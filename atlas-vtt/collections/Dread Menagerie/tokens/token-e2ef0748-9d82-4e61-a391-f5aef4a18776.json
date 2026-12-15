@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Otyugh",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "aberration"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/otyugh.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Otyugh.md",
+    "size": 1.5,
+    "id": "token-e2ef0748-9d82-4e61-a391-f5aef4a18776",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/otyugh-dbaad08f.webp"
+  }
+}

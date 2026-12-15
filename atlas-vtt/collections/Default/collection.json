@@ -1,0 +1,109 @@
+{
+  "format": 1,
+  "uid": "61a3e8cd-a30c-493b-8f47-8fb8ad0db950",
+  "version": 1,
+  "description": "Default collection",
+  "tags": {
+    "tokens:class": {
+      "id": "class",
+      "name": "Class",
+      "group": "tokens"
+    },
+    "tokens:people": {
+      "id": "people",
+      "name": "People",
+      "group": "tokens"
+    },
+    "tokens:elementals": {
+      "id": "elementals",
+      "name": "Elementals",
+      "group": "tokens"
+    },
+    "tokens:monsters": {
+      "id": "monsters",
+      "name": "Monsters",
+      "group": "tokens"
+    },
+    "tokens:undead": {
+      "id": "undead",
+      "name": "Undead",
+      "group": "tokens"
+    },
+    "tokens:beasts": {
+      "id": "beasts",
+      "name": "Beasts",
+      "group": "tokens"
+    },
+    "tokens:dragons": {
+      "id": "dragons",
+      "name": "Dragons",
+      "group": "tokens"
+    },
+    "tokens:oozes": {
+      "id": "oozes",
+      "name": "Oozes",
+      "group": "tokens"
+    },
+    "tokens:fey": {
+      "id": "fey",
+      "name": "Fey",
+      "group": "tokens"
+    },
+    "tokens:constructs": {
+      "id": "constructs",
+      "name": "Constructs",
+      "group": "tokens"
+    },
+    "tokens:goblinkin": {
+      "id": "goblinkin",
+      "name": "Goblinkin",
+      "group": "tokens"
+    },
+    "tokens:vermin": {
+      "id": "vermin",
+      "name": "Vermin",
+      "group": "tokens"
+    },
+    "tokens:celestials": {
+      "id": "celestials",
+      "name": "Celestials",
+      "group": "tokens"
+    },
+    "tokens:plants": {
+      "id": "plants",
+      "name": "Plants",
+      "group": "tokens"
+    },
+    "tokens:giants": {
+      "id": "giants",
+      "name": "Giants",
+      "group": "tokens"
+    },
+    "tokens:aberrations": {
+      "id": "aberrations",
+      "name": "Aberrations",
+      "group": "tokens"
+    },
+    "tokens:fiends": {
+      "id": "fiends",
+      "name": "Fiends",
+      "group": "tokens"
+    }
+  },
+  "settings": {
+    "conditions": [],
+    "resources": [
+      {
+        "key": "hp",
+        "name": "HP",
+        "field": "hp",
+        "direction": "drains",
+        "color": "#22c55e",
+        "defeatedWhenSpent": true,
+        "visibleToPlayers": false
+      }
+    ]
+  },
+  "createdAt": 1791055071643,
+  "modifiedAt": 1791055072089
+}

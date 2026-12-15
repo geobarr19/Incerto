@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Guard",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/guard.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Guard.md",
+    "size": 1,
+    "id": "token-9b7612a1-0c1c-4a39-92bb-c13ac2b28f40",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/guard-d61f513c.webp"
+  }
+}

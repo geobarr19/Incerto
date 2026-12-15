@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-roc",
+    "name": "Roc",
+    "imagePath": "atlas-vtt/assets/Roc_1793904621806_te3w5a.webp",
+    "collection": "Default",
+    "tags": [
+      "Monsters"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Roc.md",
+    "size": 2.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Roc_1793904621806_te3w5a-5f020573.webp"
+  }
+}

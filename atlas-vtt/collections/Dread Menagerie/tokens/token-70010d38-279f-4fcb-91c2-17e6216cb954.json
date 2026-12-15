@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Grick",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "aberration"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/grick.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Grick.md",
+    "size": 1,
+    "id": "token-70010d38-279f-4fcb-91c2-17e6216cb954",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/grick-292b30b9.webp"
+  }
+}

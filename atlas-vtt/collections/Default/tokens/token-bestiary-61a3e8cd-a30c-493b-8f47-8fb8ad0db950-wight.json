@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-wight",
+    "name": "Wight",
+    "imagePath": "atlas-vtt/assets/Wight_1793904622034_d0bitb.webp",
+    "collection": "Default",
+    "tags": [
+      "Undead"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Wight.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Wight_1793904622034_d0bitb-129a9c64.webp"
+  }
+}

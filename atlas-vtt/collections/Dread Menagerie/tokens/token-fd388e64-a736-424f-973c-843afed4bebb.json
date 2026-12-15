@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Crab",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/crab.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Crab.md",
+    "size": 1,
+    "id": "token-fd388e64-a736-424f-973c-843afed4bebb",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/crab-3bb91977.webp"
+  }
+}

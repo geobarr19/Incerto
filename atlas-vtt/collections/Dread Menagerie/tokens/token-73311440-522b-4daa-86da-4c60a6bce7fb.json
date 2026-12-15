@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Lich",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "undead"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/lich.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Lich.md",
+    "size": 1,
+    "id": "token-73311440-522b-4daa-86da-4c60a6bce7fb",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/lich-7018f769.webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Gelatinous Cube",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "ooze"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/gelatinous-cube.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Gelatinous Cube.md",
+    "size": 1.5,
+    "id": "token-63a60d17-ce70-4f41-ae80-61071b944b5d",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/gelatinous-cube-b2129712.webp"
+  }
+}

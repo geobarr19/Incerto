@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Kobold Warrior",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "dragon"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/kobold-warrior.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Kobold Warrior.md",
+    "size": 1,
+    "id": "token-8547bb40-66c8-4907-9f3b-59da89472e42",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/kobold-warrior-27c5810f.webp"
+  }
+}

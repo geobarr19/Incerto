@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Tough",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/tough.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Tough.md",
+    "size": 1,
+    "id": "token-563ca9b8-df34-425e-bd66-0fdbc847a6f8",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/tough-c1b3f64a.webp"
+  }
+}

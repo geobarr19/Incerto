@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Ogre Zombie",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "undead"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/ogre-zombie.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Ogre Zombie.md",
+    "size": 1.5,
+    "id": "token-160ffb48-3b2d-42aa-82c9-2a0a1e8233e0",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/ogre-zombie-0a588d73.webp"
+  }
+}

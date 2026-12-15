@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Merrow",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/merrow.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Merrow.md",
+    "size": 1.5,
+    "id": "token-54668857-69bc-46d3-bdf6-8368f6841a89",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/merrow-9722ae4d.webp"
+  }
+}

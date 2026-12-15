@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Hobgoblin Captain",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fey"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/hobgoblin-captain.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Hobgoblin Captain.md",
+    "size": 1,
+    "id": "token-e0f67e3a-2f04-4d8c-acee-5211d64777fc",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/hobgoblin-captain-83433d72.webp"
+  }
+}

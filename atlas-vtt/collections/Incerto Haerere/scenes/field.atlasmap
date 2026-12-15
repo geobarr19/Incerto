@@ -1,0 +1,771 @@
+{
+  "state": {
+    "schema": "atlas-vtt",
+    "version": 4,
+    "mapPath": "atlas-vtt/collections/Incerto Haerere/scenes/field.atlasmap",
+    "background": "atlas-vtt/assets/field_1791212636675_3grwry.webp",
+    "grid": {
+      "enabled": true,
+      "visible": true,
+      "snapToGrid": false,
+      "type": "square",
+      "size": 32.71,
+      "offsetX": 27.37,
+      "offsetY": 16.64,
+      "opacity": 0.2,
+      "lineType": "dashed",
+      "lineWidth": 1,
+      "unitType": "feet",
+      "unitDistance": 5,
+      "measurementType": "units",
+      "color": "#000000"
+    },
+    "objects": {
+      "tokens": {
+        "tok_1791460019060_mmyyywvm9": {
+          "x": 390.9835132656185,
+          "y": 442.20950441675325,
+          "imagePath": "atlas-vtt/assets/Sequoia_1791394162755_13gkb5.webp",
+          "kind": "character",
+          "size": 1,
+          "showRing": true,
+          "id": "tok_1791460019060_mmyyywvm9",
+          "instanceNumber": 1,
+          "layer": 35,
+          "light": {
+            "bright": 15,
+            "dim": 45,
+            "color": "#ffc46b",
+            "intensity": 1,
+            "animation": "none",
+            "sourceRadius": 1,
+            "kind": "lantern",
+            "preset": "dnd5e-lamp"
+          },
+          "statblockPath": "Characters/Sequoia.md",
+          "name": "Sequoia",
+          "hp": {
+            "current": 20,
+            "max": 20
+          },
+          "statblockResources": {
+            "ac": {
+              "current": 12,
+              "max": 12
+            }
+          }
+        },
+        "tok_1791460032092_kr5gnv2h2": {
+          "x": 75.74936668200367,
+          "y": 474.30888882336234,
+          "imagePath": "atlas-vtt/assets/Satyr_1791217157190_ptlvy7.webp",
+          "kind": "character",
+          "name": "Satyr",
+          "size": 1,
+          "showRing": true,
+          "statblockPath": "Enemies & Hazards/Satyr.md",
+          "difficulty": "CR 1/2",
+          "id": "tok_1791460032092_kr5gnv2h2",
+          "instanceNumber": 1,
+          "layer": 24,
+          "hp": {
+            "current": 23,
+            "max": 31
+          },
+          "stress": {
+            "current": 0,
+            "max": 8
+          },
+          "maxStress": 8,
+          "statblockResources": {
+            "ac": {
+              "current": 14,
+              "max": 14
+            }
+          }
+        },
+        "tok_1791460063431_expjk9z2o": {
+          "x": 212.02068555282196,
+          "y": 509.35928020074414,
+          "imagePath": "atlas-vtt/assets/Quickling_1791217157184_60nbpo.webp",
+          "kind": "character",
+          "name": "Quickling",
+          "size": 1,
+          "showRing": true,
+          "statblockPath": "Enemies & Hazards/quickling.md",
+          "difficulty": "CR 1",
+          "id": "tok_1791460063431_expjk9z2o",
+          "instanceNumber": 1,
+          "layer": 27,
+          "isHidden": false,
+          "hp": {
+            "current": 0,
+            "max": 10
+          },
+          "statblockResources": {
+            "pp": {
+              "current": 15,
+              "max": 15
+            },
+            "passive-investigation": {
+              "current": 10,
+              "max": 10
+            },
+            "ac": {
+              "current": 16,
+              "max": 16
+            },
+            "passive-insight": {
+              "current": 11,
+              "max": 11
+            }
+          }
+        },
+        "tok_1791460063431_bwyd5eu2y": {
+          "x": 109.7984375,
+          "y": 351.823125,
+          "imagePath": "atlas-vtt/assets/Quickling_1791217157184_60nbpo.webp",
+          "kind": "character",
+          "name": "Quickling",
+          "size": 1,
+          "showRing": true,
+          "statblockPath": "Enemies & Hazards/quickling.md",
+          "difficulty": "CR 1",
+          "id": "tok_1791460063431_bwyd5eu2y",
+          "instanceNumber": 2,
+          "layer": 31,
+          "isHidden": false,
+          "hp": {
+            "current": 0,
+            "max": 10
+          },
+          "statblockResources": {
+            "pp": {
+              "current": 15,
+              "max": 15
+            },
+            "passive-investigation": {
+              "current": 10,
+              "max": 10
+            },
+            "ac": {
+              "current": 16,
+              "max": 16
+            },
+            "passive-insight": {
+              "current": 11,
+              "max": 11
+            }
+          }
+        },
+        "tok_1791460063431_c2hwsufn5": {
+          "x": 207.275,
+          "y": 294.675,
+          "imagePath": "atlas-vtt/assets/Quickling_1791217157184_60nbpo.webp",
+          "kind": "character",
+          "name": "Quickling",
+          "size": 1,
+          "showRing": true,
+          "statblockPath": "Enemies & Hazards/quickling.md",
+          "difficulty": "CR 1",
+          "id": "tok_1791460063431_c2hwsufn5",
+          "instanceNumber": 3,
+          "layer": 15,
+          "isHidden": false,
+          "hp": {
+            "current": 0,
+            "max": 10
+          },
+          "statblockResources": {
+            "pp": {
+              "current": 15,
+              "max": 15
+            },
+            "passive-investigation": {
+              "current": 10,
+              "max": 10
+            },
+            "ac": {
+              "current": 16,
+              "max": 16
+            },
+            "passive-insight": {
+              "current": 11,
+              "max": 11
+            }
+          }
+        },
+        "tok_1792318880402_tve9f6j5q": {
+          "x": 305.40500000000003,
+          "y": 425.515,
+          "imagePath": "atlas-vtt/assets/Sequoia_1791394162755_13gkb5.webp",
+          "kind": "character",
+          "assetId": "token-1791394162760-lp92ui",
+          "size": 1,
+          "showRing": true,
+          "vision": {
+            "enabled": true
+          },
+          "id": "tok_1792318880402_tve9f6j5q",
+          "instanceNumber": 2,
+          "layer": 34,
+          "statblockPath": "Characters/Sequoia.md",
+          "name": "Sequoia",
+          "hp": {
+            "current": 20,
+            "max": 20
+          },
+          "statblockResources": {
+            "ac": {
+              "current": 12,
+              "max": 12
+            }
+          }
+        }
+      },
+      "fog": {
+        "fog_1791213740464_3i2uyecfg": {
+          "id": "fog_1791213740464_3i2uyecfg",
+          "kind": "fog",
+          "timestamp": 1791213740464,
+          "type": "brush",
+          "points": [
+            {
+              "x": 249.54723808092945,
+              "y": 294.6463341346154
+            },
+            {
+              "x": 249.8937800480769,
+              "y": 294.6463341346154
+            },
+            {
+              "x": 251.7978140024038,
+              "y": 294.6463341346154
+            },
+            {
+              "x": 258.1484875801282,
+              "y": 294.6463341346154
+            },
+            {
+              "x": 268.1787359775641,
+              "y": 294.6463341346154
+            },
+            {
+              "x": 278.7969376001603,
+              "y": 295.3822490985577
+            },
+            {
+              "x": 293.18426983173083,
+              "y": 298.3025465745192
+            },
+            {
+              "x": 307.9804437099359,
+              "y": 301.7290289463141
+            },
+            {
+              "x": 322.9440479767628,
+              "y": 305.1009990985577
+            },
+            {
+              "x": 338.417730869391,
+              "y": 308.25492037259613
+            },
+            {
+              "x": 352.27940955528845,
+              "y": 311.0622996794872
+            },
+            {
+              "x": 367.426019130609,
+              "y": 314.2279021434295
+            },
+            {
+              "x": 380.91389973958337,
+              "y": 316.9535131209936
+            },
+            {
+              "x": 391.30237129407055,
+              "y": 319.0405523838141
+            },
+            {
+              "x": 398.95744441105774,
+              "y": 320.32937700320514
+            },
+            {
+              "x": 403.98424979967956,
+              "y": 321.2560847355769
+            },
+            {
+              "x": 406.64756109775647,
+              "y": 321.9413812099359
+            },
+            {
+              "x": 407.8740860376603,
+              "y": 322.29181690705127
+            },
+            {
+              "x": 408.45425180288464,
+              "y": 322.33464793669873
+            },
+            {
+              "x": 408.61389473157055,
+              "y": 321.84793169070514
+            },
+            {
+              "x": 407.93249198717956,
+              "y": 321.00688601762823
+            }
+          ],
+          "brushRadius": 200,
+          "isErasing": true
+        }
+      },
+      "pins": {},
+      "texts": {},
+      "drawings": {},
+      "walls": {},
+      "lights": {},
+      "audios": {}
+    },
+    "camera": {
+      "x": 0,
+      "y": 0,
+      "scale": 1
+    },
+    "widgetValues": {},
+    "widgetSettings": {
+      "widgets": {},
+      "globalVisible": true,
+      "position": "top",
+      "scale": 1
+    },
+    "dmNotePath": null,
+    "tokenSettings": {
+      "showNameplates": false,
+      "hiddenResources": [
+        "stress"
+      ],
+      "showInstanceBadges": true,
+      "tokenRingSize": 1,
+      "showHPBars": true,
+      "showStressBars": false
+    },
+    "initiative": {
+      "entries": [],
+      "currentIndex": -1,
+      "round": 0,
+      "isActive": false,
+      "config": {
+        "autoSort": true
+      }
+    },
+    "initiativeTrackerOpen": true,
+    "diceLog": [
+      {
+        "id": "roll_1794068203297_m8dwtwavq",
+        "timestamp": 1794068203297,
+        "formula": "2d20",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 9,
+            "max": 20
+          },
+          {
+            "die": "d20",
+            "value": 9,
+            "max": 20
+          }
+        ],
+        "modifiers": 0,
+        "total": 18,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "toolbar",
+          "tokenId": "tok_1791460019060_mm0qvq9ur",
+          "tokenName": "Marcus Aurelius Macimus"
+        }
+      },
+      {
+        "id": "roll_1794049668269_78yv9ugbr",
+        "timestamp": 1794049668269,
+        "formula": "1d8+2",
+        "rolls": [
+          {
+            "die": "d8",
+            "value": 8,
+            "max": 8
+          }
+        ],
+        "modifiers": 2,
+        "total": 10,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "toolbar",
+          "tokenId": "tok_1791460019061_6p5i3zsh1",
+          "tokenName": "Atilla the Bloodborn"
+        }
+      },
+      {
+        "id": "roll_1794047541954_m562evdgj",
+        "timestamp": 1794047541954,
+        "formula": "1d12",
+        "rolls": [
+          {
+            "die": "d12",
+            "value": 2,
+            "max": 12
+          }
+        ],
+        "modifiers": 0,
+        "total": 2,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "statblock",
+          "statblockPath": "Characters/Team 1/Sequoia.md",
+          "tokenName": "sequoia",
+          "abilityName": "Poison Spray"
+        }
+      },
+      {
+        "id": "roll_1792318841998_32ztj530r",
+        "timestamp": 1792318841998,
+        "formula": "1d20+4",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 6,
+            "max": 20
+          }
+        ],
+        "modifiers": 4,
+        "total": 10,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "statblock",
+          "tokenId": "tok_1791460019061_6p5i3zsh1",
+          "statblockPath": "Characters/Team 1/Atilla the Bloodborn.md",
+          "tokenName": "Atilla the Bloodborn",
+          "tokenImagePath": "atlas-vtt/assets/Atilla_the_Bloodborn_1791399810112_hkr0lc.webp",
+          "abilityName": "Longsword"
+        }
+      },
+      {
+        "id": "roll_1792318838565_lxwlvqrce",
+        "timestamp": 1792318838565,
+        "formula": "1d20+2",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 5,
+            "max": 20,
+            "dropped": true
+          },
+          {
+            "die": "d20",
+            "value": 19,
+            "max": 20
+          }
+        ],
+        "modifiers": 2,
+        "total": 21,
+        "crit": null,
+        "player": "Player",
+        "advantage": "advantage",
+        "source": {
+          "type": "statblock",
+          "tokenId": "tok_1791460019061_6p5i3zsh1",
+          "statblockPath": "Characters/Team 1/Atilla the Bloodborn.md",
+          "tokenName": "Atilla the Bloodborn",
+          "tokenImagePath": "atlas-vtt/assets/Atilla_the_Bloodborn_1791399810112_hkr0lc.webp"
+        }
+      },
+      {
+        "id": "roll_1792318835699_h58thslar",
+        "timestamp": 1792318835699,
+        "formula": "1d20+2",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 19,
+            "max": 20
+          }
+        ],
+        "modifiers": 2,
+        "total": 21,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "statblock",
+          "tokenId": "tok_1791460019061_6p5i3zsh1",
+          "statblockPath": "Characters/Team 1/Atilla the Bloodborn.md",
+          "tokenName": "Atilla the Bloodborn",
+          "tokenImagePath": "atlas-vtt/assets/Atilla_the_Bloodborn_1791399810112_hkr0lc.webp"
+        }
+      },
+      {
+        "id": "roll_1792318831817_25f456oqd",
+        "timestamp": 1792318831817,
+        "formula": "3d10",
+        "rolls": [
+          {
+            "die": "d10",
+            "value": 5,
+            "max": 10
+          },
+          {
+            "die": "d10",
+            "value": 10,
+            "max": 10
+          },
+          {
+            "die": "d10",
+            "value": 7,
+            "max": 10
+          }
+        ],
+        "modifiers": 0,
+        "total": 22,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "statblock",
+          "tokenId": "tok_1791460019061_6p5i3zsh1",
+          "statblockPath": "Characters/Team 1/Atilla the Bloodborn.md",
+          "tokenName": "Atilla the Bloodborn",
+          "tokenImagePath": "atlas-vtt/assets/Atilla_the_Bloodborn_1791399810112_hkr0lc.webp",
+          "abilityName": "HP"
+        }
+      },
+      {
+        "id": "roll_1792318802916_kuhq1lfsj",
+        "timestamp": 1792318802916,
+        "formula": "1d12 + 3",
+        "rolls": [
+          {
+            "die": "d12",
+            "value": 4,
+            "max": 12
+          }
+        ],
+        "modifiers": 3,
+        "total": 7,
+        "crit": null,
+        "player": "Player"
+      },
+      {
+        "id": "roll_1791482497343_4mohtdhpn",
+        "timestamp": 1791482497343,
+        "formula": "1d20 + 1",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 3,
+            "max": 20
+          }
+        ],
+        "modifiers": 1,
+        "total": 4,
+        "crit": null,
+        "player": "Player"
+      },
+      {
+        "id": "roll_1791482489843_jdp8pfg6r",
+        "timestamp": 1791482489843,
+        "formula": "1d20 + 1",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 9,
+            "max": 20
+          }
+        ],
+        "modifiers": 1,
+        "total": 10,
+        "crit": null,
+        "player": "Player"
+      },
+      {
+        "id": "roll_1791482138492_vd79zp6b1",
+        "timestamp": 1791482138492,
+        "formula": "1d20 + 6",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 18,
+            "max": 20
+          }
+        ],
+        "modifiers": 6,
+        "total": 24,
+        "crit": null,
+        "player": "Player"
+      },
+      {
+        "id": "roll_1791481683143_4ikduig7y",
+        "timestamp": 1791481683143,
+        "formula": "1d6 + 2",
+        "rolls": [
+          {
+            "die": "d6",
+            "value": 3,
+            "max": 6
+          }
+        ],
+        "modifiers": 2,
+        "total": 5,
+        "crit": null,
+        "player": "Player"
+      },
+      {
+        "id": "roll_1791481649474_xth152wg9",
+        "timestamp": 1791481649474,
+        "formula": "1d6 + 2",
+        "rolls": [
+          {
+            "die": "d6",
+            "value": 5,
+            "max": 6
+          }
+        ],
+        "modifiers": 2,
+        "total": 7,
+        "crit": null,
+        "player": "Player"
+      },
+      {
+        "id": "roll_1791481603610_ye8115vy9",
+        "timestamp": 1791481603610,
+        "formula": "1d20 + 8",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 3,
+            "max": 20
+          }
+        ],
+        "modifiers": 8,
+        "total": 11,
+        "crit": null,
+        "player": "Player"
+      },
+      {
+        "id": "roll_1791481591676_o7fslb8r1",
+        "timestamp": 1791481591676,
+        "formula": "1d20 + 8",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 1,
+            "max": 20
+          }
+        ],
+        "modifiers": 8,
+        "total": 9,
+        "crit": "low",
+        "player": "Player"
+      },
+      {
+        "id": "roll_1791481582024_2hf1ez75u",
+        "timestamp": 1791481582024,
+        "formula": "1d20 + 8",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 18,
+            "max": 20
+          }
+        ],
+        "modifiers": 8,
+        "total": 26,
+        "crit": null,
+        "player": "Player"
+      },
+      {
+        "id": "roll_1791481560992_mbme9mltu",
+        "timestamp": 1791481560992,
+        "formula": "3d20 + 8",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 14,
+            "max": 20
+          },
+          {
+            "die": "d20",
+            "value": 2,
+            "max": 20
+          },
+          {
+            "die": "d20",
+            "value": 10,
+            "max": 20
+          }
+        ],
+        "modifiers": 8,
+        "total": 34,
+        "crit": null,
+        "player": "Player"
+      },
+      {
+        "id": "roll_1791481335027_h6qc9o4xx",
+        "timestamp": 1791481335027,
+        "formula": "1d20 + 3",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 14,
+            "max": 20
+          }
+        ],
+        "modifiers": 3,
+        "total": 17,
+        "crit": null,
+        "player": "Player"
+      }
+    ],
+    "pinnedNotePreviews": {},
+    "lootRoller": {
+      "open": false,
+      "disabledViews": [],
+      "excludedRarities": [],
+      "count": 1,
+      "pane": "results",
+      "lastRoll": {
+        "id": "f639b998-ea2f-4577-b26e-5f3254912060",
+        "rolledAt": 1792318810849,
+        "mapName": "field",
+        "draws": [
+          {
+            "name": "Epic Herb Pouch",
+            "source": [
+              "Loot1",
+              "View"
+            ],
+            "rarity": "Epic",
+            "type": "Pouch",
+            "properties": [],
+            "id": "8e76270a-1d26-44ec-8ac4-55b7e4d7f898",
+            "notePath": "The Goat - Tepest/Loot/Epic Herb Pouch.md",
+            "price": "0.01 GP",
+            "tone": "epic"
+          }
+        ]
+      }
+    },
+    "lighting": {
+      "enabled": true,
+      "ambient": 0,
+      "ambientColor": "#ffa200",
+      "exploredColor": "#ffffff",
+      "darkSightLook": "grey",
+      "exploredMemory": false,
+      "sightOnDrop": true
+    },
+    "exploredMask": null
+  },
+  "version": 4
+}

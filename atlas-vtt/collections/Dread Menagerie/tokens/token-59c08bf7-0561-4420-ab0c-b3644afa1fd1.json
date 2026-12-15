@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Ancient White Dragon",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "dragon"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/ancient-white-dragon.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Ancient White Dragon.md",
+    "size": 2.5,
+    "id": "token-59c08bf7-0561-4420-ab0c-b3644afa1fd1",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/ancient-white-dragon-7953ae55.webp"
+  }
+}

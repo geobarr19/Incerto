@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Ancient Gold Dragon",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "dragon"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/ancient-gold-dragon.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Ancient Gold Dragon.md",
+    "size": 2.5,
+    "id": "token-75ebe32b-f149-461e-b592-4e49183ee3e3",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/ancient-gold-dragon-5a1a1306.webp"
+  }
+}

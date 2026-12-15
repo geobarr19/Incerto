@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Vampire Familiar",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/vampire-familiar.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Vampire Familiar.md",
+    "size": 1,
+    "id": "token-c3dff684-1519-4baf-a34b-0abb42fe16f2",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/vampire-familiar-6ec674c3.webp"
+  }
+}

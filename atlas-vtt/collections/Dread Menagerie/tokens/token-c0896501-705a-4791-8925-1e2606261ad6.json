@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Frost Giant",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "giant"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/frost-giant.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Frost Giant.md",
+    "size": 2,
+    "id": "token-c0896501-705a-4791-8925-1e2606261ad6",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/frost-giant-e956c051.webp"
+  }
+}

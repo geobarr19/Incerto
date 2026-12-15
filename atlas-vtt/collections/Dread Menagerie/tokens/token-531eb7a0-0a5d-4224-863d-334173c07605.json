@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Ice Devil",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/ice-devil.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Ice Devil.md",
+    "size": 1.5,
+    "id": "token-531eb7a0-0a5d-4224-863d-334173c07605",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/ice-devil-156ea80f.webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Troll Limb",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "giant"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/troll-limb.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Troll Limb.md",
+    "size": 1,
+    "id": "token-08543d3c-87b5-4362-b6bc-9193f4f5d3ff",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/troll-limb-ba5630cf.webp"
+  }
+}

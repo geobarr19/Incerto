@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-1795887662169-6rzdsc",
+    "name": "Assassin",
+    "imagePath": "atlas-vtt/assets/Assassin_1793904621310_7affnc-2.webp",
+    "collection": "Incerto Haerere",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1795887662214,
+    "modifiedAt": 1795887734778,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Assassin_1793904621310_7affnc-f7648618-2.webp",
+    "playerCharacter": true,
+    "statblockPath": "Characters/Jin.md"
+  }
+}

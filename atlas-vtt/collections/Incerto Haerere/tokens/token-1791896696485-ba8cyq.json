@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Air Elemental",
+    "imagePath": "atlas-vtt/assets/Air_Elemental_1791896696451_4h09ka.webp",
+    "size": 1.5,
+    "statblockPath": "Enemies & Hazards/Air Elemental.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Air_Elemental_1791896696451_4h09ka-7bc65845.webp",
+    "id": "token-1791896696485-ba8cyq",
+    "createdAt": 1791896696485,
+    "modifiedAt": 1791896696485
+  }
+}

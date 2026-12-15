@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Basilisk",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/basilisk.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Basilisk.md",
+    "size": 1,
+    "id": "token-3f24fa3d-e440-483d-af9b-142bf47167be",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/basilisk-50dbd749.webp"
+  }
+}

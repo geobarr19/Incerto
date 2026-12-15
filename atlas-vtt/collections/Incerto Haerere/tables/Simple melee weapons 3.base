@@ -1,0 +1,25 @@
+filters:
+  and:
+    - "file.folder == \"atlas-vtt/collections/Incerto Haerere/tables/Simple melee weapons\""
+    - "file.ext == \"md\""
+properties:
+  Column_2:
+    displayName: "Column 2"
+  Column_3:
+    displayName: "Column 3"
+  Column_4:
+    displayName: "Column 4"
+  Column_5:
+    displayName: "Column 5"
+  Column_6:
+    displayName: "Column 6"
+views:
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - note.Column_2
+      - note.Column_3
+      - note.Column_4
+      - note.Column_5
+      - note.Column_6

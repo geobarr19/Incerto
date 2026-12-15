@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Black Pudding",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "ooze"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/black-pudding.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Black Pudding.md",
+    "size": 1.5,
+    "id": "token-cf0f4f7f-5e94-4ad3-a55a-39eed6376e0e",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/black-pudding-cb8335ce.webp"
+  }
+}

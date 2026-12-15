@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-fire-elemental",
+    "name": "Fire Elemental",
+    "imagePath": "atlas-vtt/assets/Fire_Elemental_1793904621515_cuv6f9.webp",
+    "collection": "Default",
+    "tags": [
+      "Elementals"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Fire Elemental.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Fire_Elemental_1793904621515_cuv6f9-118fe494.webp"
+  }
+}

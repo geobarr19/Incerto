@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Bat",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-bat.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Bat.md",
+    "size": 1.5,
+    "id": "token-95eaf764-603f-4d16-bc5f-f9f7b049c4d8",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-bat-604c1e8e.webp"
+  }
+}

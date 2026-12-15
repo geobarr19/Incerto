@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Warhorse",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/warhorse.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Warhorse.md",
+    "size": 1.5,
+    "id": "token-eebdafec-e6cb-4f9c-8cc2-28ac891a93f5",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/warhorse-1131024c.webp"
+  }
+}

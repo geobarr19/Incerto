@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Young Brass Dragon",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "dragon"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/young-brass-dragon.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Young Brass Dragon.md",
+    "size": 1.5,
+    "id": "token-7b63bc05-a16b-4293-b25d-7f15604817f3",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/young-brass-dragon-7e7d10f9.webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Lizard",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-lizard.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Lizard.md",
+    "size": 1.5,
+    "id": "token-4e111698-53f0-4ede-b984-3e5a0c670274",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-lizard-4304e3a5.webp"
+  }
+}

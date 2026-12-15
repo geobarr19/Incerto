@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-1795887662169-3ut8a0",
+    "name": "Paladin",
+    "imagePath": "atlas-vtt/assets/Paladin_1793904621314_wsfi3q-3.webp",
+    "collection": "Incerto Haerere",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1795887662214,
+    "modifiedAt": 1795887769026,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Paladin_1793904621314_wsfi3q-0ddb177e-3.webp"
+  }
+}

@@ -1,0 +1,50 @@
+---
+title: Leomund's Tiny Hut
+source: XPHB
+edition: 5.5e
+level: 3
+school: Evocation
+casting_time: 1 minute
+range: 10 feet
+components: V, S, M (a crystal bead)
+duration: 8 hour
+concentration: false
+ritual: true
+classes:
+  - Bard
+  - Wizard
+tags:
+  - spell
+  - spell/level-3
+  - spell/evocation
+  - 5-5e
+  - xphb
+  - ritual
+aliases:
+  - Leomund's Tiny Hut
+  - Leomund's Tiny Hut (2024)
+  - Leomund's Tiny Hut 5.5e
+export_hash: sha256-b8922b39e921
+cssclasses:
+  - dnd
+  - spell
+  - school-evocation
+  - lvl-3
+---
+
+# Leomund's Tiny Hut
+*Level 3 Evocation (Bard, Wizard) | Source: XPHB (5.5e)*
+
+- **Casting Time:** 1 minute
+- **Range:** 10 feet
+- **Components:** V, S, M (a crystal bead)
+- **Duration:** 8 hour
+- **Classes:** [[classes/bard|Bard]], [[classes/wizard|Wizard]]
+
+A 10-foot Emanation springs into existence around you and remains stationary for the duration. The spell fails when you cast it if the Emanation isn't big enough to fully encapsulate all creatures in its area.
+
+Creatures and objects within the Emanation when you cast the spell can move through it freely. All other creatures and objects are barred from passing through it. Spells of level 3 or lower can't be cast through it, and the effects of such spells can't extend into it.
+
+The atmosphere inside the Emanation is comfortable and dry, regardless of the weather outside. Until the spell ends, you can command the interior to have Dim Light or Darkness (no action required). The Emanation is opaque from the outside and of any color you choose, but it's transparent from the inside.
+
+The spell ends early if you leave the Emanation or if you cast it again.

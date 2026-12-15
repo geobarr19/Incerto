@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Ice Mephit",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "elemental"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/ice-mephit.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Ice Mephit.md",
+    "size": 1,
+    "id": "token-fadf8337-31ae-458a-bb9e-e5b10609c72b",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/ice-mephit-da5b29aa.webp"
+  }
+}

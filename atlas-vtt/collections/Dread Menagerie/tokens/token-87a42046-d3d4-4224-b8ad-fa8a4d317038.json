@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Blue Dragon Wyrmling",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "dragon"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/blue-dragon-wyrmling.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Blue Dragon Wyrmling.md",
+    "size": 1,
+    "id": "token-87a42046-d3d4-4224-b8ad-fa8a4d317038",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/blue-dragon-wyrmling-02ea4a73.webp"
+  }
+}

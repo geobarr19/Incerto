@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Tiger",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/tiger.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Tiger.md",
+    "size": 1.5,
+    "id": "token-f17695ad-e9e4-4276-b8ca-e5c8d45c4d7d",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/tiger-f98bcd8e.webp"
+  }
+}

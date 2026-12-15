@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Gold Dragon Wyrmling",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "dragon"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/gold-dragon-wyrmling.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Gold Dragon Wyrmling.md",
+    "size": 1,
+    "id": "token-75b328c1-0228-48ac-9e78-c13ac141209d",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/gold-dragon-wyrmling-2712b9c5.webp"
+  }
+}

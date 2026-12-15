@@ -1,0 +1,172 @@
+{
+  "format": 1,
+  "id": "44e1b0d7-c608-4c31-9632-0c45b5f0ea6c",
+  "name": "Incerto Haerere (Team 1)",
+  "createdAt": 1792142985991,
+  "description": "After a shadowy figure banished the player to an unknown land, they have to find their own path in the world or suffer the consequences of uncharted territory.",
+  "system": {
+    "gridDefaults": {
+      "unitType": "feet",
+      "unitDistance": 5,
+      "measurementMode": "metric",
+      "diagonalRule": "equidistant",
+      "coneAngle": 53.13,
+      "abstractRangeBands": []
+    },
+    "conditions": [
+      {
+        "id": "dnd5e-blinded",
+        "name": "Blinded",
+        "color": "#475569",
+        "icon": "blindfold",
+        "effect": "blinded"
+      },
+      {
+        "id": "dnd5e-charmed",
+        "name": "Charmed",
+        "color": "#db2777",
+        "icon": "heart"
+      },
+      {
+        "id": "dnd5e-deafened",
+        "name": "Deafened",
+        "color": "#0891b2",
+        "icon": "hearing-disabled"
+      },
+      {
+        "id": "dnd5e-exhaustion",
+        "name": "Exhaustion",
+        "color": "#92400e",
+        "icon": "tired-eye",
+        "valued": true
+      },
+      {
+        "id": "dnd5e-frightened",
+        "name": "Frightened",
+        "color": "#7c3aed",
+        "icon": "terror"
+      },
+      {
+        "id": "dnd5e-grappled",
+        "name": "Grappled",
+        "color": "#ea580c",
+        "icon": "grab"
+      },
+      {
+        "id": "dnd5e-incapacitated",
+        "name": "Incapacitated",
+        "color": "#b91c1c",
+        "icon": "knockout"
+      },
+      {
+        "id": "dnd5e-invisible",
+        "name": "Invisible",
+        "color": "#c7d2fe",
+        "icon": "invisible",
+        "effect": "invisible"
+      },
+      {
+        "id": "dnd5e-paralyzed",
+        "name": "Paralyzed",
+        "color": "#38bdf8",
+        "icon": "frozen-body"
+      },
+      {
+        "id": "dnd5e-petrified",
+        "name": "Petrified",
+        "color": "#78716c",
+        "icon": "stoned-skull"
+      },
+      {
+        "id": "dnd5e-poisoned",
+        "name": "Poisoned",
+        "color": "#16a34a",
+        "icon": "poison"
+      },
+      {
+        "id": "dnd5e-prone",
+        "name": "Prone",
+        "color": "#d97706",
+        "icon": "foot-trip"
+      },
+      {
+        "id": "dnd5e-restrained",
+        "name": "Restrained",
+        "color": "#0d9488",
+        "icon": "imprisoned"
+      },
+      {
+        "id": "dnd5e-stunned",
+        "name": "Stunned",
+        "color": "#facc15",
+        "icon": "knocked-out-stars"
+      },
+      {
+        "id": "dnd5e-unconscious",
+        "name": "Unconscious",
+        "color": "#1e3a8a",
+        "icon": "sleepy"
+      }
+    ],
+    "resources": [
+      {
+        "key": "hp",
+        "name": "HP",
+        "field": "hp",
+        "direction": "drains",
+        "color": "#22c55e",
+        "defeatedWhenSpent": true,
+        "visibleToPlayers": false
+      }
+    ],
+    "diceSetId": "builtin:d20",
+    "systemPresetId": "builtin:dnd5e"
+  },
+  "worldMap": "scene-1791055371840-8mvoji",
+  "used": {
+    "scenes": {
+      "scene-1791055371840-8mvoji": {
+        "first": 1792152370558,
+        "last": 1797074029391
+      },
+      "scene-1791886181143-a8txy0": {
+        "first": 1792152377382,
+        "last": 1793441731851
+      },
+      "scene-1792251940776-ra5w14": {
+        "first": 1792696709404,
+        "last": 1792745446979
+      },
+      "scene-1791212839120-fquakd": {
+        "first": 1792746302451,
+        "last": 1792746302451
+      },
+      "scene-1792251168864-pt0115": {
+        "first": 1792750743461,
+        "last": 1792750743461
+      },
+      "scene-1793379295282-y3m7mz": {
+        "first": 1793379295963,
+        "last": 1793380637745
+      },
+      "scene-1791806980587-4rtoxh": {
+        "first": 1793379830330,
+        "last": 1793441733813
+      },
+      "scene-1793101713120-4jdsib": {
+        "first": 1793379847673,
+        "last": 1793379850237
+      },
+      "scene-1793617953285-orf49t": {
+        "first": 1793619756055,
+        "last": 1796497052376
+      },
+      "scene-recovered-omacht": {
+        "first": 1794049449736,
+        "last": 1794049802823
+      }
+    }
+  },
+  "lastScene": "scene-1791055371840-8mvoji",
+  "lastPlayed": 1797074029391
+}

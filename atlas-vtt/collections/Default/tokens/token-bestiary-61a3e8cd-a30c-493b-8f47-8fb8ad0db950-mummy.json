@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-mummy",
+    "name": "Mummy",
+    "imagePath": "atlas-vtt/assets/Mummy_1793904621739_oi36nz.webp",
+    "collection": "Default",
+    "tags": [
+      "Undead"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Mummy.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Mummy_1793904621739_oi36nz-227e4485.webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Adult Black Dragon",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "dragon"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/adult-black-dragon.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Adult Black Dragon.md",
+    "size": 2,
+    "id": "token-7c9f2ff9-c610-40ee-b72e-484c9244691b",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/adult-black-dragon-d9521b43.webp"
+  }
+}

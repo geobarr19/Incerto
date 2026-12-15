@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Rust Monster",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/rust-monster.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Rust Monster.md",
+    "size": 1,
+    "id": "token-d3670199-da26-4aea-9edc-b99ebdfbfca7",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/rust-monster-d6f49d8a.webp"
+  }
+}

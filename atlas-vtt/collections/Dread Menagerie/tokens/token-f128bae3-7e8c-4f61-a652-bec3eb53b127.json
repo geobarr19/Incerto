@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Ape",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-ape.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Ape.md",
+    "size": 2,
+    "id": "token-f128bae3-7e8c-4f61-a652-bec3eb53b127",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-ape-a1401d03.webp"
+  }
+}

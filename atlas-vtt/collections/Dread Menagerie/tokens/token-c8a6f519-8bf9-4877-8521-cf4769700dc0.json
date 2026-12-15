@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Blink Dog",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fey"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/blink-dog.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Blink Dog.md",
+    "size": 1,
+    "id": "token-c8a6f519-8bf9-4877-8521-cf4769700dc0",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/blink-dog-e8b91878.webp"
+  }
+}

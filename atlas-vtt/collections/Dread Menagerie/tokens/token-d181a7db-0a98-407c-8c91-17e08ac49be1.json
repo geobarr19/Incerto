@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Weasel",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/weasel.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Weasel.md",
+    "size": 1,
+    "id": "token-d181a7db-0a98-407c-8c91-17e08ac49be1",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/weasel-7c7791fa.webp"
+  }
+}

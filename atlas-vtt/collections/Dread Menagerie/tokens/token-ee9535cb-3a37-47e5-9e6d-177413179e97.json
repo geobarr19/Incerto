@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Grimlock",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "aberration"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/grimlock.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Grimlock.md",
+    "size": 1,
+    "id": "token-ee9535cb-3a37-47e5-9e6d-177413179e97",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/grimlock-395185ed.webp"
+  }
+}

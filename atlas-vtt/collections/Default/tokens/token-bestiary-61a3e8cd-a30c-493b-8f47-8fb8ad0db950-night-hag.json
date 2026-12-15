@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-night-hag",
+    "name": "Night Hag",
+    "imagePath": "atlas-vtt/assets/Night_Hag_1793904621752_8dqggf.webp",
+    "collection": "Default",
+    "tags": [
+      "Fey"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Night Hag.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Night_Hag_1793904621752_8dqggf-da645454.webp"
+  }
+}

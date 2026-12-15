@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Scorpion",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/scorpion.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Scorpion.md",
+    "size": 1,
+    "id": "token-366a2e84-7c18-4393-9c4e-26cd578012f3",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/scorpion-0ddbc022.webp"
+  }
+}

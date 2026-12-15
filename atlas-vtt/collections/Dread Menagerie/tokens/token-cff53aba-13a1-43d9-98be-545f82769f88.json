@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Priest",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/priest.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Priest.md",
+    "size": 1,
+    "id": "token-cff53aba-13a1-43d9-98be-545f82769f88",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/priest-70b55f44.webp"
+  }
+}

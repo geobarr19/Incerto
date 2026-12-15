@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-kraken",
+    "name": "Kraken",
+    "imagePath": "atlas-vtt/assets/Kraken_1793904621696_ifvyll.webp",
+    "collection": "Default",
+    "tags": [
+      "Monsters"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Kraken.md",
+    "size": 2.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Kraken_1793904621696_ifvyll-dc3d62e5.webp"
+  }
+}

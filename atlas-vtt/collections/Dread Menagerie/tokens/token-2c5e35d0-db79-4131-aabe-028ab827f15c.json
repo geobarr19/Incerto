@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Warrior Infantry",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/warrior-infantry.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Warrior Infantry.md",
+    "size": 1,
+    "id": "token-2c5e35d0-db79-4131-aabe-028ab827f15c",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/warrior-infantry-31a167a9.webp"
+  }
+}

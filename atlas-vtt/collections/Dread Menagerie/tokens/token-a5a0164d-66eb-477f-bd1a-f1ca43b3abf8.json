@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Night Hag",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/night-hag.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Night Hag.md",
+    "size": 1,
+    "id": "token-a5a0164d-66eb-477f-bd1a-f1ca43b3abf8",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/night-hag-f06f0b5a.webp"
+  }
+}

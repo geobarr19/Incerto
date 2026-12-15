@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Mother Lorinda",
+    "imagePath": "atlas-vtt/assets/Mother_Lorinda_1791217157172_1e8mjc.webp",
+    "size": 1.5,
+    "statblockPath": "NPCs - Tepest/Mother Lorinda.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Mother_Lorinda_1791217157172_1e8mjc-5a3c5d36.webp",
+    "id": "token-1791217157192-fqmxgi",
+    "createdAt": 1791217157192,
+    "modifiedAt": 1791217157192
+  }
+}

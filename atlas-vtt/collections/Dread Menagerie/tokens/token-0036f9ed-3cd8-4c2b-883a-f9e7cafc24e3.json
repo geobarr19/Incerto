@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Rat",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-rat.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Rat.md",
+    "size": 1,
+    "id": "token-0036f9ed-3cd8-4c2b-883a-f9e7cafc24e3",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-rat-4368723e.webp"
+  }
+}

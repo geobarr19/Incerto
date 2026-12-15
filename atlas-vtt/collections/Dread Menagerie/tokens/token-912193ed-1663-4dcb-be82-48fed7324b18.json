@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Scorpion",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-scorpion.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Scorpion.md",
+    "size": 1.5,
+    "id": "token-912193ed-1663-4dcb-be82-48fed7324b18",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-scorpion-599ecbf6.webp"
+  }
+}

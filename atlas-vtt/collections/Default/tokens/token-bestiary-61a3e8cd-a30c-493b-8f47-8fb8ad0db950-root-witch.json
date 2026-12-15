@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-root-witch",
+    "name": "Root Witch",
+    "imagePath": "atlas-vtt/assets/Root_Witch_1793904621818_64ovr7.webp",
+    "collection": "Default",
+    "tags": [
+      "Plants"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Root Witch.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Root_Witch_1793904621818_64ovr7-b510d325.webp"
+  }
+}

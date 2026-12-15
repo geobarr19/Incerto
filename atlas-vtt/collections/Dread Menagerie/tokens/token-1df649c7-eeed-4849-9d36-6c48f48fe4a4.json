@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Vrock",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/vrock.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Vrock.md",
+    "size": 1.5,
+    "id": "token-1df649c7-eeed-4849-9d36-6c48f48fe4a4",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/vrock-72535d1a.webp"
+  }
+}

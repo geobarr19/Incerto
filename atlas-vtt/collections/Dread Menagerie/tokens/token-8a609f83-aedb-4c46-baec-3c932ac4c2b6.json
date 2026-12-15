@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Ghost",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "undead"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/ghost.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Ghost.md",
+    "size": 1,
+    "id": "token-8a609f83-aedb-4c46-baec-3c932ac4c2b6",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/ghost-8e67d5fa.webp"
+  }
+}

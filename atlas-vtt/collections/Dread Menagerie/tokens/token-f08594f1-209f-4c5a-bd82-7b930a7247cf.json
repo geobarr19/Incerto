@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Iron Golem",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "construct"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/iron-golem.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Iron Golem.md",
+    "size": 1.5,
+    "id": "token-f08594f1-209f-4c5a-bd82-7b930a7247cf",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/iron-golem-6a6168f8.webp"
+  }
+}

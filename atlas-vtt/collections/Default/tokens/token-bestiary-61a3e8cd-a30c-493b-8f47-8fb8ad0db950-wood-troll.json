@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-wood-troll",
+    "name": "Wood Troll",
+    "imagePath": "atlas-vtt/assets/Wood_Troll_1793904622047_y8q7rz.webp",
+    "collection": "Default",
+    "tags": [
+      "Giants"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Wood Troll.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Wood_Troll_1793904622047_y8q7rz-5861f380.webp"
+  }
+}

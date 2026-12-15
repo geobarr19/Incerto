@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Owl",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/owl.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Owl.md",
+    "size": 1,
+    "id": "token-c52846c3-e1f5-4c12-8521-57ffd0f8e8b0",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/owl-e3ee9f29.webp"
+  }
+}

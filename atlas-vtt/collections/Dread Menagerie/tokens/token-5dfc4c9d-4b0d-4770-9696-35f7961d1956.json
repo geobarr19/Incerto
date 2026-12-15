@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Mammoth",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/mammoth.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Mammoth.md",
+    "size": 2,
+    "id": "token-5dfc4c9d-4b0d-4770-9696-35f7961d1956",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/mammoth-7b0cb04c.webp"
+  }
+}

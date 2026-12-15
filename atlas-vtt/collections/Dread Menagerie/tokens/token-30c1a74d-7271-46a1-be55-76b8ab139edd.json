@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Cloaker",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "aberration"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/cloaker.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Cloaker.md",
+    "size": 1.5,
+    "id": "token-30c1a74d-7271-46a1-be55-76b8ab139edd",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/cloaker-2f393486.webp"
+  }
+}

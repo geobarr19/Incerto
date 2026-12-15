@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Violet Fungus",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "plant"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/violet-fungus.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Violet Fungus.md",
+    "size": 1,
+    "id": "token-aad4a04b-5fa7-4c9e-9ae4-b5c4d949a8eb",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/violet-fungus-70ea3a9f.webp"
+  }
+}

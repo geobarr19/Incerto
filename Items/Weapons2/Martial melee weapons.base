@@ -1,0 +1,28 @@
+filters:
+  and:
+    - file.folder == "Items/Weapons2"
+    - file.ext == "md"
+properties:
+  Damage:
+    displayName: Damage
+  Properties:
+    displayName: Properties
+  Mastery:
+    displayName: Mastery
+  Weight:
+    displayName: Weight
+  Cost:
+    displayName: Cost
+  Type:
+    displayName: Type
+views:
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - Damage
+      - Properties
+      - Mastery
+      - Weight
+      - Cost
+      - Type

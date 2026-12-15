@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Satyr",
+    "imagePath": "atlas-vtt/assets/Satyr_1791217157190_ptlvy7.webp",
+    "size": 1,
+    "statblockPath": "Enemies & Hazards/Satyr.md",
+    "collection": "Incerto Haerere",
+    "tags": [
+      "player"
+    ],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Satyr_1791217157190_ptlvy7-778fc558.webp",
+    "id": "token-1791217157192-9vzj17",
+    "createdAt": 1791217157192,
+    "modifiedAt": 1791975469001
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Djinni",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "elemental"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/djinni.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Djinni.md",
+    "size": 1.5,
+    "id": "token-b622a30b-af86-4951-b254-df935e2cfd0b",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/djinni-da0e227d.webp"
+  }
+}

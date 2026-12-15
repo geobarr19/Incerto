@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Animated Flying Sword",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "construct"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/animated-flying-sword.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Animated Flying Sword.md",
+    "size": 1,
+    "id": "token-51c578f6-f8e2-4caa-a4ff-f376181d86ec",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/animated-flying-sword-de06800a.webp"
+  }
+}

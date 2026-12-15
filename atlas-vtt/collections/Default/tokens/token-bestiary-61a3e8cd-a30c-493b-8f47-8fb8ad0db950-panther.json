@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-panther",
+    "name": "Panther",
+    "imagePath": "atlas-vtt/assets/Panther_1793904621771_3b6gik.webp",
+    "collection": "Default",
+    "tags": [
+      "Beasts"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Panther.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Panther_1793904621771_3b6gik-fcaa85cf.webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-will-o-wisp",
+    "name": "Will-o-Wisp",
+    "imagePath": "atlas-vtt/assets/Will_o_Wisp_1793904622038_imd9zr.webp",
+    "collection": "Default",
+    "tags": [
+      "Fey"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Will-o’-Wisp.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Will_o_Wisp_1793904622038_imd9zr-24617bc3.webp"
+  }
+}

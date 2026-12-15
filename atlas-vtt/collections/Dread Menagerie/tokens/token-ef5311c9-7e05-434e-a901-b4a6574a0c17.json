@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Commoner",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/commoner.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Commoner.md",
+    "size": 1,
+    "id": "token-ef5311c9-7e05-434e-a901-b4a6574a0c17",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/commoner-8aee1047.webp"
+  }
+}

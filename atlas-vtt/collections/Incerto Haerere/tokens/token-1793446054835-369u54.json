@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Shadow",
+    "imagePath": "atlas-vtt/assets/Shadow_1793446054828_gxlvgr.webp",
+    "size": 1,
+    "statblockPath": "Enemies & Hazards/Shadow.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Shadow_1793446054828_gxlvgr-26bd5d91.webp",
+    "id": "token-1793446054835-369u54",
+    "createdAt": 1793446054835,
+    "modifiedAt": 1793446071018
+  }
+}

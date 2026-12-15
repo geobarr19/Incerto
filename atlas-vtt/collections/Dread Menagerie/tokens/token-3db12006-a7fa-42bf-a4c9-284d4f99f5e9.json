@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Fire Elemental",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "elemental"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/fire-elemental.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Fire Elemental.md",
+    "size": 1.5,
+    "id": "token-3db12006-a7fa-42bf-a4c9-284d4f99f5e9",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/fire-elemental-71947c2d.webp"
+  }
+}

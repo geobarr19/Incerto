@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Warrior Veteran",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/warrior-veteran.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Warrior Veteran.md",
+    "size": 1,
+    "id": "token-b4de0b86-bb4f-465b-b3c0-72dc589daeb5",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/warrior-veteran-4b9a18f7.webp"
+  }
+}

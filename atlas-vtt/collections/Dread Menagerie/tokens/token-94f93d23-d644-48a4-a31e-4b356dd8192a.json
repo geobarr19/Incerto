@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Animated Object",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "construct"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/animated-object.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Animated Object.md",
+    "size": 2,
+    "id": "token-94f93d23-d644-48a4-a31e-4b356dd8192a",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/animated-object-62c65e62.webp"
+  }
+}

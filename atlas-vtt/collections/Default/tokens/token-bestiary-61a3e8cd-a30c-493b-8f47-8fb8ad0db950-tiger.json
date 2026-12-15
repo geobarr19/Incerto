@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-tiger",
+    "name": "Tiger",
+    "imagePath": "atlas-vtt/assets/Tiger_1793904621960_ds4azk.webp",
+    "collection": "Default",
+    "tags": [
+      "Beasts"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Tiger.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Tiger_1793904621960_ds4azk-b7a7c0a9.webp"
+  }
+}

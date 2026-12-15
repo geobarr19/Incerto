@@ -1,0 +1,256 @@
+{
+  "format": 1,
+  "campaignId": "44e1b0d7-c608-4c31-9632-0c45b5f0ea6c",
+  "books": {
+    "token-1791394162760-qmkl5o": {
+      "items": [
+        {
+          "id": "b39907d4349cdd92c7d1b3b3",
+          "name": "Longsword",
+          "type": "Martial melee weapon",
+          "rarity": null,
+          "tone": null,
+          "price": "15 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Damage",
+              "value": "1d8 Slashing"
+            },
+            {
+              "label": "Properties",
+              "value": "Versatile (1d10)"
+            },
+            {
+              "label": "Mastery",
+              "value": "Sap"
+            },
+            {
+              "label": "Weight",
+              "value": "3 lb."
+            }
+          ],
+          "at": 1792699764006
+        },
+        {
+          "id": "bd03860b0e70dea24403f8e4",
+          "name": "White fabric tear",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": null,
+          "properties": [],
+          "at": 1793380743119
+        }
+      ],
+      "notes": [
+        {
+          "id": "56ab41404d84a5a237813aec",
+          "title": "testing note",
+          "body": "# Testing\nyes yes",
+          "at": 1792746220407
+        }
+      ],
+      "pins": [],
+      "purse": [],
+      "slots": {
+        "hidden": [],
+        "own": []
+      },
+      "equipped": [
+        {
+          "slot": "main-hand",
+          "item": "b39907d4349cdd92c7d1b3b3"
+        }
+      ]
+    },
+    "token-1791394162760-lp92ui": {
+      "items": [
+        {
+          "id": "36808c4fbc37dc8772e1855e",
+          "name": "Spellbook",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "50 GP",
+          "description": null,
+          "properties": [],
+          "at": 1793884948063
+        },
+        {
+          "id": "fdb6d0573272e089da6799d6",
+          "name": "Spell scroll (1st level)",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "75 GP",
+          "description": "One 1st-level spell.",
+          "properties": [
+            {
+              "label": "Cost",
+              "value": "75"
+            }
+          ],
+          "at": 1793885102800
+        },
+        {
+          "id": "327663ce17248afd04b3dd67",
+          "name": "Spell scroll (1st level)",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "75 GP",
+          "description": "One 1st-level spell.",
+          "properties": [
+            {
+              "label": "Cost",
+              "value": "75"
+            }
+          ],
+          "at": 1793885102801
+        },
+        {
+          "id": "d82e815e04e17d098397bc2c",
+          "name": "Spell scroll (1st level)",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "75 GP",
+          "description": "One 1st-level spell.",
+          "properties": [
+            {
+              "label": "Cost",
+              "value": "75"
+            }
+          ],
+          "at": 1793885102802
+        }
+      ],
+      "notes": [],
+      "pins": [],
+      "purse": [],
+      "slots": {
+        "hidden": [],
+        "own": []
+      },
+      "equipped": [
+        {
+          "slot": "off-hand",
+          "item": "36808c4fbc37dc8772e1855e"
+        }
+      ]
+    },
+    "token-1791394162760-ervpz0": {
+      "items": [
+        {
+          "id": "3a55f6128c7095a01b49b873",
+          "name": "Shield",
+          "type": "Shield",
+          "rarity": null,
+          "tone": null,
+          "price": "10 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Properties",
+              "value": "+2 AC. Don or doff as a Utilize action"
+            },
+            {
+              "label": "Weight",
+              "value": "6"
+            }
+          ],
+          "at": 1793894762245
+        },
+        {
+          "id": "e357814ee58ecda5532293ea",
+          "name": "Herbalism Kit",
+          "type": "Kit",
+          "rarity": null,
+          "tone": null,
+          "price": "5 gp",
+          "description": null,
+          "properties": [
+            {
+              "label": "Weight",
+              "value": "3 lb"
+            },
+            {
+              "label": "Ability",
+              "value": "WIS"
+            }
+          ],
+          "at": 1793894784729
+        },
+        {
+          "id": "36465e413e7e855c19c8751c",
+          "name": "Druidic Focus Wooden Staff",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": null,
+          "properties": [],
+          "at": 1793895001662
+        },
+        {
+          "id": "8fa540096e2074c62ebfd264",
+          "name": "Tinderbox",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "0.5 GP",
+          "description": null,
+          "properties": [],
+          "at": 1793895011929
+        },
+        {
+          "id": "98e71f99be3ef5abf85caa76",
+          "name": "Leather",
+          "type": "Light Armor",
+          "rarity": null,
+          "tone": null,
+          "price": "10 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Properties",
+              "value": "AC 11 + Dex modifier. Don 1 min, doff 1 min"
+            },
+            {
+              "label": "Weight",
+              "value": "10"
+            },
+            {
+              "label": "Name",
+              "value": "Leather"
+            }
+          ],
+          "at": 1793895093780
+        }
+      ],
+      "notes": [],
+      "pins": [],
+      "purse": [],
+      "slots": {
+        "hidden": [],
+        "own": []
+      },
+      "equipped": [
+        {
+          "slot": "main-hand",
+          "item": "36465e413e7e855c19c8751c"
+        },
+        {
+          "slot": "off-hand",
+          "item": "3a55f6128c7095a01b49b873"
+        },
+        {
+          "slot": "armour",
+          "item": "98e71f99be3ef5abf85caa76"
+        }
+      ]
+    }
+  }
+}

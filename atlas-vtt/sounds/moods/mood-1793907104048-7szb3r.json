@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "name": "Horror Cave",
+  "fadeSeconds": 4,
+  "music": {
+    "tracks": [
+      "sound-2a5q7o6qzj3"
+    ],
+    "shuffle": false,
+    "levelDb": 0,
+    "repeat": "one",
+    "reverb": 1
+  },
+  "layers": [
+    {
+      "sound": "sound-1plgd3udg4n",
+      "levelDb": -10.5,
+      "reverb": 1
+    },
+    {
+      "sound": "sound-1vcgwndcp5b",
+      "levelDb": -60
+    }
+  ],
+  "room": "cave",
+  "id": "mood-1793907104048-7szb3r",
+  "order": -1,
+  "tone": "azure",
+  "icon": "cave"
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-treant",
+    "name": "Treant",
+    "imagePath": "atlas-vtt/assets/Treant_1793904621970_wnl4o4.webp",
+    "collection": "Default",
+    "tags": [
+      "Plants"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Treant.md",
+    "size": 2,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Treant_1793904621970_wnl4o4-549fc7e8.webp"
+  }
+}

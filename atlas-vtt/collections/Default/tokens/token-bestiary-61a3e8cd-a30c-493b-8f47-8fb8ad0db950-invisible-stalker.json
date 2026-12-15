@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-invisible-stalker",
+    "name": "Invisible Stalker",
+    "imagePath": "atlas-vtt/assets/Invisible_Stalker_1793904621678_ac13ok.webp",
+    "collection": "Default",
+    "tags": [
+      "Elementals"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Invisible Stalker.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Invisible_Stalker_1793904621678_ac13ok-c9bd5403.webp"
+  }
+}

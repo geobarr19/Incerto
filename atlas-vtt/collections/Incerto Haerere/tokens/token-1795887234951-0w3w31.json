@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "name": "Knight",
+    "imagePath": "atlas-vtt/assets/Knight_1791055072097_spt8cj-3.webp",
+    "collection": "Incerto Haerere",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "id": "token-1795887234951-0w3w31",
+    "createdAt": 1795887234958,
+    "modifiedAt": 1795887234958,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Knight_1791055072097_spt8cj-72e7c93e-3.webp"
+  }
+}

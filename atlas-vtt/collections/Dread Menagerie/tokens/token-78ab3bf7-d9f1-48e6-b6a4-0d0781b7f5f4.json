@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Rhinoceros",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/rhinoceros.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Rhinoceros.md",
+    "size": 1.5,
+    "id": "token-78ab3bf7-d9f1-48e6-b6a4-0d0781b7f5f4",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/rhinoceros-1f4c692f.webp"
+  }
+}

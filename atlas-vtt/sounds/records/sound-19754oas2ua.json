@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "sound-19754oas2ua",
+  "name": "Balefire",
+  "tags": [],
+  "createdAt": 1797265192939,
+  "modifiedAt": 1797265263353,
+  "audioPath": "atlas-sound:music/Scott Buckley/Dread and darkness/Instrumental/Balefire.opus",
+  "audioSize": 4124560,
+  "kind": "music",
+  "loop": {
+    "startFrame": 14728,
+    "endFrame": 8166076
+  }
+}

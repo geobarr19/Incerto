@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "name": "Tension: Viktal Nighttime",
+  "fadeSeconds": 4,
+  "music": {
+    "tracks": [
+      "sound-19754oas2ua"
+    ],
+    "shuffle": false,
+    "levelDb": 0
+  },
+  "layers": [],
+  "room": "room",
+  "id": "mood-1797265294936-rkewx4",
+  "order": 10,
+  "tone": "azure",
+  "icon": "night-sky"
+}

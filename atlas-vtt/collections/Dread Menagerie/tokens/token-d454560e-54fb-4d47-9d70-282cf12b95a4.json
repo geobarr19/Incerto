@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Toad",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-toad.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Toad.md",
+    "size": 1.5,
+    "id": "token-d454560e-54fb-4d47-9d70-282cf12b95a4",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-toad-bf0190a9.webp"
+  }
+}

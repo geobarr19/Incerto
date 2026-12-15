@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Stirge",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/stirge.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Stirge.md",
+    "size": 1,
+    "id": "token-50a97246-371a-4209-bf4b-c20cc8402253",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/stirge-9c09bb39.webp"
+  }
+}

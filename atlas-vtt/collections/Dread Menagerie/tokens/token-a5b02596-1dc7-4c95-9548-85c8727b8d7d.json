@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Troll",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "giant"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/troll.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Troll.md",
+    "size": 1.5,
+    "id": "token-a5b02596-1dc7-4c95-9548-85c8727b8d7d",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/troll-6ada6b1a.webp"
+  }
+}

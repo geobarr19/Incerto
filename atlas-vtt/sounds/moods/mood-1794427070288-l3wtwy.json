@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "name": "Drama / Scare",
+  "fadeSeconds": 4,
+  "music": {
+    "tracks": [
+      "sound-2gi0aun7s7g"
+    ],
+    "shuffle": false,
+    "levelDb": -5.5,
+    "repeat": "one",
+    "reverb": 1
+  },
+  "layers": [
+    {
+      "sound": "sound-1vcgwndcp5b",
+      "levelDb": -60,
+      "reverb": 1
+    },
+    {
+      "sound": "sound-w1m95t6w3e",
+      "levelDb": -19.5,
+      "reverb": 1
+    }
+  ],
+  "room": "cave",
+  "id": "mood-1794427070288-l3wtwy",
+  "order": 0.875,
+  "icon": "ghost",
+  "tone": "azure"
+}

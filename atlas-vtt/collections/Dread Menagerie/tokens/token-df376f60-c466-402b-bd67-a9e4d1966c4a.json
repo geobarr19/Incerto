@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Warhorse Skeleton",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "undead"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/warhorse-skeleton.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Warhorse Skeleton.md",
+    "size": 1.5,
+    "id": "token-df376f60-c466-402b-bd67-a9e4d1966c4a",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/warhorse-skeleton-1238d6dc.webp"
+  }
+}

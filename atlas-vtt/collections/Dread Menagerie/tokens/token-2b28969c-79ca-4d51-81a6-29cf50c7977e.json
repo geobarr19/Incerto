@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Planetar",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "celestial"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/planetar.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Planetar.md",
+    "size": 1.5,
+    "id": "token-2b28969c-79ca-4d51-81a6-29cf50c7977e",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/planetar-b0f0d0fe.webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Elk",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "celestial"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-elk.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Elk.md",
+    "size": 2,
+    "id": "token-32a48c20-56a7-4f89-8fb4-ad9fd900809d",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-elk-4d612181.webp"
+  }
+}

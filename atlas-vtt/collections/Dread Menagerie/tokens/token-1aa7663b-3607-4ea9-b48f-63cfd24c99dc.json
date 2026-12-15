@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Allosaurus",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/allosaurus.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Allosaurus.md",
+    "size": 1.5,
+    "id": "token-1aa7663b-3607-4ea9-b48f-63cfd24c99dc",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/allosaurus-b1a2c588.webp"
+  }
+}

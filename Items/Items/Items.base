@@ -1,0 +1,30 @@
+filters:
+  and:
+    - file.folder == "Items/Items/Items"
+    - file.ext == "md"
+properties:
+  Type:
+    displayName: Type
+  Cost_gp:
+    displayName: Cost (gp)
+  Weight_lb:
+    displayName: Weight (lb)
+  Notes:
+    displayName: Notes
+  Name:
+    displayName: Name
+  note.Cost_gp:
+    displayName: Price
+  note.Weight_lb:
+    displayName: Weight
+views:
+  - type: table
+    name: Adventuring Item
+    order:
+      - file.name
+      - type
+      - Cost
+      - qty
+    sort:
+      - property: type
+        direction: ASC

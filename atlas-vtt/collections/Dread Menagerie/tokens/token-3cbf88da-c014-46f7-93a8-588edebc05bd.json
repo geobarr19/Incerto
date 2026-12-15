@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Satyr",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fey"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/satyr.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Satyr.md",
+    "size": 1,
+    "id": "token-3cbf88da-c014-46f7-93a8-588edebc05bd",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/satyr-cd012f6e.webp"
+  }
+}

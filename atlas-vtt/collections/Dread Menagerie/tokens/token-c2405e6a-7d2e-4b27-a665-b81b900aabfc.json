@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Frog",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-frog.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Frog.md",
+    "size": 1,
+    "id": "token-c2405e6a-7d2e-4b27-a665-b81b900aabfc",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-frog-0ead0433.webp"
+  }
+}

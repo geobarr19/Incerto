@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Wyvern",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "dragon"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/wyvern.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Wyvern.md",
+    "size": 1.5,
+    "id": "token-59d221e4-c2d7-4c26-9b3b-9d5970d1b665",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/wyvern-308cd43e.webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Treant",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "plant"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/treant.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Treant.md",
+    "size": 2,
+    "id": "token-b129fafa-136e-4e22-9609-880ed59dac4b",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/treant-66ac16cb.webp"
+  }
+}

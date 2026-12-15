@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Pony",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/pony.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Pony.md",
+    "size": 1,
+    "id": "token-a481f5d8-7d67-4e47-aa6c-119329f724e0",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/pony-f7023621.webp"
+  }
+}

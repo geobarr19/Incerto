@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-black-bear",
+    "name": "Black Bear",
+    "imagePath": "atlas-vtt/assets/Black_Bear_1793904621349_38rkas.webp",
+    "collection": "Default",
+    "tags": [
+      "Beasts"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Black Bear.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Black_Bear_1793904621349_38rkas-93e8f124.webp"
+  }
+}

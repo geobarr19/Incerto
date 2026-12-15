@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Hobgoblin Warrior",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fey"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/hobgoblin-warrior.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Hobgoblin Warrior.md",
+    "size": 1,
+    "id": "token-c16d2d0c-2975-4c0c-aada-f2c7bdcdd4fc",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/hobgoblin-warrior-56ef8acc.webp"
+  }
+}

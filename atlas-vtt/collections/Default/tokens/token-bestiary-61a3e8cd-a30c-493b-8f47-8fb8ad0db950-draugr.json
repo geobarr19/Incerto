@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-draugr",
+    "name": "Draugr",
+    "imagePath": "atlas-vtt/assets/Draugr_1793904621463_c3l9no.webp",
+    "collection": "Default",
+    "tags": [
+      "Undead"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Draugr.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Draugr_1793904621463_c3l9no-30798184.webp"
+  }
+}

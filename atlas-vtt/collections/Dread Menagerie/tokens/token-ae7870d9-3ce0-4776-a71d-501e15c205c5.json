@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Vampire",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "undead"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/vampire.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Vampire.md",
+    "size": 1,
+    "id": "token-ae7870d9-3ce0-4776-a71d-501e15c205c5",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/vampire-22460809.webp"
+  }
+}

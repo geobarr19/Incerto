@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Purple Worm",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/purple-worm.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Purple Worm.md",
+    "size": 2.5,
+    "id": "token-98a92fbf-3b7f-47e4-ade2-aa7d38f78273",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/purple-worm-784aec41.webp"
+  }
+}

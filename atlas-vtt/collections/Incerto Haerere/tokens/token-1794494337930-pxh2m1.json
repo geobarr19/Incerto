@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "red thread witch",
+    "imagePath": "atlas-vtt/assets/red_thread_witch_1794494337927_m20m5m.webp",
+    "size": 1,
+    "statblockPath": "Enemies & Hazards/BBEG/Mother Laveeda.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/red_thread_witch_1794494337927_m20m5m-60a8666b.webp",
+    "id": "token-1794494337930-pxh2m1",
+    "createdAt": 1794494337930,
+    "modifiedAt": 1795982448797
+  }
+}

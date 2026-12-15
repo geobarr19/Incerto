@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Camel",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/camel.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Camel.md",
+    "size": 1.5,
+    "id": "token-2144f5ee-a9a3-4964-8496-c2ae2af93c36",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/camel-2cc5323d.webp"
+  }
+}

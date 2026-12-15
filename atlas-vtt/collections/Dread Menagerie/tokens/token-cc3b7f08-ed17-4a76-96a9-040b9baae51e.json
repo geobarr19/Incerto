@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Wererat",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/wererat.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Wererat.md",
+    "size": 1,
+    "id": "token-cc3b7f08-ed17-4a76-96a9-040b9baae51e",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/wererat-7d7fc8df.webp"
+  }
+}

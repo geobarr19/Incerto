@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Shambling Mound",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "plant"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/shambling-mound.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Shambling Mound.md",
+    "size": 1.5,
+    "id": "token-c9f5031e-1b71-4607-a052-c9db162e7dde",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/shambling-mound-649002c0.webp"
+  }
+}

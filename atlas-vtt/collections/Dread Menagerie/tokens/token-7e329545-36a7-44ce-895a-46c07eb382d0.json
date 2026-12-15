@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Hill Giant",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "giant"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/hill-giant.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Hill Giant.md",
+    "size": 2,
+    "id": "token-7e329545-36a7-44ce-895a-46c07eb382d0",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/hill-giant-48e4fc28.webp"
+  }
+}

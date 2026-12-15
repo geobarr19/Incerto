@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Berserker",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/berserker.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Berserker.md",
+    "size": 1,
+    "id": "token-d841662e-f9af-4152-85e2-67f122080906",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/berserker-1b4e68f4.webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Awakened Tree",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "plant"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/awakened-tree.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Awakened Tree.md",
+    "size": 2,
+    "id": "token-bfdde0b2-c1c0-46d4-9711-e55ee26b1457",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/awakened-tree-ae41c678.webp"
+  }
+}

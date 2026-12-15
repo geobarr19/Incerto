@@ -1,0 +1,15 @@
+{
+  "mapPath": "atlas-vtt/collections/Incerto Haerere/scenes/Small Cave.atlasmap",
+  "atlasRecord": {
+    "format": 1,
+    "type": "scene",
+    "name": "Small Cave",
+    "collection": "Incerto Haerere",
+    "tags": [
+      "dungeon"
+    ],
+    "id": "scene-1792251940776-ra5w14",
+    "createdAt": 1792251940776,
+    "modifiedAt": 1792251940776
+  }
+}

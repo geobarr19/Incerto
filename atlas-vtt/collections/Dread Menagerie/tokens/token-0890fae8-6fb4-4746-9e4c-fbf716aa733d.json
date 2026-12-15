@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Wereboar",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/wereboar.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Wereboar.md",
+    "size": 1,
+    "id": "token-0890fae8-6fb4-4746-9e4c-fbf716aa733d",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/wereboar-5e1b8346.webp"
+  }
+}

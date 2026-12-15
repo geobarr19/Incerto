@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Unicorn",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "celestial"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/unicorn.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Unicorn.md",
+    "size": 1.5,
+    "id": "token-aff25da4-8514-4afe-bf80-8dcce65febbb",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/unicorn-858706cf.webp"
+  }
+}

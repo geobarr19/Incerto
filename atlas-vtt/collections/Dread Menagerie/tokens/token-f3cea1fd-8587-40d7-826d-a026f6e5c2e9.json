@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Awakened Shrub",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "plant"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/awakened-shrub.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Awakened Shrub.md",
+    "size": 1,
+    "id": "token-f3cea1fd-8587-40d7-826d-a026f6e5c2e9",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/awakened-shrub-7c369a48.webp"
+  }
+}

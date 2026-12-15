@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Quickling",
+    "imagePath": "atlas-vtt/assets/Quickling_1791217157184_60nbpo.webp",
+    "size": 1,
+    "statblockPath": "Enemies & Hazards/quickling.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Quickling_1791217157184_60nbpo-0e762ad6.webp",
+    "id": "token-1791217157192-aixa76",
+    "createdAt": 1791217157192,
+    "modifiedAt": 1791217157192
+  }
+}

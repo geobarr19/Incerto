@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Shield Guardian",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "construct"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/shield-guardian.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Shield Guardian.md",
+    "size": 1.5,
+    "id": "token-7e003ac6-ce5a-416e-ad53-8e55cba896d7",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/shield-guardian-118d6ee2.webp"
+  }
+}

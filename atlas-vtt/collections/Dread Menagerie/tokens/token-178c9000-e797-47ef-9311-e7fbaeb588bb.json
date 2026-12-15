@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Remorhaz",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/remorhaz.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Remorhaz.md",
+    "size": 2,
+    "id": "token-178c9000-e797-47ef-9311-e7fbaeb588bb",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/remorhaz-9cc2ce41.webp"
+  }
+}

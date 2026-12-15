@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Green Dragon Wyrmling",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "dragon"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/green-dragon-wyrmling.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Green Dragon Wyrmling.md",
+    "size": 1,
+    "id": "token-83c06909-360f-4cf5-9d41-763ee032f008",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/green-dragon-wyrmling-e8f31754.webp"
+  }
+}

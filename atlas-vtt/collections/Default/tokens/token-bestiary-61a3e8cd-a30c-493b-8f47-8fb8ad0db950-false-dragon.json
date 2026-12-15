@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-false-dragon",
+    "name": "False Dragon",
+    "imagePath": "atlas-vtt/assets/False_Dragon_1793904621504_17t1ln.webp",
+    "collection": "Default",
+    "tags": [
+      "Dragons"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/False Dragon.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/False_Dragon_1793904621504_17t1ln-e9bac927.webp"
+  }
+}

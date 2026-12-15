@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-centaur",
+    "name": "Centaur",
+    "imagePath": "atlas-vtt/assets/Centaur_1793904621415_4tcvtm.webp",
+    "collection": "Default",
+    "tags": [
+      "Fey"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Centaur Trooper.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Centaur_1793904621415_4tcvtm-6e7f733e.webp"
+  }
+}

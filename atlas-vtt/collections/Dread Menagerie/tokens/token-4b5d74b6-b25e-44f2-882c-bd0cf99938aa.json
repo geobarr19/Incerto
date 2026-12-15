@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Earth Elemental",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "elemental"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/earth-elemental.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Earth Elemental.md",
+    "size": 1.5,
+    "id": "token-4b5d74b6-b25e-44f2-882c-bd0cf99938aa",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/earth-elemental-ee4b857f.webp"
+  }
+}

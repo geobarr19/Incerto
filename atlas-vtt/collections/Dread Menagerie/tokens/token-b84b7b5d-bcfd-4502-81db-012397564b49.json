@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Bugbear Stalker",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fey"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/bugbear-stalker.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Bugbear Stalker.md",
+    "size": 1,
+    "id": "token-b84b7b5d-bcfd-4502-81db-012397564b49",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/bugbear-stalker-be7bc784.webp"
+  }
+}

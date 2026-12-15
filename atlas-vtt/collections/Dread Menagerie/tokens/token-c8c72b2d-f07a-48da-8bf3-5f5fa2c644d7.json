@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Mimic",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/mimic.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Mimic.md",
+    "size": 1,
+    "id": "token-c8c72b2d-f07a-48da-8bf3-5f5fa2c644d7",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/mimic-29266c10.webp"
+  }
+}

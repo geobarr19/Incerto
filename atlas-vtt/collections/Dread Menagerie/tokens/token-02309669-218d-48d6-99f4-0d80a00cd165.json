@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Stone Golem",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "construct"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/stone-golem.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Stone Golem.md",
+    "size": 1.5,
+    "id": "token-02309669-218d-48d6-99f4-0d80a00cd165",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/stone-golem-5fb43ddf.webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Air Elemental",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "elemental"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/air-elemental.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Air Elemental.md",
+    "size": 1.5,
+    "id": "token-9f426bc8-8b4c-4db1-91db-b9f43c0a84db",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/air-elemental-0f74daa7.webp"
+  }
+}

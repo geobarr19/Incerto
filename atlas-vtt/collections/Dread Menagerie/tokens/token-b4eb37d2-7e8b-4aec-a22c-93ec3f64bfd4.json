@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Owlbear",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/owlbear.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Owlbear.md",
+    "size": 1.5,
+    "id": "token-b4eb37d2-7e8b-4aec-a22c-93ec3f64bfd4",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/owlbear-ecdcec07.webp"
+  }
+}

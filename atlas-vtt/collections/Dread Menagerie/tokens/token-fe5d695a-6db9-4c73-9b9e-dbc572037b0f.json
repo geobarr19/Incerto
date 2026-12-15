@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Storm Giant",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "giant"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/storm-giant.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Storm Giant.md",
+    "size": 2,
+    "id": "token-fe5d695a-6db9-4c73-9b9e-dbc572037b0f",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/storm-giant-b35e0a1c.webp"
+  }
+}

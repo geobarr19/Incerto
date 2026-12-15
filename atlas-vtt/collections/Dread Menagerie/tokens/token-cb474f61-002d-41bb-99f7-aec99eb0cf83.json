@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Lemure",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/lemure.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Lemure.md",
+    "size": 1,
+    "id": "token-cb474f61-002d-41bb-99f7-aec99eb0cf83",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/lemure-9870c7ad.webp"
+  }
+}

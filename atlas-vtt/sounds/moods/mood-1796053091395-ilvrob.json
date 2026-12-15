@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "name": "Laveeda",
+  "fadeSeconds": 4,
+  "music": {
+    "tracks": [
+      "sound-1378g2fbm6p"
+    ],
+    "shuffle": false,
+    "levelDb": 0,
+    "reverb": 1
+  },
+  "layers": [
+    {
+      "sound": "sound-jtkh0ozvpb",
+      "levelDb": -17.5,
+      "reverb": 1
+    },
+    {
+      "sound": "sound-bo2ekweo9i",
+      "levelDb": 0
+    }
+  ],
+  "room": "cave",
+  "id": "mood-1796053091395-ilvrob",
+  "order": -0.5,
+  "icon": "boss",
+  "tone": "gules"
+}

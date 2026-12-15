@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-1795887662169-v8qcor",
+    "name": "Knight",
+    "imagePath": "atlas-vtt/assets/Knight_1793904621313_y9157p-2.webp",
+    "collection": "Incerto Haerere",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1795887662214,
+    "modifiedAt": 1795887793641,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Knight_1793904621313_y9157p-e6f7d075-2.webp",
+    "playerCharacter": true,
+    "statblockPath": "Characters/Marcus Aurelius Maximus.md"
+  }
+}

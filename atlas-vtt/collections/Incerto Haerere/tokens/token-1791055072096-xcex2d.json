@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "name": "Cashiya",
+    "imagePath": "atlas-vtt/assets/Warlock_1791055072095_jekp7h.webp",
+    "collection": "Incerto Haerere",
+    "tags": [
+      "Player"
+    ],
+    "showRing": true,
+    "type": "token",
+    "id": "token-1791055072096-xcex2d",
+    "createdAt": 1791055072096,
+    "modifiedAt": 1795380334191,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Warlock_1791055072095_jekp7h-e69cfbc5.webp",
+    "playerCharacter": true,
+    "statblockPath": "Characters/Team 2/Cashiya.md"
+  }
+}

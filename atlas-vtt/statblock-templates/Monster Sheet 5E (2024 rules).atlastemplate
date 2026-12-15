@@ -1,0 +1,1639 @@
+{
+  "format": "atlas-statblock-template",
+  "version": 1,
+  "id": "monster-sheet-5e-2024-rules-ujdiwr",
+  "description": "5E (2024 rules) monster stat block with traits, legendary actions, lair actions and tabbed spellcasting (innate, cantrips, levels 1-9).",
+  "diceSetId": "builtin:d20",
+  "derivedFrom": {
+    "templateId": "builtin:5e-2024-monster",
+    "revision": 5
+  },
+  "source": {
+    "system": "5E (2024 rules)",
+    "label": "SRD 5.2.1 · CC BY 4.0",
+    "licences": [
+      "CC-BY-4.0"
+    ],
+    "attribution": "This work includes material from the System Reference Document 5.2.1 (\"SRD 5.2.1\") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "sourceUrl": "https://www.dndbeyond.com/srd",
+    "modification": "Atlas VTT arranged the stat block structure as an editable template. Converted from a character sheet template into a monster stat block. Added tabbed spellcasting (innate, cantrips, levels 1-9) with casting time and components."
+  },
+  "fields": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "text"
+    },
+    {
+      "key": "image",
+      "label": "Portrait",
+      "type": "image"
+    },
+    {
+      "key": "creature_type",
+      "label": "Creature Type",
+      "type": "text",
+      "meaning": "creature-type"
+    },
+    {
+      "key": "size",
+      "label": "Size",
+      "type": "choice",
+      "meaning": "size",
+      "options": [
+        "Tiny",
+        "Small",
+        "Medium",
+        "Large",
+        "Huge",
+        "Gargantuan"
+      ],
+      "open": true
+    },
+    {
+      "key": "alignment",
+      "label": "Alignment",
+      "type": "text"
+    },
+    {
+      "key": "cr",
+      "label": "Challenge Rating",
+      "type": "text",
+      "meaning": "rating"
+    },
+    {
+      "key": "xp",
+      "label": "XP",
+      "type": "number"
+    },
+    {
+      "key": "pb",
+      "label": "Proficiency Bonus",
+      "type": "number"
+    },
+    {
+      "key": "ac",
+      "label": "Armor Class",
+      "type": "number",
+      "meaning": "armor"
+    },
+    {
+      "key": "initiative",
+      "label": "Initiative",
+      "type": "number",
+      "meaning": "initiative"
+    },
+    {
+      "key": "hp",
+      "label": "HP",
+      "type": "number",
+      "meaning": "hit-points"
+    },
+    {
+      "key": "hit_dice",
+      "label": "Hit Point Dice",
+      "type": "dice"
+    },
+    {
+      "key": "speed",
+      "label": "Speed",
+      "type": "text"
+    },
+    {
+      "key": "stats",
+      "label": "Abilities",
+      "type": "scores",
+      "slots": [
+        "Str",
+        "Dex",
+        "Con",
+        "Int",
+        "Wis",
+        "Cha"
+      ],
+      "slotKeys": [
+        "strength",
+        "dexterity",
+        "constitution",
+        "intelligence",
+        "wisdom",
+        "charisma"
+      ],
+      "rows": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "addRows": false,
+      "addColumns": false
+    },
+    {
+      "key": "saves",
+      "label": "Saving Throws",
+      "type": "pairs"
+    },
+    {
+      "key": "skills",
+      "label": "Skills",
+      "type": "pairs"
+    },
+    {
+      "key": "passive_perception",
+      "label": "Passive Perception",
+      "type": "number"
+    },
+    {
+      "key": "senses",
+      "label": "Senses",
+      "type": "text",
+      "meaning": "senses"
+    },
+    {
+      "key": "languages",
+      "label": "Languages",
+      "type": "text"
+    },
+    {
+      "key": "damage_vulnerabilities",
+      "label": "Vulnerabilities",
+      "type": "text"
+    },
+    {
+      "key": "damage_resistances",
+      "label": "Resistances",
+      "type": "text"
+    },
+    {
+      "key": "damage_immunities",
+      "label": "Damage Immunities",
+      "type": "text"
+    },
+    {
+      "key": "condition_immunities",
+      "label": "Condition Immunities",
+      "type": "text"
+    },
+    {
+      "key": "gear",
+      "label": "Gear",
+      "type": "text"
+    },
+    {
+      "key": "legendary_resistance",
+      "label": "Legendary Resistance",
+      "type": "counters",
+      "counterRows": []
+    },
+    {
+      "key": "legendary_action_pool",
+      "label": "Legendary Action Uses",
+      "type": "counters",
+      "counterRows": []
+    },
+    {
+      "key": "feature_uses",
+      "label": "Limited-Use Features",
+      "type": "counters",
+      "counterRows": []
+    },
+    {
+      "key": "trait_counters",
+      "label": "Trait Counters",
+      "type": "counters",
+      "counterRows": []
+    },
+    {
+      "key": "action_counters",
+      "label": "Action Counters",
+      "type": "counters",
+      "counterRows": []
+    },
+    {
+      "key": "traits",
+      "label": "Traits",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "uses",
+            "label": "Uses",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "key": "actions",
+      "label": "Actions",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "attack",
+            "label": "Attack",
+            "type": "dice"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "text"
+          },
+          {
+            "key": "save",
+            "label": "Save",
+            "type": "text"
+          },
+          {
+            "key": "uses",
+            "label": "Uses",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "key": "bonus_actions",
+      "label": "Bonus Actions",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "attack",
+            "label": "Attack",
+            "type": "dice"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "text"
+          },
+          {
+            "key": "save",
+            "label": "Save",
+            "type": "text"
+          },
+          {
+            "key": "uses",
+            "label": "Uses",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "key": "reactions",
+      "label": "Reactions",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "attack",
+            "label": "Attack",
+            "type": "dice"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "text"
+          },
+          {
+            "key": "save",
+            "label": "Save",
+            "type": "text"
+          },
+          {
+            "key": "uses",
+            "label": "Uses",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "key": "legendary_actions",
+      "label": "Legendary Actions",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "cost",
+            "label": "Cost",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "attack",
+            "label": "Attack",
+            "type": "dice"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "text"
+          },
+          {
+            "key": "save",
+            "label": "Save",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "key": "lair_actions",
+      "label": "Lair Actions",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "text"
+          },
+          {
+            "key": "save",
+            "label": "Save",
+            "type": "text"
+          },
+          {
+            "key": "effect",
+            "label": "Effect",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "key": "regional_effects",
+      "label": "Regional Effects",
+      "type": "entries"
+    },
+    {
+      "key": "spellcasting_ability",
+      "label": "Spellcasting Ability",
+      "type": "choice",
+      "options": [
+        "Intelligence",
+        "Wisdom",
+        "Charisma"
+      ]
+    },
+    {
+      "key": "spell_save_dc",
+      "label": "Spell Save DC",
+      "type": "number"
+    },
+    {
+      "key": "spell_attack_bonus",
+      "label": "Spell Attack Bonus",
+      "type": "number"
+    },
+    {
+      "key": "slots",
+      "label": "Spell Slots",
+      "type": "counters",
+      "counterRows": []
+    },
+    {
+      "key": "spells_innate",
+      "label": "Innate Spells",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "components",
+            "label": "Components",
+            "type": "text"
+          },
+          {
+            "key": "material",
+            "label": "Material",
+            "type": "text"
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "text"
+          },
+          {
+            "key": "save",
+            "label": "Save",
+            "type": "text"
+          },
+          {
+            "key": "effect",
+            "label": "Effect",
+            "type": "text"
+          },
+          {
+            "key": "uses",
+            "label": "Uses",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "key": "spells_cantrip",
+      "label": "Cantrips",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "components",
+            "label": "Components",
+            "type": "text"
+          },
+          {
+            "key": "material",
+            "label": "Material",
+            "type": "text"
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "text"
+          },
+          {
+            "key": "save",
+            "label": "Save",
+            "type": "text"
+          },
+          {
+            "key": "effect",
+            "label": "Effect",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "key": "spells_l1",
+      "label": "1st-Level Spells",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "components",
+            "label": "Components",
+            "type": "text"
+          },
+          {
+            "key": "material",
+            "label": "Material",
+            "type": "text"
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "text"
+          },
+          {
+            "key": "save",
+            "label": "Save",
+            "type": "text"
+          },
+          {
+            "key": "effect",
+            "label": "Effect",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "key": "spells_l2",
+      "label": "2nd-Level Spells",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "components",
+            "label": "Components",
+            "type": "text"
+          },
+          {
+            "key": "material",
+            "label": "Material",
+            "type": "text"
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "text"
+          },
+          {
+            "key": "save",
+            "label": "Save",
+            "type": "text"
+          },
+          {
+            "key": "effect",
+            "label": "Effect",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "key": "spells_l3",
+      "label": "3rd-Level Spells",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "components",
+            "label": "Components",
+            "type": "text"
+          },
+          {
+            "key": "material",
+            "label": "Material",
+            "type": "text"
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "text"
+          },
+          {
+            "key": "save",
+            "label": "Save",
+            "type": "text"
+          },
+          {
+            "key": "effect",
+            "label": "Effect",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "key": "spells_l4",
+      "label": "4th-Level Spells",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "components",
+            "label": "Components",
+            "type": "text"
+          },
+          {
+            "key": "material",
+            "label": "Material",
+            "type": "text"
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "text"
+          },
+          {
+            "key": "save",
+            "label": "Save",
+            "type": "text"
+          },
+          {
+            "key": "effect",
+            "label": "Effect",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "key": "spells_l5",
+      "label": "5th-Level Spells",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "components",
+            "label": "Components",
+            "type": "text"
+          },
+          {
+            "key": "material",
+            "label": "Material",
+            "type": "text"
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "text"
+          },
+          {
+            "key": "save",
+            "label": "Save",
+            "type": "text"
+          },
+          {
+            "key": "effect",
+            "label": "Effect",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "key": "spells_l6",
+      "label": "6th-Level Spells",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "components",
+            "label": "Components",
+            "type": "text"
+          },
+          {
+            "key": "material",
+            "label": "Material",
+            "type": "text"
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "text"
+          },
+          {
+            "key": "save",
+            "label": "Save",
+            "type": "text"
+          },
+          {
+            "key": "effect",
+            "label": "Effect",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "key": "spells_l7",
+      "label": "7th-Level Spells",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "components",
+            "label": "Components",
+            "type": "text"
+          },
+          {
+            "key": "material",
+            "label": "Material",
+            "type": "text"
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "text"
+          },
+          {
+            "key": "save",
+            "label": "Save",
+            "type": "text"
+          },
+          {
+            "key": "effect",
+            "label": "Effect",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "key": "spells_l8",
+      "label": "8th-Level Spells",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "components",
+            "label": "Components",
+            "type": "text"
+          },
+          {
+            "key": "material",
+            "label": "Material",
+            "type": "text"
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "text"
+          },
+          {
+            "key": "save",
+            "label": "Save",
+            "type": "text"
+          },
+          {
+            "key": "effect",
+            "label": "Effect",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "key": "spells_l9",
+      "label": "9th-Level Spells",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "components",
+            "label": "Components",
+            "type": "text"
+          },
+          {
+            "key": "material",
+            "label": "Material",
+            "type": "text"
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "text"
+          },
+          {
+            "key": "save",
+            "label": "Save",
+            "type": "text"
+          },
+          {
+            "key": "effect",
+            "label": "Effect",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "key": "notes",
+      "label": "Tactics & Notes",
+      "type": "markdown"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "markdown",
+      "meaning": "description"
+    }
+  ],
+  "header": {
+    "hidden": [
+      "type",
+      "description"
+    ]
+  },
+  "layout": {
+    "maxColumns": 2,
+    "columnWidth": 22,
+    "blocks": [
+      {
+        "id": "c5line01",
+        "type": "line",
+        "fields": [
+          "cr",
+          "xp",
+          "pb"
+        ],
+        "pattern": "CR {cr}[ ({xp} XP)][ · PB {pb|signed}]"
+      },
+      {
+        "id": "c5line02",
+        "type": "line",
+        "fields": [
+          "size",
+          "creature_type",
+          "alignment"
+        ],
+        "pattern": "{size} {creature_type}[, {alignment}]"
+      },
+      {
+        "id": "c5divid1",
+        "type": "divider"
+      },
+      {
+        "id": "c5met001",
+        "type": "metric",
+        "heading": "Combat & Defense",
+        "fields": [
+          "ac",
+          "initiative",
+          "speed"
+        ],
+        "rollable": true
+      },
+      {
+        "id": "uwtha4rd",
+        "type": "divider"
+      },
+      {
+        "id": "c5stats0",
+        "type": "scores",
+        "field": "stats",
+        "orientation": "table",
+        "perLine": 3,
+        "columns": [
+          {
+            "label": "Mod",
+            "formula": "floor((value - 10) / 2)",
+            "display": "signed"
+          },
+          {
+            "label": "Save",
+            "field": "saves",
+            "formula": "floor((value - 10) / 2)",
+            "display": "signed"
+          }
+        ],
+        "rollable": true
+      },
+      {
+        "id": "c5skill0",
+        "type": "pairs",
+        "field": "skills",
+        "label": "Skills",
+        "display": "signed",
+        "whenEmpty": "hide"
+      },
+      {
+        "id": "9y6oth45",
+        "type": "divider"
+      },
+      {
+        "id": "c5vuln00",
+        "type": "stat",
+        "field": "damage_vulnerabilities",
+        "label": "Vulnerabilities",
+        "look": "run-in",
+        "whenEmpty": "hide"
+      },
+      {
+        "id": "c5resi00",
+        "type": "stat",
+        "field": "damage_resistances",
+        "label": "Resistances",
+        "look": "run-in",
+        "whenEmpty": "hide"
+      },
+      {
+        "id": "c5immu00",
+        "type": "stat",
+        "field": "damage_immunities",
+        "label": "Immunities",
+        "look": "run-in",
+        "pattern": "{damage_immunities, condition_immunities|join:; }",
+        "whenEmpty": "hide"
+      },
+      {
+        "id": "c5gear00",
+        "type": "stat",
+        "field": "gear",
+        "look": "run-in",
+        "whenEmpty": "hide"
+      },
+      {
+        "id": "c5sense0",
+        "type": "stat",
+        "field": "senses",
+        "look": "run-in",
+        "pattern": "[{senses}; ]Passive Perception {passive_perception}"
+      },
+      {
+        "id": "c5lang00",
+        "type": "stat",
+        "field": "languages",
+        "look": "run-in",
+        "whenEmpty": "fallback",
+        "fallback": "None"
+      },
+      {
+        "id": "c5legr00",
+        "type": "counters",
+        "field": "legendary_resistance",
+        "label": "Legendary Resistance",
+        "whenEmpty": "hide"
+      },
+      {
+        "id": "c5legp00",
+        "type": "counters",
+        "field": "legendary_action_pool",
+        "label": "Legendary Actions",
+        "whenEmpty": "hide"
+      },
+      {
+        "id": "c5cres01",
+        "type": "counters",
+        "field": "feature_uses",
+        "label": "Limited-Use Features",
+        "whenEmpty": "hide"
+      },
+      {
+        "id": "8x6b5kev",
+        "type": "tabs",
+        "heading": "Features & Actions",
+        "blocks": [
+          {
+            "id": "c5cfsec0",
+            "type": "section",
+            "heading": "Traits",
+            "blocks": [
+              {
+                "id": "trcnt001",
+                "type": "counters",
+                "field": "trait_counters",
+                "label": "Trait Uses",
+                "whenEmpty": "hide"
+              },
+              {
+                "id": "c5cfeat0",
+                "type": "entries",
+                "field": "traits",
+                "addLabel": "Add trait"
+              }
+            ]
+          },
+          {
+            "id": "64pxvbqo",
+            "type": "section",
+            "heading": "Actions",
+            "blocks": [
+              {
+                "id": "accnt001",
+                "type": "counters",
+                "field": "action_counters",
+                "label": "Action Uses",
+                "whenEmpty": "hide"
+              },
+              {
+                "id": "xb5gzm1o",
+                "type": "entries",
+                "field": "actions"
+              }
+            ]
+          },
+          {
+            "id": "1v8b57jv",
+            "type": "section",
+            "heading": "Bonus Actions",
+            "blocks": [
+              {
+                "id": "39i7r1vx",
+                "type": "entries",
+                "field": "bonus_actions"
+              }
+            ]
+          },
+          {
+            "id": "bla4m233",
+            "type": "section",
+            "heading": "Reactions",
+            "blocks": [
+              {
+                "id": "oxlg3f9r",
+                "type": "entries",
+                "field": "reactions"
+              }
+            ]
+          },
+          {
+            "id": "c5lgsec0",
+            "type": "section",
+            "heading": "Legendary Actions",
+            "blocks": [
+              {
+                "id": "c5lgact0",
+                "type": "entries",
+                "field": "legendary_actions"
+              }
+            ]
+          },
+          {
+            "id": "c5lrsec0",
+            "type": "section",
+            "heading": "Lair Actions",
+            "blocks": [
+              {
+                "id": "c5lract0",
+                "type": "entries",
+                "field": "lair_actions"
+              }
+            ]
+          },
+          {
+            "id": "c5rgsec0",
+            "type": "section",
+            "heading": "Regional Effects",
+            "blocks": [
+              {
+                "id": "c5rgeff0",
+                "type": "entries",
+                "field": "regional_effects"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "c5row004",
+        "type": "row",
+        "align": "start",
+        "blocks": [
+          {
+            "id": "c5scast0",
+            "type": "stat",
+            "field": "spellcasting_ability",
+            "look": "run-in",
+            "whenEmpty": "hide"
+          },
+          {
+            "id": "c5spdc00",
+            "type": "stat",
+            "field": "spell_save_dc",
+            "look": "run-in",
+            "whenEmpty": "hide"
+          },
+          {
+            "id": "c5spatk0",
+            "type": "stat",
+            "field": "spell_attack_bonus",
+            "look": "run-in",
+            "pattern": "{spell_attack_bonus|signed}",
+            "whenEmpty": "hide"
+          }
+        ]
+      },
+      {
+        "id": "c5slots0",
+        "type": "counters",
+        "field": "slots",
+        "label": "Spell Slots",
+        "whenEmpty": "hide"
+      },
+      {
+        "id": "spltabs0",
+        "type": "tabs",
+        "heading": "Spells",
+        "whenEmpty": "hide",
+        "blocks": [
+          {
+            "id": "spsec000",
+            "type": "section",
+            "heading": "Innate",
+            "whenEmpty": "hide",
+            "blocks": [
+              {
+                "id": "spent000",
+                "type": "entries",
+                "field": "spells_innate",
+                "addLabel": "Add spell",
+                "whenEmpty": "hide"
+              }
+            ]
+          },
+          {
+            "id": "spsec001",
+            "type": "section",
+            "heading": "Cantrips",
+            "whenEmpty": "hide",
+            "blocks": [
+              {
+                "id": "spent001",
+                "type": "entries",
+                "field": "spells_cantrip",
+                "addLabel": "Add spell",
+                "whenEmpty": "hide"
+              }
+            ]
+          },
+          {
+            "id": "spsec002",
+            "type": "section",
+            "heading": "1st",
+            "whenEmpty": "hide",
+            "blocks": [
+              {
+                "id": "spent002",
+                "type": "entries",
+                "field": "spells_l1",
+                "addLabel": "Add spell",
+                "whenEmpty": "hide"
+              }
+            ]
+          },
+          {
+            "id": "spsec003",
+            "type": "section",
+            "heading": "2nd",
+            "whenEmpty": "hide",
+            "blocks": [
+              {
+                "id": "spent003",
+                "type": "entries",
+                "field": "spells_l2",
+                "addLabel": "Add spell",
+                "whenEmpty": "hide"
+              }
+            ]
+          },
+          {
+            "id": "spsec004",
+            "type": "section",
+            "heading": "3rd",
+            "whenEmpty": "hide",
+            "blocks": [
+              {
+                "id": "spent004",
+                "type": "entries",
+                "field": "spells_l3",
+                "addLabel": "Add spell",
+                "whenEmpty": "hide"
+              }
+            ]
+          },
+          {
+            "id": "spsec005",
+            "type": "section",
+            "heading": "4th",
+            "whenEmpty": "hide",
+            "blocks": [
+              {
+                "id": "spent005",
+                "type": "entries",
+                "field": "spells_l4",
+                "addLabel": "Add spell",
+                "whenEmpty": "hide"
+              }
+            ]
+          },
+          {
+            "id": "spsec006",
+            "type": "section",
+            "heading": "5th",
+            "whenEmpty": "hide",
+            "blocks": [
+              {
+                "id": "spent006",
+                "type": "entries",
+                "field": "spells_l5",
+                "addLabel": "Add spell",
+                "whenEmpty": "hide"
+              }
+            ]
+          },
+          {
+            "id": "spsec007",
+            "type": "section",
+            "heading": "6th",
+            "whenEmpty": "hide",
+            "blocks": [
+              {
+                "id": "spent007",
+                "type": "entries",
+                "field": "spells_l6",
+                "addLabel": "Add spell",
+                "whenEmpty": "hide"
+              }
+            ]
+          },
+          {
+            "id": "spsec008",
+            "type": "section",
+            "heading": "7th",
+            "whenEmpty": "hide",
+            "blocks": [
+              {
+                "id": "spent008",
+                "type": "entries",
+                "field": "spells_l7",
+                "addLabel": "Add spell",
+                "whenEmpty": "hide"
+              }
+            ]
+          },
+          {
+            "id": "spsec009",
+            "type": "section",
+            "heading": "8th",
+            "whenEmpty": "hide",
+            "blocks": [
+              {
+                "id": "spent009",
+                "type": "entries",
+                "field": "spells_l8",
+                "addLabel": "Add spell",
+                "whenEmpty": "hide"
+              }
+            ]
+          },
+          {
+            "id": "spsec010",
+            "type": "section",
+            "heading": "9th",
+            "whenEmpty": "hide",
+            "blocks": [
+              {
+                "id": "spent010",
+                "type": "entries",
+                "field": "spells_l9",
+                "addLabel": "Add spell",
+                "whenEmpty": "hide"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cpe2bd6o",
+        "type": "text",
+        "field": "notes",
+        "heading": "Tactics & Notes",
+        "whenEmpty": "hide"
+      }
+    ]
+  },
+  "sample": {
+    "name": "Monster name",
+    "size": "Medium",
+    "creature_type": "Humanoid (Goblinoid)",
+    "alignment": "Chaotic Neutral",
+    "cr": "1/4",
+    "xp": 50,
+    "pb": 2,
+    "ac": 15,
+    "initiative": 2,
+    "hp": 10,
+    "hit_dice": "3d6",
+    "speed": "30 ft.",
+    "stats": [
+      8,
+      14,
+      10,
+      10,
+      8,
+      8
+    ],
+    "passive_perception": 9,
+    "senses": "Darkvision 60 ft.",
+    "languages": "Common, Goblin"
+  },
+  "recovery": [
+    {
+      "id": "turn-start",
+      "name": "Start of its turn",
+      "rules": [
+        {
+          "target": {
+            "kind": "counters",
+            "field": "legendary_action_pool",
+            "rows": "all"
+          },
+          "does": "full"
+        }
+      ]
+    },
+    {
+      "id": "long-rest",
+      "name": "Long rest / Dawn",
+      "rules": [
+        {
+          "target": {
+            "kind": "resource",
+            "field": "hp"
+          },
+          "does": "full"
+        },
+        {
+          "target": {
+            "kind": "counters",
+            "field": "legendary_resistance",
+            "rows": "all"
+          },
+          "does": "full"
+        },
+        {
+          "target": {
+            "kind": "counters",
+            "field": "legendary_action_pool",
+            "rows": "all"
+          },
+          "does": "full"
+        },
+        {
+          "target": {
+            "kind": "counters",
+            "field": "feature_uses",
+            "rows": "all"
+          },
+          "does": "full"
+        },
+        {
+          "target": {
+            "kind": "counters",
+            "field": "trait_counters",
+            "rows": "all"
+          },
+          "does": "full"
+        },
+        {
+          "target": {
+            "kind": "counters",
+            "field": "action_counters",
+            "rows": "all"
+          },
+          "does": "full"
+        },
+        {
+          "target": {
+            "kind": "counters",
+            "field": "slots",
+            "rows": "all"
+          },
+          "does": "full"
+        }
+      ]
+    }
+  ]
+}

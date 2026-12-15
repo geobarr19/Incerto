@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "sound-v3g3i4k3de",
+  "name": "Scary Laugh Sound Effect",
+  "tags": [
+    "Sound Effect"
+  ],
+  "createdAt": 1794431280493,
+  "modifiedAt": 1794574969982,
+  "audioPath": "atlas-vtt/sounds/ambience/Scary Laugh Sound Effect.opus",
+  "audioSize": 95704,
+  "kind": "ambience"
+}

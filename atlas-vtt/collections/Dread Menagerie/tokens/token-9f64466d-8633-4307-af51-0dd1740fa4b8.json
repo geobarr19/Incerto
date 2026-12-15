@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Sphinx of Lore",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "celestial"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/sphinx-of-lore.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Sphinx of Lore.md",
+    "size": 1.5,
+    "id": "token-9f64466d-8633-4307-af51-0dd1740fa4b8",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/sphinx-of-lore-601b595c.webp"
+  }
+}

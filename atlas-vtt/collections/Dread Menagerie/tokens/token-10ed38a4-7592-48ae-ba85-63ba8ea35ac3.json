@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Lamia",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/lamia.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Lamia.md",
+    "size": 1.5,
+    "id": "token-10ed38a4-7592-48ae-ba85-63ba8ea35ac3",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/lamia-5404e857.webp"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-class-rogue",
+    "name": "Rogue",
+    "imagePath": "atlas-vtt/assets/Rogue_1793904621316_pz57ch.webp",
+    "collection": "Default",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Rogue_1793904621316_pz57ch-9d2afa8b.webp"
+  }
+}

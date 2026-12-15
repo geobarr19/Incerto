@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Yeth Hound",
+    "imagePath": "atlas-vtt/assets/Yeth_Hound_1791896696484_7hfvhr.webp",
+    "size": 1.5,
+    "statblockPath": "Enemies & Hazards/Yeth Hound.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Yeth_Hound_1791896696484_7hfvhr-2ddc8b30.webp",
+    "id": "token-1791896696485-nhsdw6",
+    "createdAt": 1791896696485,
+    "modifiedAt": 1791896696485
+  }
+}

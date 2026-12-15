@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Baboon",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/baboon.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Baboon.md",
+    "size": 1,
+    "id": "token-cf9a9046-6000-4ef9-bb26-5be9d2f86843",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/baboon-a35cf300.webp"
+  }
+}

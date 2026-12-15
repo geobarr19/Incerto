@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Blood Hawk",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/blood-hawk.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Blood Hawk.md",
+    "size": 1,
+    "id": "token-2b58deb0-8be6-47d2-b5aa-4bdc55858130",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/blood-hawk-07f7e26f.webp"
+  }
+}

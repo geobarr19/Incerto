@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-iron-construct",
+    "name": "Iron Construct",
+    "imagePath": "atlas-vtt/assets/Iron_Construct_1793904621684_674kk0.webp",
+    "collection": "Default",
+    "tags": [
+      "Constructs"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Iron Golem.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Iron_Construct_1793904621684_674kk0-acfb6b0d.webp"
+  }
+}

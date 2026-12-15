@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Cloud Giant",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "giant"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/cloud-giant.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Cloud Giant.md",
+    "size": 2,
+    "id": "token-44724b29-7d11-4de7-aba8-6463359e09cd",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/cloud-giant-52625980.webp"
+  }
+}

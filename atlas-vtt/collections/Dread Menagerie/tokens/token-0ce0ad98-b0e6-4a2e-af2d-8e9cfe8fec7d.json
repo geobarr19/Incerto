@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Vulture",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/vulture.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Vulture.md",
+    "size": 1,
+    "id": "token-0ce0ad98-b0e6-4a2e-af2d-8e9cfe8fec7d",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/vulture-bdb65c78.webp"
+  }
+}

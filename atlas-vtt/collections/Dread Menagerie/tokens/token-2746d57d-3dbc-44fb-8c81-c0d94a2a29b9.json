@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Hippogriff",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/hippogriff.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Hippogriff.md",
+    "size": 1.5,
+    "id": "token-2746d57d-3dbc-44fb-8c81-c0d94a2a29b9",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/hippogriff-81747b11.webp"
+  }
+}

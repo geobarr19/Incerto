@@ -1,0 +1,117 @@
+{
+  "size": {
+    "w": 1800,
+    "h": 1254
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [
+    {
+      "id": "swb_9dar7i",
+      "type": "switch",
+      "layer": "default",
+      "x": 0.34331759822987057,
+      "y": 0.3723844478957311,
+      "iconKey": "pinBlue",
+      "switchRotate": true
+    }
+  ],
+  "bases": [
+    {
+      "path": "tepest map.png"
+    }
+  ],
+  "overlays": [],
+  "activeBase": "tepest map.png",
+  "measurement": {
+    "scales": {
+      "tepest map.png": 13.899911768418223
+    },
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [
+      "tt-qea36p",
+      "tt-7r98v3"
+    ],
+    "travelDaysEnabled": true,
+    "displayUnit": "km",
+    "metersPerPixel": 13.899911768418223
+  },
+  "pinSizeOverrides": {
+    "pinRed": 30
+  },
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "showGrids": true
+  },
+  "textLayers": [],
+  "deleted": [
+    {
+      "id": "undo_f6r5g2",
+      "label": "Delete pin",
+      "createdAt": "2026-09-20T17:54:12.281Z",
+      "payload": {
+        "kind": "marker",
+        "marker": {
+          "type": "pin",
+          "id": "marker_poqzs1",
+          "x": 0.08877629456407592,
+          "y": 0.27485611278246547,
+          "layer": "default",
+          "link": "",
+          "iconKey": "pinRed",
+          "tooltip": "Walnut",
+          "iconColor": "#7f551a"
+        },
+        "index": 1
+      }
+    },
+    {
+      "id": "undo_7acygs",
+      "label": "Delete pin",
+      "createdAt": "2026-09-20T17:54:11.034Z",
+      "payload": {
+        "kind": "marker",
+        "marker": {
+          "type": "pin",
+          "id": "marker_zh9g0r",
+          "x": 0.10880509272792231,
+          "y": 0.22046522160947,
+          "layer": "default",
+          "link": "",
+          "iconKey": "pinRed",
+          "tooltip": "Mistletoe",
+          "iconColor": "#1a8936"
+        },
+        "index": 2
+      }
+    },
+    {
+      "id": "undo_fbgob9",
+      "label": "Delete pin",
+      "createdAt": "2026-09-20T17:54:09.714Z",
+      "payload": {
+        "kind": "marker",
+        "marker": {
+          "type": "pin",
+          "id": "marker_9qubzb",
+          "x": 0.3726556626269308,
+          "y": 0.4506099824531594,
+          "layer": "default",
+          "link": "",
+          "iconKey": "pinRed",
+          "tooltip": "Abandoned House - Wisp trial"
+        },
+        "index": 3
+      }
+    }
+  ]
+}

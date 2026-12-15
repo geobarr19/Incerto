@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "campaignId": "4ae787ca-8ce3-49bf-9204-7761372e4345",
+  "characters": {
+    "token-1791394162760-qmkl5o": {
+      "resources": {
+        "hp": {
+          "current": 21,
+          "max": 21
+        },
+        "ac": {
+          "current": 16,
+          "max": 16
+        },
+        "1st-spell-slots": {
+          "current": 2,
+          "max": 2
+        },
+        "2nd-spell-slots": {
+          "current": 1,
+          "max": 1
+        },
+        "temp-hp": {
+          "current": 21,
+          "max": 21
+        }
+      }
+    },
+    "token-1791394162760-lp92ui": {
+      "resources": {
+        "hp": {
+          "current": 20,
+          "max": 20
+        }
+      }
+    },
+    "token-1791055072096-xcex2d": {
+      "resources": {
+        "hp": {
+          "current": 0,
+          "max": 15
+        },
+        "ac": {
+          "current": 13,
+          "max": 13
+        }
+      }
+    },
+    "token-1791055072094-jchbrj": {
+      "resources": {
+        "hp": {
+          "current": 12,
+          "max": 20
+        },
+        "ac": {
+          "current": 15,
+          "max": 15
+        }
+      }
+    },
+    "token-1792245823187-21uu0n": {
+      "resources": {
+        "hp": {
+          "current": 13,
+          "max": 20
+        },
+        "ac": {
+          "current": 18,
+          "max": 18
+        }
+      }
+    }
+  }
+}

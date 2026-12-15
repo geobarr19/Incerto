@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-frost-giant",
+    "name": "Frost Giant",
+    "imagePath": "atlas-vtt/assets/Frost_Giant_1793904621536_6jqh6i.webp",
+    "collection": "Default",
+    "tags": [
+      "Giants"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Frost Giant.md",
+    "size": 2,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Frost_Giant_1793904621536_6jqh6i-b882e19a.webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-grizzly-bear",
+    "name": "Grizzly Bear",
+    "imagePath": "atlas-vtt/assets/Grizzly_Bear_1793904621635_1rkia7.webp",
+    "collection": "Default",
+    "tags": [
+      "Beasts"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Brown Bear.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Grizzly_Bear_1793904621635_1rkia7-a4ae6c79.webp"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-1795380080254-u6819x",
+    "name": "Ranger",
+    "imagePath": "atlas-vtt/assets/Ranger_1793904621315_xwhfjg-2.webp",
+    "collection": "Incerto Haerere",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1795380080273,
+    "modifiedAt": 1795380143226,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Ranger_1793904621315_xwhfjg-2830ff52-2.webp",
+    "statblockPath": "Characters/Team 2/Valaerion.md"
+  }
+}

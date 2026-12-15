@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Silver Dragon Wyrmling",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "dragon"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/silver-dragon-wyrmling.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Silver Dragon Wyrmling.md",
+    "size": 1,
+    "id": "token-3cdf5fec-8cc2-4283-82e3-9565c9673ddd",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/silver-dragon-wyrmling-44d534c4.webp"
+  }
+}

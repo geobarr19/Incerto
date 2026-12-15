@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Clay Golem",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "construct"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/clay-golem.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Clay Golem.md",
+    "size": 1.5,
+    "id": "token-622564ab-044b-4242-a797-d20438ef71c4",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/clay-golem-40eb3599.webp"
+  }
+}

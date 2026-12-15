@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-crypt-guardian",
+    "name": "Crypt Guardian",
+    "imagePath": "atlas-vtt/assets/Crypt_Guardian_1793904621439_yg37wh.webp",
+    "collection": "Default",
+    "tags": [
+      "Undead"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Crypt Guardian.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Crypt_Guardian_1793904621439_yg37wh-aae3f875.webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-blood-elk",
+    "name": "Blood Elk",
+    "imagePath": "atlas-vtt/assets/Blood_Elk_1793904621369_vt302g.webp",
+    "collection": "Default",
+    "tags": [
+      "Monsters"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Giant Elk.md",
+    "size": 2,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Blood_Elk_1793904621369_vt302g-b8ec0da3.webp"
+  }
+}

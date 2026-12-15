@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Chuul",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "aberration"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/chuul.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Chuul.md",
+    "size": 1.5,
+    "id": "token-eb3c99bf-6521-425b-bfc4-32b63af1f23c",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/chuul-6948b0da.webp"
+  }
+}

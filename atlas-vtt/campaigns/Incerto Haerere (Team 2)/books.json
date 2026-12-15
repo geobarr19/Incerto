@@ -1,0 +1,691 @@
+{
+  "format": 1,
+  "campaignId": "4ae787ca-8ce3-49bf-9204-7761372e4345",
+  "books": {
+    "token-1791055072096-xcex2d": {
+      "items": [
+        {
+          "id": "f0a8c9922478e585df95d5c3",
+          "name": "Weaver’s Tools",
+          "type": "Artisan’s Tools",
+          "rarity": null,
+          "tone": null,
+          "price": "1 gp",
+          "description": "**Utilize:** mend a tear in clothing (DC 10), sew a Tiny design (DC 10). **Craft:** Padded Armor, Basket, Bedroll, Blanket, Fine Clothes, Net, Robes, Rope, Sack, String, Tent, Traveler’s Clothes.",
+          "properties": [
+            {
+              "label": "Weight",
+              "value": "5 lb"
+            },
+            {
+              "label": "Ability",
+              "value": "DEX"
+            },
+            {
+              "label": "Name",
+              "value": "Weaver’s Tools"
+            }
+          ],
+          "at": 1792755715843
+        },
+        {
+          "id": "b131b6b177636adfe29bbd21",
+          "name": "Ink Pen",
+          "type": "Writing",
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": null,
+          "properties": [
+            {
+              "label": "Cost_gp",
+              "value": "0.02"
+            },
+            {
+              "label": "Weight_lb",
+              "value": "0"
+            },
+            {
+              "label": "Name",
+              "value": "Ink Pen"
+            }
+          ],
+          "at": 1792755755658
+        },
+        {
+          "id": "74d1ca2489f3f0352ec835c2",
+          "name": "Rope",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": null,
+          "properties": [
+            {
+              "label": "Price",
+              "value": "1"
+            },
+            {
+              "label": "Weight",
+              "value": "5"
+            },
+            {
+              "label": "Notes",
+              "value": "50 ft"
+            },
+            {
+              "label": "Name",
+              "value": "Rope"
+            }
+          ],
+          "at": 1792755939275
+        },
+        {
+          "id": "242a5b406ed373a05616012d",
+          "name": "Blanket",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": null,
+          "properties": [
+            {
+              "label": "Price",
+              "value": "0.5"
+            },
+            {
+              "label": "Weight",
+              "value": "3"
+            },
+            {
+              "label": "Name",
+              "value": "Blanket"
+            }
+          ],
+          "at": 1792755966308
+        },
+        {
+          "id": "583290368d133bb3d0f6b84f",
+          "name": "Clothes, Fine",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": null,
+          "properties": [
+            {
+              "label": "Price",
+              "value": "15"
+            },
+            {
+              "label": "Weight",
+              "value": "6"
+            },
+            {
+              "label": "Name",
+              "value": "Clothes, Fine"
+            }
+          ],
+          "at": 1792755986408
+        },
+        {
+          "id": "c892a05758b99ca077dabbae",
+          "name": "Silk",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "0,5",
+          "description": null,
+          "properties": [
+            {
+              "label": "Name",
+              "value": "Silk"
+            }
+          ],
+          "at": 1792756113361
+        },
+        {
+          "id": "28ffaf8c0c85b4a2e5de0889",
+          "name": "Dagger",
+          "type": "(Simple melee weapon)",
+          "rarity": null,
+          "tone": null,
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Damage",
+              "value": "1d4 Piercing"
+            },
+            {
+              "label": "Properties",
+              "value": "Finesse, Light, Thrown (Range 20/60)"
+            },
+            {
+              "label": "Mastery",
+              "value": "Nick"
+            },
+            {
+              "label": "Weight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1792756167128
+        },
+        {
+          "id": "05bf314b0419bfdcbcf9e0d4",
+          "name": "Whip",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Damage",
+              "value": "1d4 Slashing"
+            },
+            {
+              "label": "Properties",
+              "value": "Finesse, Reach"
+            },
+            {
+              "label": "Mastery",
+              "value": "Slow"
+            },
+            {
+              "label": "Weight",
+              "value": "3 lb."
+            }
+          ],
+          "at": 1792756182594
+        },
+        {
+          "id": "99b5588aae8c319d40794316",
+          "name": "Leather",
+          "type": "Light",
+          "rarity": null,
+          "tone": null,
+          "price": "10 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Properties",
+              "value": "AC 11 + Dex modifier. Don 1 min, doff 1 min"
+            },
+            {
+              "label": "Weight",
+              "value": "10"
+            },
+            {
+              "label": "Name",
+              "value": "Leather"
+            }
+          ],
+          "at": 1792756355927
+        }
+      ],
+      "notes": [],
+      "pins": [],
+      "purse": [
+        {
+          "name": "gp",
+          "amount": 15
+        }
+      ],
+      "slots": {
+        "hidden": [],
+        "own": []
+      },
+      "equipped": [
+        {
+          "slot": "main-hand",
+          "item": "28ffaf8c0c85b4a2e5de0889"
+        },
+        {
+          "slot": "belt",
+          "item": "05bf314b0419bfdcbcf9e0d4"
+        },
+        {
+          "slot": "armour",
+          "item": "99b5588aae8c319d40794316"
+        }
+      ]
+    },
+    "token-1792245823187-21uu0n": {
+      "items": [
+        {
+          "id": "de407e56defa4bcf7f1127a7",
+          "name": "Chain Mail",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "75 GP",
+          "description": "AC 16. Needs Str 13. Stealth disadvantage. Don 10 min, doff 5 min",
+          "properties": [],
+          "at": 1795612933416
+        },
+        {
+          "id": "d01cb05480d3da89a009e245",
+          "name": "Shield",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "10 GP",
+          "description": "+2 AC. Don or doff as a Utilize action",
+          "properties": [],
+          "at": 1795612981599
+        },
+        {
+          "id": "f30ff2b8118970a84ef70ad7",
+          "name": "Longsword",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "15 GP",
+          "description": null,
+          "properties": [],
+          "at": 1795612992400
+        },
+        {
+          "id": "0b7ca96ac942b0949ad8308b",
+          "name": "Javelin",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "0.5 GP",
+          "description": null,
+          "properties": [],
+          "at": 1795613094600
+        },
+        {
+          "id": "ee67c6758720d7010f78f9fc",
+          "name": "Holy Symbol Amulet",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "1 GP",
+          "description": null,
+          "properties": [],
+          "at": 1795613122882
+        },
+        {
+          "id": "b94d21a48fc774e32ba3edc3",
+          "name": "Costume",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "5 GP",
+          "description": null,
+          "properties": [],
+          "at": 1795613287100
+        },
+        {
+          "id": "68dad63c8073b00212a4508b",
+          "name": "Mirror",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "0.1 GP",
+          "description": null,
+          "properties": [],
+          "at": 1795613295383
+        },
+        {
+          "id": "3356fc8be0c2f556e4dad430",
+          "name": "Perfume (vial)",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "5 GP",
+          "description": null,
+          "properties": [],
+          "at": 1795613316817
+        },
+        {
+          "id": "6728d56969caf59d8db19b04",
+          "name": "Clothes, Traveler’s",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "2 GP",
+          "description": null,
+          "properties": [],
+          "at": 1795613323900
+        },
+        {
+          "id": "f32e58bc4019bd6d5f263c7d",
+          "name": "Priest's Pack",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "33 GP",
+          "description": "Contains backpack, blanket, holy water, lamp, 7 rations, robe, tinderbox",
+          "properties": [],
+          "at": 1795613366250
+        }
+      ],
+      "notes": [],
+      "pins": [],
+      "purse": [
+        {
+          "name": "Javelin",
+          "amount": 6
+        }
+      ],
+      "slots": {
+        "hidden": [],
+        "own": []
+      },
+      "equipped": [
+        {
+          "slot": "armour",
+          "item": "de407e56defa4bcf7f1127a7"
+        },
+        {
+          "slot": "main-hand",
+          "item": "f30ff2b8118970a84ef70ad7"
+        },
+        {
+          "slot": "off-hand",
+          "item": "d01cb05480d3da89a009e245"
+        },
+        {
+          "slot": "ammunition",
+          "item": "0b7ca96ac942b0949ad8308b"
+        },
+        {
+          "slot": "neck",
+          "item": "ee67c6758720d7010f78f9fc"
+        },
+        {
+          "slot": "body",
+          "item": "6728d56969caf59d8db19b04"
+        }
+      ]
+    },
+    "token-1791055072094-jchbrj": {
+      "items": [
+        {
+          "id": "31aa2ffb38bd5bf6d6983871",
+          "name": "Studded Leather",
+          "type": "Light Armor",
+          "rarity": null,
+          "tone": null,
+          "price": "45 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Properties",
+              "value": "AC 12 + Dex modifier. Don 1 min, doff 1 min"
+            }
+          ],
+          "at": 1795610962991
+        },
+        {
+          "id": "f53129c15959d1897b50fb8b",
+          "name": "Light Crossbow",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "25 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Damage",
+              "value": "1d8 Piercing"
+            },
+            {
+              "label": "Properties",
+              "value": "Ammunition (Range 80/320; Bolt), Loading, Two-Handed"
+            },
+            {
+              "label": "Mastery",
+              "value": "Slow"
+            }
+          ],
+          "at": 1795610985208
+        },
+        {
+          "id": "2e848d214bcc0f4476aab037",
+          "name": "Battleaxe",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "10 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Damage",
+              "value": "1d8 Slashing"
+            },
+            {
+              "label": "Properties",
+              "value": "Versatile (1d10)"
+            },
+            {
+              "label": "Mastery",
+              "value": "Topple"
+            }
+          ],
+          "at": 1795610998290
+        },
+        {
+          "id": "e00a4d800fc23853c834a948",
+          "name": "Robe",
+          "type": "Clothing",
+          "rarity": null,
+          "tone": null,
+          "price": "1 GP",
+          "description": null,
+          "properties": [],
+          "at": 1795611392122
+        },
+        {
+          "id": "a1faf5408f4676f7f22014ed",
+          "name": "Holy Symbol Amulet",
+          "type": "Spellcasting Focus",
+          "rarity": null,
+          "tone": null,
+          "price": "1 GP",
+          "description": null,
+          "properties": [],
+          "at": 1795611434889
+        },
+        {
+          "id": "97020c9b27a8b33165868921",
+          "name": "Druidic Focus Sprig of Mistletoe",
+          "type": "Spellcasting Focus",
+          "rarity": null,
+          "tone": null,
+          "price": "1 GP",
+          "description": null,
+          "properties": [],
+          "at": 1795611451705
+        },
+        {
+          "id": "5441509e7e1cc2697a0f3d4d",
+          "name": "Oil",
+          "type": "Light/Consumable",
+          "rarity": null,
+          "tone": null,
+          "price": "0,1",
+          "description": null,
+          "properties": [],
+          "at": 1795612038579
+        },
+        {
+          "id": "a1749414b72ff682bdf2ca35",
+          "name": "Oil",
+          "type": "Light/Consumable",
+          "rarity": null,
+          "tone": null,
+          "price": "0,1",
+          "description": null,
+          "properties": [],
+          "at": 1795612038580
+        },
+        {
+          "id": "eba368b59d351c06055ade55",
+          "name": "Parchment (1 sheet)",
+          "type": "Writing",
+          "rarity": null,
+          "tone": null,
+          "price": "0,1",
+          "description": null,
+          "properties": [],
+          "at": 1795612129163
+        },
+        {
+          "id": "580fe03373f6dbcfe73eacc1",
+          "name": "Calligrapher’s Supplies",
+          "type": "Artisan’s Tools",
+          "rarity": null,
+          "tone": null,
+          "price": "10 gp",
+          "description": "**Utilize:** write with flourishes that deter forgery (DC 15). **Craft:** Ink, Spell Scroll.",
+          "properties": [],
+          "at": 1795612240312
+        },
+        {
+          "id": "ddb702e36d1c707893c584be",
+          "name": "Rations (1 day)",
+          "type": "Camping",
+          "rarity": null,
+          "tone": null,
+          "price": "0,5",
+          "description": null,
+          "properties": [],
+          "at": 1795612339812
+        },
+        {
+          "id": "951b439a264db8cd475b0066",
+          "name": "Rope",
+          "type": "Utility",
+          "rarity": null,
+          "tone": null,
+          "price": "1 GP",
+          "description": null,
+          "properties": [],
+          "at": 1795612371629
+        },
+        {
+          "id": "6723a3feb5e8c9bffec3c577",
+          "name": "Tinderbox",
+          "type": "Camping",
+          "rarity": null,
+          "tone": null,
+          "price": "0.5 GP",
+          "description": null,
+          "properties": [],
+          "at": 1795612412796
+        },
+        {
+          "id": "6390a7f7ac6ed599895f7eba",
+          "name": "Torch",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "0.01 GP",
+          "description": null,
+          "properties": [],
+          "at": 1795612510612
+        },
+        {
+          "id": "e13b854ec30de3431f90f598",
+          "name": "Book",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "25 GP",
+          "description": null,
+          "properties": [],
+          "at": 1795612526896
+        },
+        {
+          "id": "5ef0dbda7091704ea9b4ddbf",
+          "name": "Waterskin",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "2 GP",
+          "description": null,
+          "properties": [],
+          "at": 1795612591529
+        },
+        {
+          "id": "899473c02c37c10afb399cf2",
+          "name": "Bolts",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": "1 GP",
+          "description": null,
+          "properties": [],
+          "at": 1795612706547
+        },
+        {
+          "id": "407f7ce3d430e13ac6d25834",
+          "name": "Potion of Healing",
+          "type": "Consumable",
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": null,
+          "properties": [],
+          "at": 1796075284497
+        }
+      ],
+      "notes": [],
+      "pins": [],
+      "purse": [
+        {
+          "name": "Bolts",
+          "amount": 20
+        },
+        {
+          "name": "Rations",
+          "amount": 10
+        },
+        {
+          "name": "Parchment",
+          "amount": 10
+        },
+        {
+          "name": "Torch",
+          "amount": 10
+        }
+      ],
+      "slots": {
+        "hidden": [],
+        "own": []
+      },
+      "equipped": [
+        {
+          "slot": "neck",
+          "item": "a1faf5408f4676f7f22014ed"
+        },
+        {
+          "slot": "body",
+          "item": "e00a4d800fc23853c834a948"
+        },
+        {
+          "slot": "armour",
+          "item": "31aa2ffb38bd5bf6d6983871"
+        },
+        {
+          "slot": "main-hand",
+          "item": "2e848d214bcc0f4476aab037"
+        },
+        {
+          "slot": "ammunition",
+          "item": "899473c02c37c10afb399cf2"
+        },
+        {
+          "slot": "off-hand",
+          "item": "6390a7f7ac6ed599895f7eba"
+        }
+      ]
+    }
+  }
+}

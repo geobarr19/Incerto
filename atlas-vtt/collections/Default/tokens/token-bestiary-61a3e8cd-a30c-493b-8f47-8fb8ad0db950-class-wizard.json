@@ -1,0 +1,18 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-class-wizard",
+    "name": "Wizard",
+    "imagePath": "atlas-vtt/assets/Wizard_1793904621317_a90w34.webp",
+    "collection": "Default",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1794396293555,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Wizard_1793904621317_a90w34-00385012.webp",
+    "statblockPath": "Characters/Team 1/Sequoia.md"
+  }
+}

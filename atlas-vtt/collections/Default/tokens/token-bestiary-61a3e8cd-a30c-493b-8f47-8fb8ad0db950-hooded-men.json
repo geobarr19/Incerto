@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-hooded-men",
+    "name": "Hooded Men",
+    "imagePath": "atlas-vtt/assets/Hooded_Men_1793904621655_azecqu.webp",
+    "collection": "Default",
+    "tags": [
+      "People"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Cultist.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Hooded_Men_1793904621655_azecqu-052f955b.webp"
+  }
+}

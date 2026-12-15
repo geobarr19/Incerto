@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Weretiger",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/weretiger.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Weretiger.md",
+    "size": 1,
+    "id": "token-d9467584-8efe-4ec1-82a3-ddeb79b6d59c",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/weretiger-da059f7f.webp"
+  }
+}

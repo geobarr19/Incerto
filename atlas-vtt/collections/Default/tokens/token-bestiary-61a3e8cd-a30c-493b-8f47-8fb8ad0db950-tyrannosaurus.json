@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-tyrannosaurus",
+    "name": "Tyrannosaurus",
+    "imagePath": "atlas-vtt/assets/Tyrannosaurus_1793904621981_saavhs.webp",
+    "collection": "Default",
+    "tags": [
+      "Beasts"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Tyrannosaurus Rex.md",
+    "size": 2,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Tyrannosaurus_1793904621981_saavhs-1a09b2a6.webp"
+  }
+}

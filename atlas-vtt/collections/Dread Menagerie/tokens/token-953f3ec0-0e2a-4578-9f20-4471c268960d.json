@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Frog",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/frog.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Frog.md",
+    "size": 1,
+    "id": "token-953f3ec0-0e2a-4578-9f20-4471c268960d",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/frog-efd791ef.webp"
+  }
+}

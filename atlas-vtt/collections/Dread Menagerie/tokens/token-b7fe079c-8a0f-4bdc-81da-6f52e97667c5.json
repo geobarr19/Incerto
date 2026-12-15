@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Dretch",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/dretch.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Dretch.md",
+    "size": 1,
+    "id": "token-b7fe079c-8a0f-4bdc-81da-6f52e97667c5",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/dretch-299cf739.webp"
+  }
+}

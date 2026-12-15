@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Mage",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/mage.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Mage.md",
+    "size": 1,
+    "id": "token-f662d13f-452c-490a-a0ba-3c4597d387af",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/mage-153c8fd7.webp"
+  }
+}

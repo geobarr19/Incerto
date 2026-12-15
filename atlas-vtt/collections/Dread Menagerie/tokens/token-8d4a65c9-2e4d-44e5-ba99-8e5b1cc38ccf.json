@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Seahorse",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-seahorse.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Seahorse.md",
+    "size": 1.5,
+    "id": "token-8d4a65c9-2e4d-44e5-ba99-8e5b1cc38ccf",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-seahorse-01e59795.webp"
+  }
+}

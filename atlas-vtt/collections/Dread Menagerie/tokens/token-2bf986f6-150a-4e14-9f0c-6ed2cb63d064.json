@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Riding Horse",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/riding-horse.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Riding Horse.md",
+    "size": 1.5,
+    "id": "token-2bf986f6-150a-4e14-9f0c-6ed2cb63d064",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/riding-horse-4b4d20fa.webp"
+  }
+}

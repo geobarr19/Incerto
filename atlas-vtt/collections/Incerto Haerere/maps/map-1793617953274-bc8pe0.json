@@ -1,0 +1,21 @@
+{
+  "id": "map-1793617953274-bc8pe0",
+  "name": "BentWitch Woods 3, Floor B",
+  "mapFilePath": "atlas-vtt/assets/BentWitch_Woods_3__Floor_B_1793617953272_jr5hpa.webp",
+  "tags": [],
+  "collection": "Incerto Haerere",
+  "createdAt": 1793617953268,
+  "modifiedAt": 1793617953268,
+  "atlasRecord": {
+    "format": 1,
+    "id": "map-1793617953274-bc8pe0",
+    "type": "map",
+    "tags": [],
+    "collection": "Incerto Haerere",
+    "createdAt": 1793617953268,
+    "modifiedAt": 1793617953268,
+    "name": "BentWitch Woods 3, Floor B",
+    "mapFilePath": "atlas-vtt/assets/BentWitch_Woods_3__Floor_B_1793617953272_jr5hpa.webp",
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/BentWitch_Woods_3__Floor_B_1793617953272_jr5hpa-4747ff5a.webp"
+  }
+}

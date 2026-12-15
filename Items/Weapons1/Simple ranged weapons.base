@@ -1,0 +1,31 @@
+filters:
+  and:
+    - file.folder == "Items/Weapons1"
+    - file.ext == "md"
+properties:
+  Damage:
+    displayName: Damage
+  Properties:
+    displayName: Properties
+  Mastery:
+    displayName: Mastery
+  Weight:
+    displayName: Weight
+  Cost:
+    displayName: Cost
+  Type:
+    displayName: Type
+views:
+  - type: table
+    name: Simple ranged weapons
+    order:
+      - file.name
+      - Damage
+      - Properties
+      - Mastery
+      - Weight
+      - Cost
+      - Type
+    sort:
+      - property: file.name
+        direction: ASC

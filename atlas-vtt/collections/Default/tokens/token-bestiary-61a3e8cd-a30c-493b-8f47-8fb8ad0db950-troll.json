@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-troll",
+    "name": "Troll",
+    "imagePath": "atlas-vtt/assets/Troll_1793904621978_z76f6o.webp",
+    "collection": "Default",
+    "tags": [
+      "Giants"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Troll.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Troll_1793904621978_z76f6o-6f95d547.webp"
+  }
+}

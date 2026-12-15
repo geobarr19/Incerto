@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Nalfeshnee",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/nalfeshnee.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Nalfeshnee.md",
+    "size": 1.5,
+    "id": "token-6a858360-da63-4e89-b625-5b8c57ba7c54",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/nalfeshnee-6cdd835c.webp"
+  }
+}

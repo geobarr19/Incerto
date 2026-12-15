@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-ettin",
+    "name": "Ettin",
+    "imagePath": "atlas-vtt/assets/Ettin_1793904621494_wcjgqf.webp",
+    "collection": "Default",
+    "tags": [
+      "Giants"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Ettin.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Ettin_1793904621494_wcjgqf-72792ebb.webp"
+  }
+}

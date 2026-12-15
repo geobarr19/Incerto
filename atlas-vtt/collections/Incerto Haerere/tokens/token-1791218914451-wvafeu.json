@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Two-Headed Crow",
+    "imagePath": "atlas-vtt/assets/Two_Headed_Crow_1791218914449_l3h10p.webp",
+    "size": 1,
+    "statblockPath": "Enemies & Hazards/Two-headed crow.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Two_Headed_Crow_1791218914449_l3h10p-b6b57696.webp",
+    "id": "token-1791218914451-wvafeu",
+    "createdAt": 1791218914451,
+    "modifiedAt": 1791219044351
+  }
+}

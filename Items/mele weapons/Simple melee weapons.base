@@ -1,0 +1,30 @@
+filters:
+  and:
+    - file.folder == "Items/mele weapons"
+    - file.ext == "md"
+properties:
+  Damage:
+    displayName: Damage
+  Properties:
+    displayName: Properties
+  Mastery:
+    displayName: Mastery
+  Weight:
+    displayName: Weight
+  Cost:
+    displayName: Cost
+views:
+  - type: table
+    name: SImple Melee Weapons
+    filters:
+      and:
+        - type == ["Simple melee weapon"]
+    order:
+      - file.name
+      - Damage
+      - Properties
+      - Mastery
+      - Weight
+      - Cost
+      - type
+    sort: []

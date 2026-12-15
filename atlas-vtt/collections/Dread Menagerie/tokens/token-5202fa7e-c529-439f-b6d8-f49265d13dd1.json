@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Mummy",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "undead"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/mummy.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Mummy.md",
+    "size": 1,
+    "id": "token-5202fa7e-c529-439f-b6d8-f49265d13dd1",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/mummy-c27b4c26.webp"
+  }
+}

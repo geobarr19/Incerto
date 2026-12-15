@@ -1,0 +1,21 @@
+{
+  "id": "map-1791212636679-h6x5rt",
+  "name": "lake kronov",
+  "mapFilePath": "atlas-vtt/assets/lake_kronov_1791212636669_36qbp8.webp",
+  "tags": [],
+  "collection": "Incerto Haerere",
+  "createdAt": 1791212636679,
+  "modifiedAt": 1791212636679,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "lake kronov",
+    "mapFilePath": "atlas-vtt/assets/lake_kronov_1791212636669_36qbp8.webp",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/lake_kronov_1791212636669_36qbp8-b8a941d4.webp",
+    "id": "map-1791212636679-h6x5rt",
+    "createdAt": 1791212636679,
+    "modifiedAt": 1791212636679
+  }
+}

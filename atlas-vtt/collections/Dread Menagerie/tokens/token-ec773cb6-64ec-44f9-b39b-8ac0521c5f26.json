@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Spy",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/spy.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Spy.md",
+    "size": 1,
+    "id": "token-ec773cb6-64ec-44f9-b39b-8ac0521c5f26",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/spy-680c2575.webp"
+  }
+}

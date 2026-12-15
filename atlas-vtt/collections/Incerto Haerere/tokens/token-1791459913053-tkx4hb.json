@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Darkling Elder",
+    "imagePath": "atlas-vtt/assets/Darkling_Elder_1791459913050_9bsqkq.webp",
+    "size": 1,
+    "statblockPath": "Enemies & Hazards/Elder Darkling.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Darkling_Elder_1791459913050_9bsqkq-9dea73ac.webp",
+    "id": "token-1791459913053-tkx4hb",
+    "createdAt": 1791459913053,
+    "modifiedAt": 1792254297033
+  }
+}

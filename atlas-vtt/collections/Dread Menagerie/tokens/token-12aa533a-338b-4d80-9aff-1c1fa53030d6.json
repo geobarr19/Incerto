@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Vampire Spawn",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "undead"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/vampire-spawn.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Vampire Spawn.md",
+    "size": 1,
+    "id": "token-12aa533a-338b-4d80-9aff-1c1fa53030d6",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/vampire-spawn-3ebdfcc7.webp"
+  }
+}

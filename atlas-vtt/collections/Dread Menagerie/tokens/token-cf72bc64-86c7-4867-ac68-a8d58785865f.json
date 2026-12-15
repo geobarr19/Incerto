@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Solar",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "celestial"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/solar.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Solar.md",
+    "size": 1.5,
+    "id": "token-cf72bc64-86c7-4867-ac68-a8d58785865f",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/solar-58958138.webp"
+  }
+}

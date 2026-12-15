@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Ghast",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "undead"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/ghast.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Ghast.md",
+    "size": 1,
+    "id": "token-ba31c963-1001-4a92-a78b-95d4560a3bed",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/ghast-1082c904.webp"
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "format": 1,
+  "id": "4ae787ca-8ce3-49bf-9204-7761372e4345",
+  "name": "Incerto Haerere (Team 2)",
+  "createdAt": 1792241759622,
+  "description": "Waking up in a mysterious land, remembering nothing, the players have to advance through dangerous uncharted territory and make unexpected friends or foes along the way.",
+  "system": {
+    "gridDefaults": {
+      "unitType": "custom",
+      "unitDistance": 5,
+      "measurementMode": "metric",
+      "diagonalRule": "equidistant",
+      "coneAngle": 53.13,
+      "abstractRangeBands": []
+    },
+    "conditions": [
+      {
+        "id": "dnd5e-blinded",
+        "name": "Blinded",
+        "color": "#475569",
+        "icon": "blindfold",
+        "effect": "blinded"
+      },
+      {
+        "id": "dnd5e-charmed",
+        "name": "Charmed",
+        "color": "#db2777",
+        "icon": "heart"
+      },
+      {
+        "id": "dnd5e-deafened",
+        "name": "Deafened",
+        "color": "#0891b2",
+        "icon": "hearing-disabled"
+      },
+      {
+        "id": "dnd5e-exhaustion",
+        "name": "Exhaustion",
+        "color": "#92400e",
+        "icon": "tired-eye",
+        "valued": true
+      },
+      {
+        "id": "dnd5e-frightened",
+        "name": "Frightened",
+        "color": "#7c3aed",
+        "icon": "terror"
+      },
+      {
+        "id": "dnd5e-grappled",
+        "name": "Grappled",
+        "color": "#ea580c",
+        "icon": "grab"
+      },
+      {
+        "id": "dnd5e-incapacitated",
+        "name": "Incapacitated",
+        "color": "#b91c1c",
+        "icon": "knockout"
+      },
+      {
+        "id": "dnd5e-invisible",
+        "name": "Invisible",
+        "color": "#c7d2fe",
+        "icon": "invisible",
+        "effect": "invisible"
+      },
+      {
+        "id": "dnd5e-paralyzed",
+        "name": "Paralyzed",
+        "color": "#38bdf8",
+        "icon": "frozen-body"
+      },
+      {
+        "id": "dnd5e-petrified",
+        "name": "Petrified",
+        "color": "#78716c",
+        "icon": "stoned-skull"
+      },
+      {
+        "id": "dnd5e-poisoned",
+        "name": "Poisoned",
+        "color": "#16a34a",
+        "icon": "poison"
+      },
+      {
+        "id": "dnd5e-prone",
+        "name": "Prone",
+        "color": "#d97706",
+        "icon": "foot-trip"
+      },
+      {
+        "id": "dnd5e-restrained",
+        "name": "Restrained",
+        "color": "#0d9488",
+        "icon": "imprisoned"
+      },
+      {
+        "id": "dnd5e-stunned",
+        "name": "Stunned",
+        "color": "#facc15",
+        "icon": "knocked-out-stars"
+      },
+      {
+        "id": "dnd5e-unconscious",
+        "name": "Unconscious",
+        "color": "#1e3a8a",
+        "icon": "sleepy"
+      },
+      {
+        "id": "6a4751c9-6781-4a3c-93ef-5c4b3af2fdec",
+        "name": "Concetrating",
+        "color": "#be04f1",
+        "icon": "spellbook"
+      },
+      {
+        "id": "319c5721-26cc-449e-ba5e-e0f2b5c10cb2",
+        "name": "Flying / Hovering",
+        "color": "#0f80b8",
+        "icon": "wings",
+        "valued": true,
+        "effect": "airborne"
+      }
+    ],
+    "resources": [
+      {
+        "key": "hp",
+        "name": "HP",
+        "field": "hp",
+        "direction": "drains",
+        "color": "#22c55e",
+        "defeatedWhenSpent": true,
+        "visibleToPlayers": false,
+        "visibleOnSide": "players",
+        "slot": 0
+      },
+      {
+        "key": "ac",
+        "name": "AC",
+        "field": "ac",
+        "direction": "static",
+        "color": "#f59e0b",
+        "visibleToPlayers": false,
+        "slot": 4
+      }
+    ],
+    "diceSetId": "builtin:d20",
+    "systemPresetId": "builtin:dnd5e",
+    "initiative": {
+      "mode": "turn-order",
+      "roll": "1d20",
+      "modifier": {
+        "field": "initiative",
+        "abilityScore": true
+      },
+      "modifierFallback": {
+        "field": "stats.1",
+        "abilityScore": true
+      },
+      "firstSide": "players",
+      "rollHitPoints": true
+    }
+  },
+  "worldMap": "scene-1792251168864-pt0115",
+  "used": {
+    "scenes": {
+      "scene-1791212818391-hte4pn": {
+        "first": 1792750866726,
+        "last": 1793036529606
+      },
+      "scene-1792251168864-pt0115": {
+        "first": 1792750870006,
+        "last": 1795804546315
+      },
+      "scene-1791212861941-7msdz6": {
+        "first": 1792751028684,
+        "last": 1792751028684
+      },
+      "scene-1792251940776-ra5w14": {
+        "first": 1792780578183,
+        "last": 1792785260810
+      },
+      "scene-1795033273117-gd10v9": {
+        "first": 1795033273310,
+        "last": 1795033672318
+      },
+      "scene-1795033393263-v5gleh": {
+        "first": 1795033393387,
+        "last": 1795033668902
+      },
+      "scene-1793443974730-6a92yf": {
+        "first": 1795033677760,
+        "last": 1796052958606
+      },
+      "scene-1791212839120-fquakd": {
+        "first": 1795365025771,
+        "last": 1795365025771
+      }
+    }
+  },
+  "lastScene": "scene-1793443974730-6a92yf",
+  "lastPlayed": 1796052958606
+}

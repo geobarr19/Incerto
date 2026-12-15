@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Fly",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-fly.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Fly.md",
+    "size": 1.5,
+    "id": "token-d1a94d35-af73-4f1f-a7ac-08d07b37afef",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-fly-796ba3f0.webp"
+  }
+}

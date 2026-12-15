@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-green-slime",
+    "name": "Green Slime",
+    "imagePath": "atlas-vtt/assets/Green_Slime_1793904621628_t4z5bf.webp",
+    "collection": "Default",
+    "tags": [
+      "Oozes"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Green Slime.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Green_Slime_1793904621628_t4z5bf-73517e73.webp"
+  }
+}

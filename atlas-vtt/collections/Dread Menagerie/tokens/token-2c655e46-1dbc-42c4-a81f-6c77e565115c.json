@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Swarm of Insects",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/swarm-of-insects.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Swarm of Insects.md",
+    "size": 1,
+    "id": "token-2c655e46-1dbc-42c4-a81f-6c77e565115c",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/swarm-of-insects-d890261b.webp"
+  }
+}

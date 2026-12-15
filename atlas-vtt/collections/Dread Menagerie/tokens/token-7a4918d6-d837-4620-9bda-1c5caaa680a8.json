@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Avatar of Death",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "undead"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/avatar-of-death.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Avatar of Death.md",
+    "size": 1,
+    "id": "token-7a4918d6-d837-4620-9bda-1c5caaa680a8",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/avatar-of-death-04997cad.webp"
+  }
+}

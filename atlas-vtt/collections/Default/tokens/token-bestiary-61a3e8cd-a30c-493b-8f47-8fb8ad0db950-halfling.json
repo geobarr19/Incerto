@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-halfling",
+    "name": "Halfling",
+    "imagePath": "atlas-vtt/assets/Halfling_1793904621640_svqf1r.webp",
+    "collection": "Default",
+    "tags": [
+      "People"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Halfling.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Halfling_1793904621640_svqf1r-46352af8.webp"
+  }
+}

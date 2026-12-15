@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Tyrannosaurus Rex",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/tyrannosaurus-rex.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Tyrannosaurus Rex.md",
+    "size": 2,
+    "id": "token-13a44b44-b0da-49f6-a567-d8b85ba558e4",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/tyrannosaurus-rex-7ce8be45.webp"
+  }
+}

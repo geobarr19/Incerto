@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Swarm of Bats",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/swarm-of-bats.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Swarm of Bats.md",
+    "size": 1.5,
+    "id": "token-df18f4e6-0aeb-4fe8-93a9-2880bc6a13c2",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/swarm-of-bats-9f998fe0.webp"
+  }
+}

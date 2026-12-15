@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Werebear",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/werebear.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Werebear.md",
+    "size": 1,
+    "id": "token-8dd74688-1e64-4f8e-89d5-5633bf05cd2d",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/werebear-68fc69fc.webp"
+  }
+}

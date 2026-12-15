@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Rakshasa",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/rakshasa.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Rakshasa.md",
+    "size": 1,
+    "id": "token-7a38d876-243f-4e89-92f2-a039b6084a1c",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/rakshasa-5cb42cd1.webp"
+  }
+}

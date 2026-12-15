@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Winter Wolf",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/winter-wolf.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Winter Wolf.md",
+    "size": 1.5,
+    "id": "token-e7141a69-c6da-473c-b943-9809c5f367b5",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/winter-wolf-35aefe07.webp"
+  }
+}

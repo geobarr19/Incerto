@@ -1,0 +1,25 @@
+{
+  "id": "map-1792839806608-b8rlnn",
+  "name": "briggdarrow",
+  "mapFilePath": "atlas-vtt/assets/briggdarrow_1792839806602_ki5puu.jpg",
+  "tags": [
+    "map"
+  ],
+  "collection": "Incerto Haerere",
+  "createdAt": 1792839806608,
+  "modifiedAt": 1792839806608,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "briggdarrow",
+    "mapFilePath": "atlas-vtt/assets/briggdarrow_1792839806602_ki5puu.jpg",
+    "collection": "Incerto Haerere",
+    "tags": [
+      "map"
+    ],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/briggdarrow_1792839806602_ki5puu-30778b79.webp",
+    "id": "map-1792839806608-b8rlnn",
+    "createdAt": 1792839806608,
+    "modifiedAt": 1792839806608
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Goblin Minion",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fey"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/goblin-minion.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Goblin Minion.md",
+    "size": 1,
+    "id": "token-10ad350d-9baf-4c81-aa73-8cab817e9248",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/goblin-minion-5a3d617f.webp"
+  }
+}

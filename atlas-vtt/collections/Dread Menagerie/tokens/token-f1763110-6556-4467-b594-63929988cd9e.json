@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Guardian Naga",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "celestial"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/guardian-naga.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Guardian Naga.md",
+    "size": 1.5,
+    "id": "token-f1763110-6556-4467-b594-63929988cd9e",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/guardian-naga-d98a2b1a.webp"
+  }
+}

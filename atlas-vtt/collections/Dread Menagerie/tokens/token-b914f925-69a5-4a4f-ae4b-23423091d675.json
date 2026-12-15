@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Sahuagin Warrior",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/sahuagin-warrior.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Sahuagin Warrior.md",
+    "size": 1,
+    "id": "token-b914f925-69a5-4a4f-ae4b-23423091d675",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/sahuagin-warrior-7e88ff6c.webp"
+  }
+}

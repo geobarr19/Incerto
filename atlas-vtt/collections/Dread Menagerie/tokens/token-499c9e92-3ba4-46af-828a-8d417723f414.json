@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Magma Mephit",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "elemental"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/magma-mephit.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Magma Mephit.md",
+    "size": 1,
+    "id": "token-499c9e92-3ba4-46af-828a-8d417723f414",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/magma-mephit-419fa40c.webp"
+  }
+}

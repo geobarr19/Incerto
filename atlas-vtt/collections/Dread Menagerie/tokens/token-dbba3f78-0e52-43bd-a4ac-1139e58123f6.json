@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Eagle",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "celestial"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-eagle.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Eagle.md",
+    "size": 1.5,
+    "id": "token-dbba3f78-0e52-43bd-a4ac-1139e58123f6",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-eagle-c9bcadcb.webp"
+  }
+}

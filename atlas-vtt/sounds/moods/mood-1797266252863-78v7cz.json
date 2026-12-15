@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "name": "Generic Fight",
+  "fadeSeconds": 4,
+  "music": {
+    "tracks": [
+      "sound-1wcbvemn9mt"
+    ],
+    "shuffle": false,
+    "levelDb": 0
+  },
+  "layers": [],
+  "room": "hall",
+  "id": "mood-1797266252863-78v7cz",
+  "order": 12,
+  "tone": "gules",
+  "icon": "combat"
+}

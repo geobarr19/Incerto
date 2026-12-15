@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Specter",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "undead"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/specter.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Specter.md",
+    "size": 1,
+    "id": "token-0a2637f9-dacb-4c41-9c4c-630b52240dcc",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/specter-3cf47ea1.webp"
+  }
+}

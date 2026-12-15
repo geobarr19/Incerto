@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Drider",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/drider.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Drider.md",
+    "size": 1.5,
+    "id": "token-0d323930-8517-4801-b1d6-96420272d03f",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/drider-67fc2d51.webp"
+  }
+}

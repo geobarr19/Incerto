@@ -1,0 +1,28 @@
+filters:
+  and:
+    - file.folder == "Items/Tools/Tools"
+    - file.ext == "md"
+properties:
+  Category:
+    displayName: Category
+  Cost:
+    displayName: Cost
+  Weight:
+    displayName: Weight
+  Ability:
+    displayName: Ability
+  Description:
+    displayName: Description
+  Name:
+    displayName: Name
+views:
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - Category
+      - Cost
+      - Weight
+      - Ability
+      - Description
+      - Name

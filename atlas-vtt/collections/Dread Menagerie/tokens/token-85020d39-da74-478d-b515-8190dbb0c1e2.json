@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Gargoyle",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "elemental"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/gargoyle.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Gargoyle.md",
+    "size": 1,
+    "id": "token-85020d39-da74-478d-b515-8190dbb0c1e2",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/gargoyle-a8b19441.webp"
+  }
+}

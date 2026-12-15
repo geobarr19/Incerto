@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-fire-beetle",
+    "name": "Fire Beetle",
+    "imagePath": "atlas-vtt/assets/Fire_Beetle_1793904621507_f4n6bn.webp",
+    "collection": "Default",
+    "tags": [
+      "Vermin"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Giant Fire Beetle.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Fire_Beetle_1793904621507_f4n6bn-250fc5d2.webp"
+  }
+}

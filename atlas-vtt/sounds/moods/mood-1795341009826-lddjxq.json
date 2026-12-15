@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "name": "Fey Fight",
+  "fadeSeconds": 4,
+  "music": {
+    "tracks": [
+      "sound-u2qasp2a9o"
+    ],
+    "shuffle": false,
+    "levelDb": 0
+  },
+  "layers": [],
+  "room": "hall",
+  "id": "mood-1795341009826-lddjxq",
+  "order": 7,
+  "tone": "vert",
+  "icon": "hunting-horn"
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Steam Mephit",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "elemental"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/steam-mephit.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Steam Mephit.md",
+    "size": 1,
+    "id": "token-97f844c6-3916-458f-8400-d8573f08a8b5",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/steam-mephit-31f09111.webp"
+  }
+}

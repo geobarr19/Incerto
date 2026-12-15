@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Roc",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/roc.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Roc.md",
+    "size": 2.5,
+    "id": "token-52b21954-adf7-4b70-b37e-bd6215840f24",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/roc-7101e127.webp"
+  }
+}

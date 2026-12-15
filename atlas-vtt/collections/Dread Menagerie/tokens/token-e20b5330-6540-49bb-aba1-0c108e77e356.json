@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Merfolk Skirmisher",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "elemental"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/merfolk-skirmisher.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Merfolk Skirmisher.md",
+    "size": 1,
+    "id": "token-e20b5330-6540-49bb-aba1-0c108e77e356",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/merfolk-skirmisher-1ef68277.webp"
+  }
+}

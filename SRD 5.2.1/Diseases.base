@@ -1,0 +1,10 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("SRD 5.2.1/diseases")
+views:
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - source

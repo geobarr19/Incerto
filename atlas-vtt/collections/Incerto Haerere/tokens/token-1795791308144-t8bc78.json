@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-1795791308144-t8bc78",
+    "name": "Ghost",
+    "imagePath": "atlas-vtt/assets/Ghost_1793904621548_lswcxg-2.webp",
+    "collection": "Incerto Haerere",
+    "tags": [
+      "Undead"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Incerto Haerere/statblocks/Ghost.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1795791308164,
+    "modifiedAt": 1795791308164,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Ghost_1793904621548_lswcxg-763b532a-2.webp"
+  }
+}

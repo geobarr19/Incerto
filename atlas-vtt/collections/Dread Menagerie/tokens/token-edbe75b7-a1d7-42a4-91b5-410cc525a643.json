@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Chimera",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/chimera.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Chimera.md",
+    "size": 1.5,
+    "id": "token-edbe75b7-a1d7-42a4-91b5-410cc525a643",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/chimera-41cc4ad0.webp"
+  }
+}

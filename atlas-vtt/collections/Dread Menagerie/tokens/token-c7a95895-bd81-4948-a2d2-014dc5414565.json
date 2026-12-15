@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Spirit Naga",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/spirit-naga.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Spirit Naga.md",
+    "size": 1.5,
+    "id": "token-c7a95895-bd81-4948-a2d2-014dc5414565",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/spirit-naga-64fab3f4.webp"
+  }
+}

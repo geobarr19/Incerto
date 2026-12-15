@@ -1,0 +1,21 @@
+{
+  "id": "map-1791469120352-0ceub2",
+  "name": "fog",
+  "mapFilePath": "atlas-vtt/assets/fog_1791469120342_d122w1.webp",
+  "tags": [],
+  "collection": "Incerto Haerere",
+  "createdAt": 1791469120352,
+  "modifiedAt": 1791469120352,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "fog",
+    "mapFilePath": "atlas-vtt/assets/fog_1791469120342_d122w1.webp",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/fog_1791469120342_d122w1-4e423870.webp",
+    "id": "map-1791469120352-0ceub2",
+    "createdAt": 1791469120352,
+    "modifiedAt": 1791469120352
+  }
+}

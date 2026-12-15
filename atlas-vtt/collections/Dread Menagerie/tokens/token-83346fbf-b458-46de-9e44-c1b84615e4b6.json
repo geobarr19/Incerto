@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Zombie",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "undead"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/zombie.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Zombie.md",
+    "size": 1,
+    "id": "token-83346fbf-b458-46de-9e44-c1b84615e4b6",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/zombie-7a2236e3.webp"
+  }
+}

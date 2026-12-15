@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Polar Bear",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/polar-bear.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Polar Bear.md",
+    "size": 1.5,
+    "id": "token-2234d74e-22c4-4d88-9bab-737b23b140b2",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/polar-bear-a1a4d74e.webp"
+  }
+}

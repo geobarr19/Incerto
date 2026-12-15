@@ -1,0 +1,20 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Sequoia",
+    "imagePath": "atlas-vtt/assets/Sequoia_1791394162755_13gkb5.webp",
+    "size": 1,
+    "collection": "Incerto Haerere",
+    "tags": [
+      "Player",
+      "player"
+    ],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Sequoia_1791394162755_13gkb5-21556b96.webp",
+    "id": "token-1791394162760-lp92ui",
+    "createdAt": 1791394162760,
+    "modifiedAt": 1795887693782,
+    "statblockPath": "Characters/Sequoia.md"
+  }
+}

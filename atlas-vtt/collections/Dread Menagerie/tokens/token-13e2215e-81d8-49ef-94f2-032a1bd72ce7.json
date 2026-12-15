@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Glabrezu",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/glabrezu.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Glabrezu.md",
+    "size": 1.5,
+    "id": "token-13e2215e-81d8-49ef-94f2-032a1bd72ce7",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/glabrezu-5d0adb31.webp"
+  }
+}

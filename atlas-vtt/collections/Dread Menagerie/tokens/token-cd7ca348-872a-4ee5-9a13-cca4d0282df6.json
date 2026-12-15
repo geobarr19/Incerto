@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Pseudodragon",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "dragon"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/pseudodragon.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Pseudodragon.md",
+    "size": 1,
+    "id": "token-cd7ca348-872a-4ee5-9a13-cca4d0282df6",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/pseudodragon-0ee04b8a.webp"
+  }
+}

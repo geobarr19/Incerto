@@ -1,0 +1,21 @@
+{
+  "id": "map-1792251781563-vyox8s",
+  "name": "forest fight",
+  "mapFilePath": "atlas-vtt/assets/forest_fight_1792251781556_hsi9p6.jpg",
+  "tags": [],
+  "collection": "Incerto Haerere",
+  "createdAt": 1792251781563,
+  "modifiedAt": 1792251781563,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "forest fight",
+    "mapFilePath": "atlas-vtt/assets/forest_fight_1792251781556_hsi9p6.jpg",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/forest_fight_1792251781556_hsi9p6-beb37b1b.webp",
+    "id": "map-1792251781563-vyox8s",
+    "createdAt": 1792251781563,
+    "modifiedAt": 1792251781563
+  }
+}

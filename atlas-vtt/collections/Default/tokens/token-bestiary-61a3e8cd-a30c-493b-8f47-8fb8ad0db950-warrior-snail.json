@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-warrior-snail",
+    "name": "Warrior Snail",
+    "imagePath": "atlas-vtt/assets/Warrior_Snail_1793904622006_avvn9p.webp",
+    "collection": "Default",
+    "tags": [
+      "Vermin"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Warrior Snail.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Warrior_Snail_1793904622006_avvn9p-6151bd37.webp"
+  }
+}

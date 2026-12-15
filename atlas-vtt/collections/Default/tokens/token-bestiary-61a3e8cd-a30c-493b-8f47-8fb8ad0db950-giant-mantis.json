@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-giant-mantis",
+    "name": "Giant Mantis",
+    "imagePath": "atlas-vtt/assets/Giant_Mantis_1793904621581_e7c77y.webp",
+    "collection": "Default",
+    "tags": [
+      "Vermin"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Giant Mantis.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Giant_Mantis_1793904621581_e7c77y-3f84d94c.webp"
+  }
+}

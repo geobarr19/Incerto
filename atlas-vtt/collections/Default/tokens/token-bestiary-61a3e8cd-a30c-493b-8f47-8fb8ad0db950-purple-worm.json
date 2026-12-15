@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-purple-worm",
+    "name": "Purple Worm",
+    "imagePath": "atlas-vtt/assets/Purple_Worm_1793904621788_d8lxj8.webp",
+    "collection": "Default",
+    "tags": [
+      "Monsters"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Purple Worm.md",
+    "size": 2.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Purple_Worm_1793904621788_d8lxj8-4fd67597.webp"
+  }
+}

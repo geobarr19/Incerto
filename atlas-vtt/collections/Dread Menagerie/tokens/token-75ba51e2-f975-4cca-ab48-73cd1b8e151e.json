@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Gibbering Mouther",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "aberration"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/gibbering-mouther.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Gibbering Mouther.md",
+    "size": 1,
+    "id": "token-75ba51e2-f975-4cca-ab48-73cd1b8e151e",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/gibbering-mouther-83b2e4bf.webp"
+  }
+}

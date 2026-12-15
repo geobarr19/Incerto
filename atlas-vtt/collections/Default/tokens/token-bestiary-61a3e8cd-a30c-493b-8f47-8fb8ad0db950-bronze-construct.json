@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-bronze-construct",
+    "name": "Bronze Construct",
+    "imagePath": "atlas-vtt/assets/Bronze_Construct_1793904621388_ldnizj.webp",
+    "collection": "Default",
+    "tags": [
+      "Constructs"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Bronze Construct.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Bronze_Construct_1793904621388_ldnizj-4cf72aa8.webp"
+  }
+}

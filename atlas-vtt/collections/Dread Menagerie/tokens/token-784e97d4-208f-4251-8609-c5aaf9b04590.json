@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Worg",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fey"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/worg.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Worg.md",
+    "size": 1.5,
+    "id": "token-784e97d4-208f-4251-8609-c5aaf9b04590",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/worg-ddd725ae.webp"
+  }
+}

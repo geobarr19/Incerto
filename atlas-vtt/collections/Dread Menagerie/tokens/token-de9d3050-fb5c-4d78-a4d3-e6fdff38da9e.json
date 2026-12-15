@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Assassin",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/assassin.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Assassin.md",
+    "size": 1,
+    "id": "token-de9d3050-fb5c-4d78-a4d3-e6fdff38da9e",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/assassin-8919feca.webp"
+  }
+}

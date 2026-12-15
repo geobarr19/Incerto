@@ -1,0 +1,29 @@
+filters:
+  and:
+    - file.folder == "Items/Magic items"
+properties:
+  Type:
+    displayName: Type
+  Rarity:
+    displayName: Rarity
+  Cost_gp:
+    displayName: Cost (gp)
+  Description:
+    displayName: Description
+  DM_only_secret:
+    displayName: DM-only secret
+  note.Cost_gp:
+    displayName: Cost
+views:
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - Type
+      - Rarity
+      - Cost_gp
+      - Description
+      - Cost
+    sort:
+      - property: Cost
+        direction: ASC

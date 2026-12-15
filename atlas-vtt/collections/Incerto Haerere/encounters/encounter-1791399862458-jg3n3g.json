@@ -1,0 +1,31 @@
+{
+  "description": "Encounter with 6 tokens",
+  "tokens": [
+    {
+      "id": "token-1791217157192-fqmxgi",
+      "name": "Mother Lorinda",
+      "imagePath": "atlas-vtt/assets/Mother_Lorinda_1791217157172_1e8mjc.webp",
+      "size": 1.5,
+      "statblockPath": "NPCs - Tepest/Mother Lorinda.md"
+    },
+    {
+      "id": "token-1791394162760-lp92ui",
+      "name": "Sequoia",
+      "imagePath": "atlas-vtt/assets/Sequoia_1791394162755_13gkb5.webp",
+      "size": 1,
+      "statblockPath": "Characters/Sequoia.md"
+    }
+  ],
+  "difficulty": "medium",
+  "atlasRecord": {
+    "format": 1,
+    "name": "First battle",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailUrl": "app://19f20d9dfd00d61c797c67be916a04a8fa74/Users/bartt/Downloads/Incerto%20Haerere/atlas-vtt/assets/encounter-thumbnails/encounter-1791399862457.png?1791399862458",
+    "id": "encounter-1791399862458-jg3n3g",
+    "createdAt": 1791399862458,
+    "modifiedAt": 1795887116792,
+    "type": "encounter"
+  }
+}

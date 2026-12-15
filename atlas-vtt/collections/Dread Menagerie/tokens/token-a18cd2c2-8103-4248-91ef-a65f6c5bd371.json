@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Incubus",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/incubus.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Incubus.md",
+    "size": 1,
+    "id": "token-a18cd2c2-8103-4248-91ef-a65f6c5bd371",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/incubus-ca8a004e.webp"
+  }
+}

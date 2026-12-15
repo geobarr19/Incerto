@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Centaur Trooper",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fey"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/centaur-trooper.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Centaur Trooper.md",
+    "size": 1.5,
+    "id": "token-c8f01aca-eed2-40cb-9096-6ed5b72ff50a",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/centaur-trooper-4edd1727.webp"
+  }
+}

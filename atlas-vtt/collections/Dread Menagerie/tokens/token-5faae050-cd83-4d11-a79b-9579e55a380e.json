@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Invisible Stalker",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "elemental"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/invisible-stalker.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Invisible Stalker.md",
+    "size": 1.5,
+    "id": "token-5faae050-cd83-4d11-a79b-9579e55a380e",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/invisible-stalker-834dc53d.webp"
+  }
+}

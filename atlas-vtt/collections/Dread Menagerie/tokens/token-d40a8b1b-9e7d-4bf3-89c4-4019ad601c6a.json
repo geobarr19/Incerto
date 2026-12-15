@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Pteranodon",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/pteranodon.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Pteranodon.md",
+    "size": 1,
+    "id": "token-d40a8b1b-9e7d-4bf3-89c4-4019ad601c6a",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/pteranodon-9f5a2dd3.webp"
+  }
+}

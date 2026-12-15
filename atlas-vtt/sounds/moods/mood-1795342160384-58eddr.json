@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "name": "Viktal Daytime",
+  "fadeSeconds": 4,
+  "music": {
+    "tracks": [
+      "sound-15x3tinnu6w"
+    ],
+    "shuffle": false,
+    "levelDb": 0,
+    "reverb": 1
+  },
+  "layers": [],
+  "room": "hall",
+  "id": "mood-1795342160384-58eddr",
+  "order": 9,
+  "icon": "village"
+}

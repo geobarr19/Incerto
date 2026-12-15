@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Insect",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-insect.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Insect.md",
+    "size": 1.5,
+    "id": "token-4f5f4085-6db2-44fe-863f-fa8a5f2eaa62",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-insect-d1dd19a1.webp"
+  }
+}

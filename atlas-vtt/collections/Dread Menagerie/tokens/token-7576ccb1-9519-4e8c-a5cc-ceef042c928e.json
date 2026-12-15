@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Dust Mephit",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "elemental"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/dust-mephit.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Dust Mephit.md",
+    "size": 1,
+    "id": "token-7576ccb1-9519-4e8c-a5cc-ceef042c928e",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/dust-mephit-d7177af3.webp"
+  }
+}

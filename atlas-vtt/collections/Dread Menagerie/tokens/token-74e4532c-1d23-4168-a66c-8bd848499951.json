@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Ghoul",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "undead"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/ghoul.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Ghoul.md",
+    "size": 1,
+    "id": "token-74e4532c-1d23-4168-a66c-8bd848499951",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/ghoul-7b217a54.webp"
+  }
+}

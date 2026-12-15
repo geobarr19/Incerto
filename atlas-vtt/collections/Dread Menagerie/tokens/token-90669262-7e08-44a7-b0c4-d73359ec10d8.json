@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Cockatrice",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/cockatrice.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Cockatrice.md",
+    "size": 1,
+    "id": "token-90669262-7e08-44a7-b0c4-d73359ec10d8",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/cockatrice-d0f3d80d.webp"
+  }
+}

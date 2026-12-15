@@ -1,0 +1,18 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Tara the Treesym",
+    "imagePath": "atlas-vtt/assets/Tara_the_Treesym_1793446054833_ea9bdg.webp",
+    "size": 1,
+    "statblockPath": "Characters/Tara the Treesym.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Tara_the_Treesym_1793446054833_ea9bdg-6fd4ff37.webp",
+    "id": "token-1793446054835-df4iee",
+    "createdAt": 1793446054835,
+    "modifiedAt": 1793446165480,
+    "playerCharacter": true
+  }
+}

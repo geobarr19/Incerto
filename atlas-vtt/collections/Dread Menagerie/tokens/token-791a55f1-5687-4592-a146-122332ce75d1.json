@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Reef Shark",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/reef-shark.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Reef Shark.md",
+    "size": 1,
+    "id": "token-791a55f1-5687-4592-a146-122332ce75d1",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/reef-shark-b645b04b.webp"
+  }
+}

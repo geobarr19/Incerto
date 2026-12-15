@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Fire Giant",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "giant"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/fire-giant.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Fire Giant.md",
+    "size": 2,
+    "id": "token-4f7397c9-2077-4098-aac2-a48717330e4d",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/fire-giant-f3b56cc1.webp"
+  }
+}

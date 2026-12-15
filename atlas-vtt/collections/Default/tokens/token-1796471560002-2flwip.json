@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "The Red Thread Witch",
+    "imagePath": "atlas-vtt/assets/The_Red_Thread_Witch_1796471559998_x6mx6s.webp",
+    "size": 1.5,
+    "statblockPath": "03 Mothers/Mother Laveeda.md",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/The_Red_Thread_Witch_1796471559998_x6mx6s-28a804ba.webp",
+    "id": "token-1796471560002-2flwip",
+    "createdAt": 1796471560002,
+    "modifiedAt": 1796471560002
+  }
+}

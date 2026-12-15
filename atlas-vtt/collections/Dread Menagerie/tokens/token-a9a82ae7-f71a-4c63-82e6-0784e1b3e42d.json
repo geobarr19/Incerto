@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Swarm of Piranhas",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/swarm-of-piranhas.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Swarm of Piranhas.md",
+    "size": 1,
+    "id": "token-a9a82ae7-f71a-4c63-82e6-0784e1b3e42d",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/swarm-of-piranhas-9aed3358.webp"
+  }
+}

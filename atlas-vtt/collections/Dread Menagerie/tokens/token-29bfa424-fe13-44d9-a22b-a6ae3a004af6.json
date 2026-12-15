@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Goblin Boss",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fey"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/goblin-boss.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Goblin Boss.md",
+    "size": 1,
+    "id": "token-29bfa424-fe13-44d9-a22b-a6ae3a004af6",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/goblin-boss-258050fe.webp"
+  }
+}

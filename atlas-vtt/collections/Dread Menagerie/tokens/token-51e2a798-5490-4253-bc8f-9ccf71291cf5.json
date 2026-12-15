@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Pit Fiend",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/pit-fiend.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Pit Fiend.md",
+    "size": 1.5,
+    "id": "token-51e2a798-5490-4253-bc8f-9ccf71291cf5",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/pit-fiend-106a0359.webp"
+  }
+}

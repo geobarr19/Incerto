@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Autumn Eladrin",
+    "imagePath": "atlas-vtt/assets/Autumn_Eladrin_1796471559976_46itw9.webp",
+    "size": 1,
+    "statblockPath": "05 NPCs/Autumn Eladrin.md",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Autumn_Eladrin_1796471559976_46itw9-131eaaab.webp",
+    "id": "token-1796471560002-ie8l1t",
+    "createdAt": 1796471560002,
+    "modifiedAt": 1796471560002
+  }
+}

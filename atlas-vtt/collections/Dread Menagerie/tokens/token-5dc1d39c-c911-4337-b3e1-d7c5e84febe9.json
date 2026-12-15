@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Marilith",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/marilith.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Marilith.md",
+    "size": 1.5,
+    "id": "token-5dc1d39c-c911-4337-b3e1-d7c5e84febe9",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/marilith-8493a55d.webp"
+  }
+}

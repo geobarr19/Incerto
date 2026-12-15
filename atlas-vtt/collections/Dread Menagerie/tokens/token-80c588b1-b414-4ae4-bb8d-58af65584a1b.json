@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Couatl",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "celestial"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/couatl.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Couatl.md",
+    "size": 1,
+    "id": "token-80c588b1-b414-4ae4-bb8d-58af65584a1b",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/couatl-461ab21d.webp"
+  }
+}

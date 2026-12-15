@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "name": "Magical House",
+  "fadeSeconds": 4,
+  "music": {
+    "tracks": [
+      "sound-10q8xjmf9cj"
+    ],
+    "shuffle": false,
+    "levelDb": 0
+  },
+  "layers": [],
+  "room": "room",
+  "id": "mood-1797267531514-vhp2lx",
+  "order": 13,
+  "tone": "rose",
+  "icon": "sparkles"
+}

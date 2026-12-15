@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-giant-crocodile",
+    "name": "Giant Crocodile",
+    "imagePath": "atlas-vtt/assets/Giant_Crocodile_1793904621573_d0pt12.webp",
+    "collection": "Default",
+    "tags": [
+      "Beasts"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Giant Crocodile.md",
+    "size": 2,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Giant_Crocodile_1793904621573_d0pt12-91bb9812.webp"
+  }
+}

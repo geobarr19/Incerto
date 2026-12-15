@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Sea Hag",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fey"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/sea-hag.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Sea Hag.md",
+    "size": 1,
+    "id": "token-4c92cb47-c107-47ee-871f-299d63ccff8e",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/sea-hag-b0114369.webp"
+  }
+}

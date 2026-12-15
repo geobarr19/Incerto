@@ -1,0 +1,42 @@
+{
+  "showChangelogOnUpdate": true,
+  "changelogMajorUpdatesOnly": false,
+  "hotkeys": {},
+  "onboarding": {
+    "enabled": true,
+    "completed": {
+      "assets": true,
+      "lootSettings": true,
+      "palette": true,
+      "tokenStatblocks": true,
+      "lootRoller": true,
+      "lootResults": true
+    },
+    "tokenImported": true
+  },
+  "starterTokensAdded": true,
+  "navigation": {
+    "inputMode": "trackpad"
+  },
+  "laserPointer": {
+    "color": "#ff0059",
+    "size": 16
+  },
+  "diceDisplay": "full",
+  "diceColour": "dark",
+  "diceFont": "medieval",
+  "systemPresets": [],
+  "experimental": {
+    "dynamicLighting": true
+  },
+  "localPlayerView": {
+    "showToolbar": false,
+    "showTokenNameplates": false,
+    "showNotePreviews": false,
+    "showGrid": true,
+    "showWidgets": true,
+    "showInitiative": true,
+    "showDiceRolls": true,
+    "showCommandPalette": false
+  }
+}

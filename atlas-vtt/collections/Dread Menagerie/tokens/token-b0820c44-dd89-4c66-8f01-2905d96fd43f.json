@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Noble",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/noble.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Noble.md",
+    "size": 1,
+    "id": "token-b0820c44-dd89-4c66-8f01-2905d96fd43f",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/noble-fe132c5b.webp"
+  }
+}

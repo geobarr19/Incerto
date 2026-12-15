@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Ankheg",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/ankheg.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Ankheg.md",
+    "size": 1.5,
+    "id": "token-b4b7f8ca-9073-4517-9242-41a4591d6b1f",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/ankheg-f4721ca9.webp"
+  }
+}

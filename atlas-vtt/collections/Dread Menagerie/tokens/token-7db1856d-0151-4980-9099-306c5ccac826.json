@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Medusa",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/medusa.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Medusa.md",
+    "size": 1,
+    "id": "token-7db1856d-0151-4980-9099-306c5ccac826",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/medusa-f10d07ca.webp"
+  }
+}

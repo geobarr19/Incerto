@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Owl",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "celestial"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-owl.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Owl.md",
+    "size": 1.5,
+    "id": "token-a6aeb55f-5e98-4746-a354-2d86730eadc9",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-owl-6aca1a75.webp"
+  }
+}

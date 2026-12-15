@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Xorn",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "elemental"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/xorn.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Xorn.md",
+    "size": 1,
+    "id": "token-91689e22-9733-477d-b9aa-a220fa1b7248",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/xorn-28779b0e.webp"
+  }
+}

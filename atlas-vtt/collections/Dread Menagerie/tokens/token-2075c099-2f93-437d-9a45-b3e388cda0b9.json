@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Cultist",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/cultist.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Cultist.md",
+    "size": 1,
+    "id": "token-2075c099-2f93-437d-9a45-b3e388cda0b9",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/cultist-fd3526bf.webp"
+  }
+}

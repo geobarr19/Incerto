@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Swarm of Crawling Claws",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "undead"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/swarm-of-crawling-claws.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Swarm of Crawling Claws.md",
+    "size": 1,
+    "id": "token-050069f3-7b41-475c-b1eb-c1dbd2636163",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/swarm-of-crawling-claws-c666ff3c.webp"
+  }
+}

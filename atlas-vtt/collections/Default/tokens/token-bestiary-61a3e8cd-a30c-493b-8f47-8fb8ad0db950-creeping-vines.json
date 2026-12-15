@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-creeping-vines",
+    "name": "Creeping Vines",
+    "imagePath": "atlas-vtt/assets/Creeping_Vines_1793904621436_af9loz.webp",
+    "collection": "Default",
+    "tags": [
+      "Plants"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Creeping Vines.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Creeping_Vines_1793904621436_af9loz-92704c9d.webp"
+  }
+}

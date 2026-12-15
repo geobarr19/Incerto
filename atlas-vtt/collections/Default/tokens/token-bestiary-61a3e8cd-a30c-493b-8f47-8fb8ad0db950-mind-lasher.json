@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-mind-lasher",
+    "name": "Mind Lasher",
+    "imagePath": "atlas-vtt/assets/Mind_Lasher_1793904621730_hfjc60.webp",
+    "collection": "Default",
+    "tags": [
+      "Aberrations"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Mind Lasher.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Mind_Lasher_1793904621730_hfjc60-23525f29.webp"
+  }
+}

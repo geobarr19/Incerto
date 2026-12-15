@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "sound-2eabqzo915w",
+  "name": "Pss - Sound Effect",
+  "tags": [
+    "Sound Effect"
+  ],
+  "createdAt": 1794574961164,
+  "modifiedAt": 1794574961164,
+  "audioPath": "atlas-vtt/sounds/ambience/Pss - Sound Effect.opus",
+  "audioSize": 13335,
+  "kind": "ambience"
+}

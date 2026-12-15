@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Water Elemental",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "elemental"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/water-elemental.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Water Elemental.md",
+    "size": 1.5,
+    "id": "token-ad1bb24d-fcaa-4669-bb2b-d598d62f9f06",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/water-elemental-9f994d3e.webp"
+  }
+}

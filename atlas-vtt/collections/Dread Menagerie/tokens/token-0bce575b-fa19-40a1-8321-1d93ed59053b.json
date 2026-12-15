@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Hyena",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/hyena.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Hyena.md",
+    "size": 1,
+    "id": "token-0bce575b-fa19-40a1-8321-1d93ed59053b",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/hyena-f057402a.webp"
+  }
+}

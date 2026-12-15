@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Flying Snake",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/flying-snake.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Flying Snake.md",
+    "size": 1,
+    "id": "token-f9ca086f-fd55-4193-b226-651b397ee4ab",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/flying-snake-e1b65ad7.webp"
+  }
+}

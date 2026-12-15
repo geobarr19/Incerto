@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Axe Beak",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/axe-beak.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Axe Beak.md",
+    "size": 1.5,
+    "id": "token-0aaef7f6-9272-48de-b91a-b723b66f8cf4",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/axe-beak-5878a57b.webp"
+  }
+}

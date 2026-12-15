@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "name": "Normal Fight",
+  "fadeSeconds": 4,
+  "music": {
+    "tracks": [
+      "sound-s51znamjp7"
+    ],
+    "shuffle": false,
+    "levelDb": 0,
+    "reverb": 1
+  },
+  "layers": [],
+  "room": "cave",
+  "id": "mood-1796053015554-jg9h8b",
+  "order": 0.25
+}

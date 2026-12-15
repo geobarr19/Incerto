@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Doppelganger",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/doppelganger.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Doppelganger.md",
+    "size": 1,
+    "id": "token-26c7da2d-3fb5-49cb-8248-9eb3c091363d",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/doppelganger-3c1e83a1.webp"
+  }
+}

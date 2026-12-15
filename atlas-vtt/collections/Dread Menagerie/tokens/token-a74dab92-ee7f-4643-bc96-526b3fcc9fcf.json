@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Centipede",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-centipede.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Centipede.md",
+    "size": 1,
+    "id": "token-a74dab92-ee7f-4643-bc96-526b3fcc9fcf",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-centipede-9a90bcd8.webp"
+  }
+}

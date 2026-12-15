@@ -1,0 +1,14 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("SRD 5.2.1/bestiary")
+views:
+  - type: table
+    name: Table
+  - type: cards
+    name: View
+    order:
+      - file.name
+      - cr
+      - type
+    indentProperties: false

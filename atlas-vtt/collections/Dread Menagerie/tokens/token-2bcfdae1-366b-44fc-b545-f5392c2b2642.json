@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Knight",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/knight.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Knight.md",
+    "size": 1,
+    "id": "token-2bcfdae1-366b-44fc-b545-f5392c2b2642",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/knight-0e86952a.webp"
+  }
+}

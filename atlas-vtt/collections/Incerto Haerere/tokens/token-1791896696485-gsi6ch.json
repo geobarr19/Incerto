@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Autumn Eladrin",
+    "imagePath": "atlas-vtt/assets/Autumn_Eladrin_1791896696466_bk9wom.webp",
+    "size": 1,
+    "statblockPath": "NPCs - Tepest/Autumn Eladrin.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Autumn_Eladrin_1791896696466_bk9wom-f24f4345.webp",
+    "id": "token-1791896696485-gsi6ch",
+    "createdAt": 1791896696485,
+    "modifiedAt": 1791896696485
+  }
+}

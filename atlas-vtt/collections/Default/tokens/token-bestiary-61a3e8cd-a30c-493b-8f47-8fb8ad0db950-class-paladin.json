@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-class-paladin",
+    "name": "Paladin",
+    "imagePath": "atlas-vtt/assets/Paladin_1793904621314_wsfi3q.webp",
+    "collection": "Default",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Paladin_1793904621314_wsfi3q-0ddb177e.webp"
+  }
+}

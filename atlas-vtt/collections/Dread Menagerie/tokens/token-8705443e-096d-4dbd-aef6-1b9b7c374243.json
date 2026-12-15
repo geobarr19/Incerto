@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Shrieker Fungus",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "plant"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/shrieker-fungus.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Shrieker Fungus.md",
+    "size": 1,
+    "id": "token-8705443e-096d-4dbd-aef6-1b9b7c374243",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/shrieker-fungus-0fa8af55.webp"
+  }
+}

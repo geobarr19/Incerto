@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "people": [
+    {
+      "tableId": "7HFRqh7kAV3ZVfOgZTiQpN_sU2wUj2CZ-EX8ybw33aM",
+      "personId": "4idPznAVi25QuMNXtDyMCw",
+      "name": "MS",
+      "formerNames": [],
+      "devices": [
+        "Ww5tfoCjwVnpTp8WhtvuSsk0KUBRQA8Qh9hk8kRgnGI"
+      ],
+      "aliases": [],
+      "lastSeen": 1792317861713
+    },
+    {
+      "tableId": "8Gwlwpxl2EtbvLjPh-dUJ66wOe_V2p7XC54_XnY27C0",
+      "personId": "gm",
+      "name": "GM",
+      "formerNames": [],
+      "devices": [],
+      "aliases": [],
+      "lastSeen": 1792575716331
+    }
+  ],
+  "retiredNames": [],
+  "placeholders": []
+}

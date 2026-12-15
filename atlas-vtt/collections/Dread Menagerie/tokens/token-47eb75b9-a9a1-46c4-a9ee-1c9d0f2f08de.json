@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Hydra",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/hydra.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Hydra.md",
+    "size": 2,
+    "id": "token-47eb75b9-a9a1-46c4-a9ee-1c9d0f2f08de",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/hydra-e6e317eb.webp"
+  }
+}

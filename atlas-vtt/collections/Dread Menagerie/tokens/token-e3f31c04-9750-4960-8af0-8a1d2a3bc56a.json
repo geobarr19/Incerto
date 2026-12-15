@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Stone Giant",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "giant"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/stone-giant.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Stone Giant.md",
+    "size": 2,
+    "id": "token-e3f31c04-9750-4960-8af0-8a1d2a3bc56a",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/stone-giant-bb135048.webp"
+  }
+}

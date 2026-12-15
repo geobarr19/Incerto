@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Black Bear",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/black-bear.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Black Bear.md",
+    "size": 1,
+    "id": "token-b035d3b1-57fa-45ef-b616-0e4959fe2633",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/black-bear-b6825bbd.webp"
+  }
+}

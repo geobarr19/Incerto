@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Wraith",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "undead"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/wraith.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Wraith.md",
+    "size": 1,
+    "id": "token-85751c6b-d883-4cb9-824e-f87d2a49b8e3",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/wraith-74bc49b0.webp"
+  }
+}

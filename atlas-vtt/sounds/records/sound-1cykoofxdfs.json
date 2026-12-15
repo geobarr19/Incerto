@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "id": "sound-1cykoofxdfs",
+  "name": "In Shock",
+  "tags": [],
+  "createdAt": 1793905289736,
+  "modifiedAt": 1795340261434,
+  "audioPath": "atlas-sound:music/In Shock.opus",
+  "audioSize": 1200192,
+  "kind": "music"
+}

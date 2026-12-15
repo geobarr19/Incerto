@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "name": "Heartbreaking Encounter",
+  "fadeSeconds": 4,
+  "music": {
+    "tracks": [
+      "sound-ihnseouqgk"
+    ],
+    "shuffle": false,
+    "levelDb": 0
+  },
+  "layers": [],
+  "room": "hall",
+  "id": "mood-1795340895066-tkbfd3",
+  "order": 5,
+  "icon": "sword-in-stone",
+  "tone": "purpure"
+}

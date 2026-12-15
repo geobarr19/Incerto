@@ -1,0 +1,16 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Whiter lady",
+    "imagePath": "atlas-vtt/assets/Whiter_lady_1794576372334_jfjw1s.webp",
+    "size": 1.5,
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Whiter_lady_1794576372334_jfjw1s-28438d42.webp",
+    "id": "token-1794576372343-eh4qf8",
+    "createdAt": 1794576372343,
+    "modifiedAt": 1794576372343
+  }
+}

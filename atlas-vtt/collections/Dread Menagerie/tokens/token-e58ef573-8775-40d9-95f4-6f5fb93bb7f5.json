@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Archmage",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/archmage.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Archmage.md",
+    "size": 1,
+    "id": "token-e58ef573-8775-40d9-95f4-6f5fb93bb7f5",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/archmage-a2c3f95b.webp"
+  }
+}

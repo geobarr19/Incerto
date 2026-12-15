@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Azer Sentinel",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "elemental"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/azer-sentinel.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Azer Sentinel.md",
+    "size": 1,
+    "id": "token-5a3d7c0b-b546-4c86-883a-83bc6acc10aa",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/azer-sentinel-9ec97b0a.webp"
+  }
+}

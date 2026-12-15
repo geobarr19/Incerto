@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Plesiosaurus",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/plesiosaurus.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Plesiosaurus.md",
+    "size": 1.5,
+    "id": "token-900a6d11-b4b8-4eb7-a4e0-87da72d3c863",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/plesiosaurus-c44a071c.webp"
+  }
+}

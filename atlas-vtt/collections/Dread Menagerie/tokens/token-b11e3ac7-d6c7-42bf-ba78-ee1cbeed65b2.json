@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Gray Ooze",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "ooze"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/gray-ooze.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Gray Ooze.md",
+    "size": 1,
+    "id": "token-b11e3ac7-d6c7-42bf-ba78-ee1cbeed65b2",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/gray-ooze-e954b84c.webp"
+  }
+}

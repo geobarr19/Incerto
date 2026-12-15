@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Deva",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "celestial"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/deva.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Deva.md",
+    "size": 1,
+    "id": "token-4e4922ac-b1fc-45dc-8adc-8a06dec79d4e",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/deva-bff7b0ab.webp"
+  }
+}

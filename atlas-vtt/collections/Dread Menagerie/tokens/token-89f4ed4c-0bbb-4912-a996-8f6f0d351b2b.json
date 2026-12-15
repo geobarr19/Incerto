@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Wight",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "undead"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/wight.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Wight.md",
+    "size": 1,
+    "id": "token-89f4ed4c-0bbb-4912-a996-8f6f0d351b2b",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/wight-49378558.webp"
+  }
+}

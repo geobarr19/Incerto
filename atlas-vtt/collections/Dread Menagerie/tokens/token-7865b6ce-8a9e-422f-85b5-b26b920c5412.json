@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Tough Boss",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/tough-boss.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Tough Boss.md",
+    "size": 1,
+    "id": "token-7865b6ce-8a9e-422f-85b5-b26b920c5412",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/tough-boss-8db04c54.webp"
+  }
+}

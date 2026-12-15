@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Efreeti",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "elemental"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/efreeti.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Efreeti.md",
+    "size": 1.5,
+    "id": "token-3168c979-45ad-41a9-9daa-5bfde6f58e51",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/efreeti-bf339121.webp"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "map-1792838998606-qh8gug",
+  "name": "crying river",
+  "mapFilePath": "atlas-vtt/assets/crying_river_1792838998600_97cow7.jpg",
+  "tags": [
+    "map"
+  ],
+  "collection": "Incerto Haerere",
+  "createdAt": 1792838998606,
+  "modifiedAt": 1792838998606,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "crying river",
+    "mapFilePath": "atlas-vtt/assets/crying_river_1792838998600_97cow7.jpg",
+    "collection": "Incerto Haerere",
+    "tags": [
+      "map"
+    ],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/crying_river_1792838998600_97cow7-bfa508ba.webp",
+    "id": "map-1792838998606-qh8gug",
+    "createdAt": 1792838998606,
+    "modifiedAt": 1792838998606
+  }
+}

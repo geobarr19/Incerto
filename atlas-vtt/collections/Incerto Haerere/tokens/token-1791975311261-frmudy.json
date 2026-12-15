@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Eye Wave",
+    "imagePath": "atlas-vtt/assets/Eye_Wave_1791975311259_w7jc10.webp",
+    "size": 2.5,
+    "statblockPath": "Enemies & Hazards/Eye Wave.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Eye_Wave_1791975311259_w7jc10-b5a8f48d.webp",
+    "id": "token-1791975311261-frmudy",
+    "createdAt": 1791975311261,
+    "modifiedAt": 1791975311261
+  }
+}

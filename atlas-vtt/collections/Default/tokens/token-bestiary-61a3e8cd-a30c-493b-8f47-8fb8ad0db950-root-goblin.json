@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-root-goblin",
+    "name": "Root Goblin",
+    "imagePath": "atlas-vtt/assets/Root_Goblin_1793904621811_kyhefj.webp",
+    "collection": "Default",
+    "tags": [
+      "Goblinkin"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Root Goblin.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Root_Goblin_1793904621811_kyhefj-28136991.webp"
+  }
+}

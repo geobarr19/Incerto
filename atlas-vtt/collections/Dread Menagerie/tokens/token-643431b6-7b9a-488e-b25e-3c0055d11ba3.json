@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Aboleth",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "aberration"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/aboleth.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Aboleth.md",
+    "size": 1.5,
+    "id": "token-643431b6-7b9a-488e-b25e-3c0055d11ba3",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/aboleth-7dfd470e.webp"
+  }
+}

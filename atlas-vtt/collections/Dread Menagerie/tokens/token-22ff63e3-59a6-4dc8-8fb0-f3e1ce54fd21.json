@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Hunter Shark",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/hunter-shark.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Hunter Shark.md",
+    "size": 1.5,
+    "id": "token-22ff63e3-59a6-4dc8-8fb0-f3e1ce54fd21",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/hunter-shark-5fede073.webp"
+  }
+}

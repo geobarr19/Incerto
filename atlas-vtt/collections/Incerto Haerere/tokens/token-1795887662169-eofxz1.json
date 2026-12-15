@@ -1,0 +1,18 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-1795887662169-eofxz1",
+    "name": "Wizard",
+    "imagePath": "atlas-vtt/assets/Wizard_1793904621317_a90w34-3.webp",
+    "collection": "Incerto Haerere",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1795887662214,
+    "modifiedAt": 1795887662214,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Wizard_1793904621317_a90w34-00385012-3.webp",
+    "statblockPath": "Characters/Team 1/Sequoia.md"
+  }
+}

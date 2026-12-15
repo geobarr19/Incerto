@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Swarm of Rats",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/swarm-of-rats.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Swarm of Rats.md",
+    "size": 1,
+    "id": "token-2642c8a5-a1b7-4d28-beed-c8baf08e731e",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/swarm-of-rats-abb58b70.webp"
+  }
+}

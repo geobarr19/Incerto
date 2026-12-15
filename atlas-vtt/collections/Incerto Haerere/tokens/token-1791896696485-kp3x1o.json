@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Barghest",
+    "imagePath": "atlas-vtt/assets/Barghest_1791896696472_qvg9ky.webp",
+    "size": 1.5,
+    "statblockPath": "Enemies & Hazards/Barghest.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Barghest_1791896696472_qvg9ky-13d9edbe.webp",
+    "id": "token-1791896696485-kp3x1o",
+    "createdAt": 1791896696485,
+    "modifiedAt": 1791896696485
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "format": "atlas-statblock-template",
+  "version": 1,
+  "id": "dread-menagerie-139fba",
+  "description": "Complete SRD rules, including summoned-creature scaling and exact initiative scores.",
+  "suits": [
+    "Monster",
+    "NPC"
+  ],
+  "diceSetId": "builtin:d20",
+  "fields": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "text"
+    },
+    {
+      "key": "image",
+      "label": "Portrait",
+      "type": "image"
+    },
+    {
+      "key": "size",
+      "label": "Size",
+      "type": "text",
+      "meaning": "size"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "text",
+      "meaning": "creature-type"
+    },
+    {
+      "key": "classification",
+      "label": "Classification",
+      "type": "text"
+    },
+    {
+      "key": "ac",
+      "label": "AC",
+      "type": "number",
+      "meaning": "armor"
+    },
+    {
+      "key": "ac_rule",
+      "label": "AC",
+      "type": "text"
+    },
+    {
+      "key": "initiative",
+      "label": "Initiative",
+      "type": "number",
+      "meaning": "initiative"
+    },
+    {
+      "key": "initiative_score",
+      "label": "Initiative score",
+      "type": "number"
+    },
+    {
+      "key": "hp",
+      "label": "HP",
+      "type": "number",
+      "meaning": "hit-points"
+    },
+    {
+      "key": "hit_dice",
+      "label": "Hit Dice",
+      "type": "dice"
+    },
+    {
+      "key": "hp_rule",
+      "label": "HP",
+      "type": "text"
+    },
+    {
+      "key": "speed",
+      "label": "Speed",
+      "type": "text"
+    },
+    {
+      "key": "stats",
+      "label": "Abilities",
+      "type": "scores",
+      "addRows": false,
+      "addColumns": false,
+      "slots": [
+        "Str",
+        "Dex",
+        "Con",
+        "Int",
+        "Wis",
+        "Cha"
+      ],
+      "slotKeys": [
+        "strength",
+        "dexterity",
+        "constitution",
+        "intelligence",
+        "wisdom",
+        "charisma"
+      ]
+    },
+    {
+      "key": "modifiers",
+      "label": "Ability Modifiers",
+      "type": "pairs"
+    },
+    {
+      "key": "saves",
+      "label": "Saving Throws",
+      "type": "pairs"
+    },
+    {
+      "key": "skills",
+      "label": "Skills",
+      "type": "text"
+    },
+    {
+      "key": "vulnerabilities",
+      "label": "Vulnerabilities",
+      "type": "text"
+    },
+    {
+      "key": "resistances",
+      "label": "Resistances",
+      "type": "text"
+    },
+    {
+      "key": "immunities",
+      "label": "Immunities",
+      "type": "text"
+    },
+    {
+      "key": "gear",
+      "label": "Gear",
+      "type": "text"
+    },
+    {
+      "key": "senses",
+      "label": "Senses",
+      "type": "text",
+      "meaning": "senses"
+    },
+    {
+      "key": "languages",
+      "label": "Languages",
+      "type": "text"
+    },
+    {
+      "key": "challenge",
+      "label": "CR",
+      "type": "text"
+    },
+    {
+      "key": "cr",
+      "label": "Challenge Rating",
+      "type": "text",
+      "meaning": "rating"
+    },
+    {
+      "key": "traits",
+      "label": "Traits",
+      "type": "entries"
+    },
+    {
+      "key": "traits_intro",
+      "label": "Traits introduction",
+      "type": "markdown"
+    },
+    {
+      "key": "actions",
+      "label": "Actions",
+      "type": "entries"
+    },
+    {
+      "key": "actions_intro",
+      "label": "Actions introduction",
+      "type": "markdown"
+    },
+    {
+      "key": "bonus_actions",
+      "label": "Bonus Actions",
+      "type": "entries"
+    },
+    {
+      "key": "bonus_actions_intro",
+      "label": "Bonus Actions introduction",
+      "type": "markdown"
+    },
+    {
+      "key": "reactions",
+      "label": "Reactions",
+      "type": "entries"
+    },
+    {
+      "key": "reactions_intro",
+      "label": "Reactions introduction",
+      "type": "markdown"
+    },
+    {
+      "key": "legendary_actions",
+      "label": "Legendary Actions",
+      "type": "entries"
+    },
+    {
+      "key": "legendary_actions_intro",
+      "label": "Legendary Actions introduction",
+      "type": "markdown"
+    },
+    {
+      "key": "source",
+      "label": "Source",
+      "type": "text"
+    }
+  ],
+  "header": {
+    "hidden": [
+      "level",
+      "type",
+      "description"
+    ]
+  },
+  "layout": {
+    "maxColumns": 2,
+    "columnWidth": 22,
+    "blocks": [
+      {
+        "id": "srd00000",
+        "type": "stat",
+        "field": "classification",
+        "look": "run-in",
+        "label": ""
+      },
+      {
+        "id": "srd00001",
+        "type": "stat",
+        "field": "ac",
+        "look": "run-in"
+      },
+      {
+        "id": "srd00002",
+        "type": "stat",
+        "field": "ac_rule",
+        "look": "run-in"
+      },
+      {
+        "id": "srd00003",
+        "type": "stat",
+        "field": "hp_rule",
+        "look": "run-in"
+      },
+      {
+        "id": "srd00004",
+        "type": "stat",
+        "field": "initiative",
+        "look": "run-in",
+        "pattern": "{initiative|signed}[ ({initiative_score})]"
+      },
+      {
+        "id": "srd00005",
+        "type": "stat",
+        "field": "speed",
+        "look": "run-in"
+      },
+      {
+        "id": "srd00006",
+        "type": "scores",
+        "field": "stats",
+        "orientation": "table",
+        "perLine": 3,
+        "columns": [
+          {
+            "label": "Mod",
+            "field": "modifiers",
+            "display": "signed"
+          },
+          {
+            "label": "Save",
+            "field": "saves",
+            "display": "signed"
+          }
+        ]
+      },
+      {
+        "id": "srd00007",
+        "type": "stat",
+        "field": "skills",
+        "look": "run-in"
+      },
+      {
+        "id": "srd00008",
+        "type": "stat",
+        "field": "vulnerabilities",
+        "look": "run-in"
+      },
+      {
+        "id": "srd00009",
+        "type": "stat",
+        "field": "resistances",
+        "look": "run-in"
+      },
+      {
+        "id": "srd00010",
+        "type": "stat",
+        "field": "immunities",
+        "look": "run-in"
+      },
+      {
+        "id": "srd00011",
+        "type": "stat",
+        "field": "gear",
+        "look": "run-in"
+      },
+      {
+        "id": "srd00012",
+        "type": "stat",
+        "field": "senses",
+        "look": "run-in"
+      },
+      {
+        "id": "srd00013",
+        "type": "stat",
+        "field": "languages",
+        "look": "run-in"
+      },
+      {
+        "id": "srd00014",
+        "type": "stat",
+        "field": "challenge",
+        "look": "run-in"
+      },
+      {
+        "id": "srd00015",
+        "type": "entries",
+        "field": "traits",
+        "heading": "Traits",
+        "introField": "traits_intro",
+        "nameStyle": "run-in"
+      },
+      {
+        "id": "srd00016",
+        "type": "entries",
+        "field": "actions",
+        "heading": "Actions",
+        "introField": "actions_intro",
+        "nameStyle": "run-in"
+      },
+      {
+        "id": "srd00017",
+        "type": "entries",
+        "field": "bonus_actions",
+        "heading": "Bonus Actions",
+        "introField": "bonus_actions_intro",
+        "nameStyle": "run-in"
+      },
+      {
+        "id": "srd00018",
+        "type": "entries",
+        "field": "reactions",
+        "heading": "Reactions",
+        "introField": "reactions_intro",
+        "nameStyle": "run-in"
+      },
+      {
+        "id": "srd00019",
+        "type": "entries",
+        "field": "legendary_actions",
+        "heading": "Legendary Actions",
+        "introField": "legendary_actions_intro",
+        "nameStyle": "run-in"
+      },
+      {
+        "id": "srd00020",
+        "type": "stat",
+        "field": "source",
+        "look": "run-in"
+      }
+    ]
+  }
+}

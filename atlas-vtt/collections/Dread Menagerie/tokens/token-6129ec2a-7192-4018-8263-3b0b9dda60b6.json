@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Quasit",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/quasit.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Quasit.md",
+    "size": 1,
+    "id": "token-6129ec2a-7192-4018-8263-3b0b9dda60b6",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/quasit-4ea8f450.webp"
+  }
+}

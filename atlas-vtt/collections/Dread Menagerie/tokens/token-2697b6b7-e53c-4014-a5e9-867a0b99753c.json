@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Saber-Toothed Tiger",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/saber-toothed-tiger.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Saber-Toothed Tiger.md",
+    "size": 1.5,
+    "id": "token-2697b6b7-e53c-4014-a5e9-867a0b99753c",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/saber-toothed-tiger-3dedb38c.webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Dragon Turtle",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "dragon"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/dragon-turtle.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Dragon Turtle.md",
+    "size": 2.5,
+    "id": "token-e6ee6502-bfd1-46d2-abcd-6cf9f7189003",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/dragon-turtle-bff73493.webp"
+  }
+}

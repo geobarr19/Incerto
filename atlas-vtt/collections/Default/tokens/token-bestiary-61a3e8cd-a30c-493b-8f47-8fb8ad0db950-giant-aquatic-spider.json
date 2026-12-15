@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-giant-aquatic-spider",
+    "name": "Giant Aquatic Spider",
+    "imagePath": "atlas-vtt/assets/Giant_Aquatic_Spider_1793904621556_a3t0tb.webp",
+    "collection": "Default",
+    "tags": [
+      "Vermin"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Giant Spider.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Giant_Aquatic_Spider_1793904621556_a3t0tb-59aab5b0.webp"
+  }
+}

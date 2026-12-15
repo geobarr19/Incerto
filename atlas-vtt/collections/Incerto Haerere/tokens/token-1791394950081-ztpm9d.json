@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Party",
+    "imagePath": "atlas-vtt/assets/Party_1791394950077_w8b1k1.webp",
+    "collection": "Incerto Haerere",
+    "tags": [
+      "Player",
+      "player"
+    ],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Party_1791394950077_w8b1k1-dc01c306.webp",
+    "id": "token-1791394950081-ztpm9d",
+    "createdAt": 1791394950081,
+    "modifiedAt": 1792251295168,
+    "playerCharacter": true
+  }
+}

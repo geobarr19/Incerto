@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-goblin",
+    "name": "Goblin",
+    "imagePath": "atlas-vtt/assets/Goblin_1793904621602_cwsbym.webp",
+    "collection": "Default",
+    "tags": [
+      "Goblinkin"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Goblin Warrior.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Goblin_1793904621602_cwsbym-33e40760.webp"
+  }
+}

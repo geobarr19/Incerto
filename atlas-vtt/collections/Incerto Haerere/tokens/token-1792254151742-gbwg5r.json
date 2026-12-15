@@ -1,0 +1,16 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "name": "Acid Water",
+    "imagePath": "atlas-vtt/assets/Acid_Water_1792254151735_emqd7s.webp",
+    "statblockPath": "Enemies & Hazards/Acid Water.md",
+    "showRing": true,
+    "tags": [],
+    "collection": "Incerto Haerere",
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Acid_Water_1792254151735_emqd7s-b6f1e84c.webp",
+    "type": "token",
+    "id": "token-1792254151742-gbwg5r",
+    "createdAt": 1792254151742,
+    "modifiedAt": 1792254297033
+  }
+}

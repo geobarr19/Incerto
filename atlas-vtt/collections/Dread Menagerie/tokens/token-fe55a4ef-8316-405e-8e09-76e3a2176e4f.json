@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Green Hag",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fey"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/green-hag.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Green Hag.md",
+    "size": 1,
+    "id": "token-fe55a4ef-8316-405e-8e09-76e3a2176e4f",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/green-hag-9edc5ef1.webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Will-o’-Wisp",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "undead"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/will-o-wisp.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Will-o’-Wisp.md",
+    "size": 1,
+    "id": "token-e73958c7-ddce-4dee-a0cd-e87d44fa846d",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/will-o-wisp-7bc914db.webp"
+  }
+}

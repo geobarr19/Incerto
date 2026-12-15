@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Flesh Golem",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "construct"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/flesh-golem.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Flesh Golem.md",
+    "size": 1,
+    "id": "token-5bbbba4e-ee22-48ee-9156-5d5196926759",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/flesh-golem-37301da2.webp"
+  }
+}

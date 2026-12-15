@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Archelon",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/archelon.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Archelon.md",
+    "size": 2,
+    "id": "token-ebc4babb-3e9e-4dd1-82ca-96e6cbd7c78a",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/archelon-5e7d0799.webp"
+  }
+}

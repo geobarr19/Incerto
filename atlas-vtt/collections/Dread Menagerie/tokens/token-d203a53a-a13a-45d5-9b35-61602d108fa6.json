@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Minotaur of Baphomet",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/minotaur-of-baphomet.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Minotaur of Baphomet.md",
+    "size": 1.5,
+    "id": "token-d203a53a-a13a-45d5-9b35-61602d108fa6",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/minotaur-of-baphomet-dbf4c215.webp"
+  }
+}

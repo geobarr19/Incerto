@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Otherworldly Steed",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "celestial"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/otherworldly-steed.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Otherworldly Steed.md",
+    "size": 1.5,
+    "id": "token-f8956949-2688-4f28-a9bf-92a887fe8301",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/otherworldly-steed-312d5044.webp"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "map-1794064179110-npc7a8",
+  "name": "bentwitch woods",
+  "mapFilePath": "atlas-vtt/assets/bentwitch_woods_1794064179100_fmfx96.png",
+  "tags": [],
+  "collection": "Incerto Haerere",
+  "createdAt": 1794064179110,
+  "modifiedAt": 1794064179110,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "bentwitch woods",
+    "mapFilePath": "atlas-vtt/assets/bentwitch_woods_1794064179100_fmfx96.png",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/bentwitch_woods_1794064179100_fmfx96-dae6c077.webp",
+    "id": "map-1794064179110-npc7a8",
+    "createdAt": 1794064179110,
+    "modifiedAt": 1794064179110
+  }
+}

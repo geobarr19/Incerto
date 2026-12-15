@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Shark",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-shark.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Shark.md",
+    "size": 2,
+    "id": "token-78ac540f-6703-4bf0-8f65-acc34e74122e",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-shark-80816100.webp"
+  }
+}

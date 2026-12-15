@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Chain Devil",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/chain-devil.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Chain Devil.md",
+    "size": 1,
+    "id": "token-f7697800-d74c-4728-899e-827a35c20018",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/chain-devil-16d01eb5.webp"
+  }
+}

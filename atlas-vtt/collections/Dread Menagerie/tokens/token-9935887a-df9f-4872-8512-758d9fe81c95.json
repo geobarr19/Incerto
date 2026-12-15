@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Bugbear Warrior",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fey"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/bugbear-warrior.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Bugbear Warrior.md",
+    "size": 1,
+    "id": "token-9935887a-df9f-4872-8512-758d9fe81c95",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/bugbear-warrior-87d395e6.webp"
+  }
+}

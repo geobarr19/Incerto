@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Harpy",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/harpy.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Harpy.md",
+    "size": 1,
+    "id": "token-1374cd21-c9fd-4b86-8de2-82e3c5aa3e7f",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/harpy-47e72ca3.webp"
+  }
+}

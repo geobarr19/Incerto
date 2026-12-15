@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Scout",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/scout.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Scout.md",
+    "size": 1,
+    "id": "token-3e058c0b-4f8d-4c14-8ebc-07bcedfbb756",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/scout-a41bddfd.webp"
+  }
+}

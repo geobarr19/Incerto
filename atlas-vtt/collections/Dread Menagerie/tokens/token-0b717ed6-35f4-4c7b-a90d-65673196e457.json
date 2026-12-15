@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Kraken",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/kraken.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Kraken.md",
+    "size": 2.5,
+    "id": "token-0b717ed6-35f4-4c7b-a90d-65673196e457",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/kraken-d4a97e23.webp"
+  }
+}

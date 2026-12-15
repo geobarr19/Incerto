@@ -1,0 +1,16 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Child",
+    "imagePath": "atlas-vtt/assets/Child_1793903864314_i8roed.webp",
+    "statblockPath": "Enemies & Hazards/Child.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Child_1793903864314_i8roed-61c4b041.webp",
+    "id": "token-1793903864318-vz759k",
+    "createdAt": 1793903864318,
+    "modifiedAt": 1793903895030
+  }
+}

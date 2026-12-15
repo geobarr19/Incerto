@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Gladiator",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/gladiator.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Gladiator.md",
+    "size": 1,
+    "id": "token-1ad85a7f-9232-4ff9-91f7-17f24b04b247",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/gladiator-4dc290e4.webp"
+  }
+}

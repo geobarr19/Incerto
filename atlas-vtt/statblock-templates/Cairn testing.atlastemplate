@@ -1,0 +1,152 @@
+{
+  "format": "atlas-statblock-template",
+  "version": 1,
+  "id": "cairn-testing-qqh2vh",
+  "diceSetId": "builtin:d20-roll-under",
+  "derivedFrom": {
+    "templateId": "builtin:cairn-creature",
+    "revision": 5
+  },
+  "source": {
+    "system": "Cairn",
+    "label": "Cairn · CC BY-SA 4.0",
+    "licences": [
+      "CC-BY-SA-4.0"
+    ],
+    "attribution": "The Cairn template is based on Cairn by Yochai Gal (https://cairnrpg.com), licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Atlas VTT adapted the creature format into an editable template; this template is available under CC BY-SA 4.0 or GPL-3.0.",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://cairnrpg.com",
+    "modification": "Atlas VTT arranged the stat block structure as an editable template."
+  },
+  "fields": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "text"
+    },
+    {
+      "key": "title",
+      "label": "Display Name",
+      "type": "text"
+    },
+    {
+      "key": "image",
+      "label": "Portrait",
+      "type": "image"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "text",
+      "meaning": "creature-type"
+    },
+    {
+      "key": "hp",
+      "label": "HP",
+      "type": "number",
+      "meaning": "hit-points"
+    },
+    {
+      "key": "armor",
+      "label": "Armor",
+      "type": "number",
+      "meaning": "armor"
+    },
+    {
+      "key": "stats",
+      "label": "Attributes",
+      "type": "scores",
+      "slots": [
+        "STR",
+        "DEX",
+        "WIL"
+      ],
+      "align": [
+        "center",
+        "center",
+        "center"
+      ],
+      "addRows": false,
+      "addColumns": false
+    },
+    {
+      "key": "stress",
+      "label": "Stress",
+      "type": "rating",
+      "max": 6
+    },
+    {
+      "key": "attacks",
+      "label": "Attacks",
+      "type": "text"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "markdown"
+    },
+    {
+      "key": "abilities",
+      "label": "Abilities",
+      "type": "entries"
+    },
+    {
+      "key": "critical_damage",
+      "label": "Critical Damage",
+      "type": "text"
+    },
+    {
+      "key": "level",
+      "label": "Level",
+      "type": "rating",
+      "meaning": "rating"
+    }
+  ],
+  "layout": {
+    "maxColumns": 2,
+    "columnWidth": 22,
+    "blocks": [
+      {
+        "id": "caarmor0",
+        "type": "stat",
+        "field": "armor",
+        "look": "stacked"
+      },
+      {
+        "id": "castats0",
+        "type": "scores",
+        "field": "stats",
+        "orientation": "row"
+      },
+      {
+        "id": "dhstress",
+        "type": "stat",
+        "field": "stress",
+        "look": "boxes",
+        "counts": "up"
+      },
+      {
+        "id": "caattack",
+        "type": "stat",
+        "field": "attacks",
+        "look": "run-in"
+      },
+      {
+        "id": "caabilit",
+        "type": "entries",
+        "field": "abilities",
+        "addLabel": "Add ability"
+      },
+      {
+        "id": "cacritic",
+        "type": "stat",
+        "field": "critical_damage",
+        "look": "run-in"
+      }
+    ]
+  },
+  "sample": {
+    "name": "Creature name",
+    "title": "Creature name"
+  }
+}

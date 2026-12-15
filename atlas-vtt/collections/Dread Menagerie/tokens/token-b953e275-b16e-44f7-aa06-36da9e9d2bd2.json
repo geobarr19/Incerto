@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Draconic Spirit",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "dragon"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/draconic-spirit.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Draconic Spirit.md",
+    "size": 1.5,
+    "id": "token-b953e275-b16e-44f7-aa06-36da9e9d2bd2",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/draconic-spirit-aada3e8e.webp"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-class-occultist",
+    "name": "Occultist",
+    "imagePath": "atlas-vtt/assets/Occultist_1793904621314_e95gqo.webp",
+    "collection": "Default",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1794396014974,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Occultist_1793904621314_e95gqo-1e18f598.webp",
+    "statblockPath": "Characters/Team 1/Marcus Aurelius Maximus.md"
+  }
+}

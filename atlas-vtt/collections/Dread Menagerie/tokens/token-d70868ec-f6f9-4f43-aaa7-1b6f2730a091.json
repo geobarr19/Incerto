@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Homunculus",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "construct"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/homunculus.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Homunculus.md",
+    "size": 1,
+    "id": "token-d70868ec-f6f9-4f43-aaa7-1b6f2730a091",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/homunculus-824a526e.webp"
+  }
+}

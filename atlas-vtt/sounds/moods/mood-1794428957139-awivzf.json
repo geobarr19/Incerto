@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "name": "Emotional Moment",
+  "fadeSeconds": 4,
+  "music": {
+    "tracks": [
+      "sound-42uqtnc65l"
+    ],
+    "shuffle": false,
+    "levelDb": 6,
+    "reverb": 0.75
+  },
+  "layers": [
+    {
+      "sound": "sound-bo2ekweo9i",
+      "levelDb": 6
+    },
+    {
+      "sound": "sound-3en3fqhszw",
+      "levelDb": 0
+    }
+  ],
+  "room": "hall",
+  "id": "mood-1794428957139-awivzf",
+  "order": 0.9375,
+  "tone": "sea",
+  "icon": "camp"
+}

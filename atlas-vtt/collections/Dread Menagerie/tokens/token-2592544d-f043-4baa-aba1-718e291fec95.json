@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Ankylosaurus",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/ankylosaurus.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Ankylosaurus.md",
+    "size": 2,
+    "id": "token-2592544d-f043-4baa-aba1-718e291fec95",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/ankylosaurus-5af2f19a.webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Tarrasque",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/tarrasque.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Tarrasque.md",
+    "size": 2.5,
+    "id": "token-1e4a09d7-f097-4ab7-a11f-b9d8edd6c373",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/tarrasque-5555af6f.webp"
+  }
+}

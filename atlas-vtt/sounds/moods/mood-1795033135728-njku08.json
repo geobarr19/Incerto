@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "name": "Laveeda Fight",
+  "fadeSeconds": 4,
+  "music": {
+    "tracks": [
+      "sound-1378g2fbm6p"
+    ],
+    "shuffle": false,
+    "levelDb": 0,
+    "repeat": "one",
+    "reverb": 1
+  },
+  "layers": [
+    {
+      "sound": "sound-bo2ekweo9i",
+      "levelDb": 0
+    }
+  ],
+  "icon": "boss",
+  "tone": "gules",
+  "room": "cathedral",
+  "id": "mood-1795033135728-njku08",
+  "order": -0.25
+}

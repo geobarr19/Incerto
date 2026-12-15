@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Druid",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/druid.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Druid.md",
+    "size": 1,
+    "id": "token-1b28e569-c3a9-4bdb-9af7-d0283bd35b28",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/druid-17149cff.webp"
+  }
+}

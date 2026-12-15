@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Fire Beetle",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-fire-beetle.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Fire Beetle.md",
+    "size": 1,
+    "id": "token-f0bd8a9b-d98f-47b1-b013-27ee807b0f26",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-fire-beetle-797b395b.webp"
+  }
+}

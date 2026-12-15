@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Ochre Jelly",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "ooze"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/ochre-jelly.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Ochre Jelly.md",
+    "size": 1.5,
+    "id": "token-750cbe7d-d25a-4ae4-9b53-1ad3b7bb9684",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/ochre-jelly-1dd2d419.webp"
+  }
+}

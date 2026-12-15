@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Death Dog",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/death-dog.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Death Dog.md",
+    "size": 1,
+    "id": "token-12013c29-8e98-42b1-b403-1ae5f61e11dc",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/death-dog-8d72b428.webp"
+  }
+}

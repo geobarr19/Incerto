@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Phase Spider",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/phase-spider.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Phase Spider.md",
+    "size": 1.5,
+    "id": "token-fc5a7f6d-0d22-40ed-bb79-5ce60b57b0fa",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/phase-spider-a822cd08.webp"
+  }
+}

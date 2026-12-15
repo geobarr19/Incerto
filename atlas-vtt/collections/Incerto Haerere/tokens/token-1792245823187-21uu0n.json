@@ -1,0 +1,18 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Lokeros",
+    "imagePath": "atlas-vtt/assets/Lokeros_1792245823175_xwl43j.webp",
+    "size": 1,
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Lokeros_1792245823175_xwl43j-1611af87.webp",
+    "id": "token-1792245823187-21uu0n",
+    "createdAt": 1792245823187,
+    "modifiedAt": 1795380325314,
+    "playerCharacter": true,
+    "statblockPath": "Characters/Team 2/Lokeros.md"
+  }
+}

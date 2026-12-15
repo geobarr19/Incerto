@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "name": "Mother reveal (forest version)",
+  "fadeSeconds": 4,
+  "music": {
+    "tracks": [
+      "sound-189z2jn4z4l"
+    ],
+    "shuffle": false,
+    "levelDb": 0,
+    "reverb": 1
+  },
+  "layers": [
+    {
+      "sound": "sound-2fbw9wspnlr",
+      "levelDb": -16,
+      "reverb": 1
+    }
+  ],
+  "room": "cathedral",
+  "id": "mood-1793905998355-bdw9es",
+  "order": 1,
+  "icon": "angel-wings",
+  "tone": "or"
+}

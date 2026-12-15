@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "campaignId": "44e1b0d7-c608-4c31-9632-0c45b5f0ea6c",
+  "players": {
+    "fohyuw7hloqnlkg3cira": {
+      "name": "Pavlidis",
+      "code": "609711",
+      "characters": [
+        "token-1791399810169-cvv9lh",
+        "token-1795380059683-4bfe21"
+      ],
+      "addedAt": 1794049399961
+    },
+    "2ayvccraiwdjnpghglpa": {
+      "name": "KarmaDojiro",
+      "code": "183451",
+      "characters": [
+        "token-1795887662169-v8qcor"
+      ],
+      "addedAt": 1794068095466
+    },
+    "gini2ssljypf2nxh636q": {
+      "name": "Anastasia Maria Piastopoulou",
+      "code": "533935",
+      "characters": [
+        "token-1791399810169-3ux33z",
+        "token-1795887662169-6rzdsc"
+      ],
+      "addedAt": 1794585392690
+    },
+    "fzhaakay3iv7y3ul5nmq": {
+      "name": "SoKaiL",
+      "code": "052993",
+      "characters": [
+        "token-1791394950081-ztpm9d",
+        "token-1791394162760-ervpz0",
+        "token-1795887662169-mqptd0"
+      ],
+      "addedAt": 1794585709183
+    },
+    "dprjk2d53qjozar77qna": {
+      "name": "591889",
+      "code": "112610",
+      "characters": [
+        "token-1795380068970-bx9bb6",
+        "token-1793446054835-df4iee"
+      ],
+      "addedAt": 1795888009018
+    }
+  },
+  "link": "z32alxnn7dnjuet5xhsxp7gnhe",
+  "tokenOwners": {
+    "tok_1791460019061_6p5i3zsh1": "fohyuw7hloqnlkg3cira",
+    "tok_1791460019060_mm0qvq9ur": "2ayvccraiwdjnpghglpa"
+  },
+  "playerTokens": {
+    "atlas-vtt/collections/Incerto Haerere/scenes/Small Cave.atlasmap": {
+      "tok_1792696499931_6mw7gc3mb": true
+    },
+    "atlas-vtt/collections/Incerto Haerere/scenes/Tepest (team 1).atlasmap": {
+      "tok_1792745893121_bq6emd9sh": true,
+      "tok_1792746771988_l1j01lukl": true,
+      "tok_1793375406291_pflfxwva5": true,
+      "tok_1793807218490_8pqfqqod0": true,
+      "tok_1793883738515_ic1gqpfbl": true,
+      "tok_1794394296526_dtbrygrek": true,
+      "tok_1794585051884_27izoutv1": true,
+      "tok_1794585356236_aihrtj4ko": true,
+      "tok_1794427527092_10octy8io": true,
+      "tok_1794585719344_62u2ftyma": true
+    },
+    "atlas-vtt/collections/Incerto Haerere/scenes/Bentwitch Woods 2.atlasmap": {
+      "tok_1793379673565_6jygbiurj": true
+    },
+    "atlas-vtt/collections/Incerto Haerere/scenes/Weeping Woods 2.atlasmap": {
+      "tok_1793444214392_0y1imuze7": true,
+      "tok_1795887968652_yctt6neam": true
+    },
+    "atlas-vtt/collections/Incerto Haerere/scenes/BentWitch Woods 3.atlasmap": {
+      "tok_1793619534743_0lx8sb12c": true,
+      "tok_1793619534743_n4o55ivbx": true,
+      "tok_1793619534743_yjc1r9nrg": true,
+      "tok_1793619534743_e4ui0p49z": true,
+      "tok_1793619534743_9jqlsfo7k": true,
+      "tok_1796390923754_e1y7wf83k": true,
+      "tok_1796390923754_246vgma1p": true,
+      "tok_1796390923753_o255o08sw": true,
+      "tok_1796390923753_la3vbxotz": true,
+      "tok_1794598217022_th36s3zky": true
+    },
+    "atlas-vtt/collections/Incerto Haerere/scenes/field.atlasmap": {
+      "tok_1791460019061_6p5i3zsh1": true,
+      "tok_1791460019060_mm0qvq9ur": true
+    }
+  }
+}

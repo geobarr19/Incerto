@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Balor",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/balor.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Balor.md",
+    "size": 2,
+    "id": "token-72e3bdea-9554-440b-9b66-b67d9813d770",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/balor-7a26421d.webp"
+  }
+}

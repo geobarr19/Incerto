@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-golem",
+    "name": "Golem",
+    "imagePath": "atlas-vtt/assets/Golem_1793904621606_6vjirm.webp",
+    "collection": "Default",
+    "tags": [
+      "Constructs"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Stone Golem.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Golem_1793904621606_6vjirm-39a08cc4.webp"
+  }
+}

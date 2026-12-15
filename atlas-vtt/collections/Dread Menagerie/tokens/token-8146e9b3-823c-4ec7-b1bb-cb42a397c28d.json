@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Horned Devil",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/horned-devil.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Horned Devil.md",
+    "size": 1.5,
+    "id": "token-8146e9b3-823c-4ec7-b1bb-cb42a397c28d",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/horned-devil-880fb918.webp"
+  }
+}

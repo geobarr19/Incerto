@@ -1,0 +1,49 @@
+{
+  "format": "atlas-statblock-template",
+  "version": 1,
+  "id": "my-dnd-vault-character-mdv191",
+  "description": "Fifth Edition Vault's character sheet, drawn by the plugin inside the card: hit points, slots, uses and rests write to the note as on the plugin's own sheet.",
+  "suits": [
+    "Player character"
+  ],
+  "fields": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "text"
+    },
+    {
+      "key": "image",
+      "label": "Token art",
+      "type": "image"
+    },
+    {
+      "key": "class",
+      "label": "Class",
+      "type": "text",
+      "meaning": "creature-type"
+    },
+    {
+      "key": "hp",
+      "label": "HP",
+      "type": "number",
+      "meaning": "hit-points"
+    }
+  ],
+  "header": {
+    "hidden": [
+      "level",
+      "hp",
+      "description"
+    ]
+  },
+  "layout": {
+    "maxColumns": 1,
+    "blocks": [
+      {
+        "type": "text",
+        "text": "```vault-sheet\n```"
+      }
+    ]
+  }
+}

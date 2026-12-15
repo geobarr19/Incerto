@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Erinyes",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/erinyes.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Erinyes.md",
+    "size": 1,
+    "id": "token-902ec4f2-d91a-4d6d-874a-d11b6d1ada06",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/erinyes-d4e2fbfe.webp"
+  }
+}

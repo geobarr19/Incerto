@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Sphinx of Valor",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "celestial"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/sphinx-of-valor.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Sphinx of Valor.md",
+    "size": 1.5,
+    "id": "token-fa89ac3b-ca32-4f9b-aa33-0a2072892f7a",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/sphinx-of-valor-0f44bea6.webp"
+  }
+}

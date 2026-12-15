@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Alchemist",
+    "imagePath": "atlas-vtt/assets/Alchemist_1794155080609_1r1jiu.webp",
+    "size": 1,
+    "statblockPath": "NPCs - Tepest/Alchemist Huva.md",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Alchemist_1794155080609_1r1jiu-ab53e78f.webp",
+    "id": "token-1794155080619-fke3bf",
+    "createdAt": 1794155080619,
+    "modifiedAt": 1794155080619
+  }
+}

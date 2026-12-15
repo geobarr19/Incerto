@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Elephant",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/elephant.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Elephant.md",
+    "size": 2,
+    "id": "token-144ab13f-65d5-4383-ad55-2f13ff742fa0",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/elephant-19519cea.webp"
+  }
+}

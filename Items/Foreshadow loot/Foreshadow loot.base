@@ -1,0 +1,37 @@
+filters:
+  and:
+    - file.folder == "Items/Foreshadow loot"
+    - file.ext == "md"
+properties:
+  Type:
+    displayName: Type
+  Rarity:
+    displayName: Rarity
+  Cost:
+    displayName: Cost
+  Magic:
+    displayName: Magic
+  Description_and_foreshadowing:
+    displayName: Description and foreshadowing
+  Name:
+    displayName: Name
+  note.Description_and_foreshadowing:
+    displayName: description
+views:
+  - type: table
+    name: Foreshadow loot
+    order:
+      - file.name
+      - Type
+      - Rarity
+      - Cost
+      - Description_and_foreshadowing
+    sort:
+      - property: Cost
+        direction: ASC
+      - property: Magic
+        direction: DESC
+      - property: Name
+        direction: ASC
+    image: note.image
+    imageAspectRatio: 0.25

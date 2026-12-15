@@ -1,0 +1,21 @@
+{
+  "id": "map-1793443974720-u3bh1w",
+  "name": "Weeping Woods 2, Floor A",
+  "mapFilePath": "atlas-vtt/assets/Weeping_Woods_2__Floor_A_1793443974717_qrbh3i.webp",
+  "tags": [],
+  "collection": "Incerto Haerere",
+  "createdAt": 1793443974715,
+  "modifiedAt": 1793443974715,
+  "atlasRecord": {
+    "format": 1,
+    "id": "map-1793443974720-u3bh1w",
+    "type": "map",
+    "tags": [],
+    "collection": "Incerto Haerere",
+    "createdAt": 1793443974715,
+    "modifiedAt": 1793443974715,
+    "name": "Weeping Woods 2, Floor A",
+    "mapFilePath": "atlas-vtt/assets/Weeping_Woods_2__Floor_A_1793443974717_qrbh3i.webp",
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Weeping_Woods_2__Floor_A_1793443974717_qrbh3i-82c2c470.webp"
+  }
+}

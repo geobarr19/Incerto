@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Sprite",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fey"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/sprite.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Sprite.md",
+    "size": 1,
+    "id": "token-5ebbbae4-3082-4dbd-89c3-6ce3ce3d8289",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/sprite-e3e3c7b6.webp"
+  }
+}

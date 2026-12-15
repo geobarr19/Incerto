@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Pirate",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/pirate.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Pirate.md",
+    "size": 1,
+    "id": "token-9ec9e612-01d4-4898-b554-d3a40ed5831f",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/pirate-4ee8cd3e.webp"
+  }
+}

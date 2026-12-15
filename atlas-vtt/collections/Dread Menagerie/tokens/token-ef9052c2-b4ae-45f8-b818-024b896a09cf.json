@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Mastiff",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/mastiff.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Mastiff.md",
+    "size": 1,
+    "id": "token-ef9052c2-b4ae-45f8-b818-024b896a09cf",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/mastiff-f04db1a7.webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Dire Wolf",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/dire-wolf.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Dire Wolf.md",
+    "size": 1.5,
+    "id": "token-5bbcb9f4-29e3-4f16-9b16-651a79faa0d7",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/dire-wolf-8490d344.webp"
+  }
+}

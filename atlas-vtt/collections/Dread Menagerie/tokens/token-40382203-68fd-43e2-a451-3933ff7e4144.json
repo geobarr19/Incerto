@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Animated Rug of Smothering",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "construct"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/animated-rug-of-smothering.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Animated Rug of Smothering.md",
+    "size": 1.5,
+    "id": "token-40382203-68fd-43e2-a451-3933ff7e4144",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/animated-rug-of-smothering-285f3776.webp"
+  }
+}

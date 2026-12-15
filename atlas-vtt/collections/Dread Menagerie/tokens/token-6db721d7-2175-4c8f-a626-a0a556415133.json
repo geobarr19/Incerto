@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Manticore",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/manticore.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Manticore.md",
+    "size": 1.5,
+    "id": "token-6db721d7-2175-4c8f-a626-a0a556415133",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/manticore-fb53da4b.webp"
+  }
+}

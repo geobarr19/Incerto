@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Venomous Snake",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-venomous-snake.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Venomous Snake.md",
+    "size": 1,
+    "id": "token-e720597b-cc42-43dc-847c-7f57760575e9",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-venomous-snake-01d7bbd4.webp"
+  }
+}

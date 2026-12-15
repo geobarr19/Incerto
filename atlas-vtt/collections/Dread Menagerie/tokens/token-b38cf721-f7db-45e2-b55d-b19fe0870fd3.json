@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Behir",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/behir.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Behir.md",
+    "size": 2,
+    "id": "token-b38cf721-f7db-45e2-b55d-b19fe0870fd3",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/behir-a2199e77.webp"
+  }
+}

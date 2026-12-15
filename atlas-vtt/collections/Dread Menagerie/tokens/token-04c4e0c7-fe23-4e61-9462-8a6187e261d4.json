@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Triceratops",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/triceratops.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Triceratops.md",
+    "size": 2,
+    "id": "token-04c4e0c7-fe23-4e61-9462-8a6187e261d4",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/triceratops-e2068c3f.webp"
+  }
+}

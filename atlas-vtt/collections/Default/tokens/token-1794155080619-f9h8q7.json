@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Moss kitten",
+    "imagePath": "atlas-vtt/assets/Moss_kitten_1794155080616_caud6d.webp",
+    "size": 1,
+    "statblockPath": "NPCs - Tepest/Moss Kitten.md",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Moss_kitten_1794155080616_caud6d-6d26cb0c.webp",
+    "id": "token-1794155080619-f9h8q7",
+    "createdAt": 1794155080619,
+    "modifiedAt": 1794155080619
+  }
+}

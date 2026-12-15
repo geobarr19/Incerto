@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Ghostdeer",
+    "imagePath": "atlas-vtt/assets/Ghostdeer_1791399810159_u4uu75.webp",
+    "size": 1,
+    "statblockPath": "Enemies & Hazards/Ghostdeer.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Ghostdeer_1791399810159_u4uu75-de8f1e13.webp",
+    "id": "token-1791399810169-uihexp",
+    "createdAt": 1791399810169,
+    "modifiedAt": 1791399837472
+  }
+}

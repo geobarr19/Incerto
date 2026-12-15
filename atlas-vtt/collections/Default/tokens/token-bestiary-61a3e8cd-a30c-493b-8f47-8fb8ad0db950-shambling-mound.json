@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-shambling-mound",
+    "name": "Shambling Mound",
+    "imagePath": "atlas-vtt/assets/Shambling_Mound_1793904621847_vjm34o.webp",
+    "collection": "Default",
+    "tags": [
+      "Plants"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Shambling Mound.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Shambling_Mound_1793904621847_vjm34o-30c9fb21.webp"
+  }
+}

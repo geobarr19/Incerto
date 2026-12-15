@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Ettin",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "giant"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/ettin.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Ettin.md",
+    "size": 1.5,
+    "id": "token-2541fa2c-d243-436c-8cd3-540d189bbcd4",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/ettin-a4c9b28f.webp"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "The Red Thread Witch",
+    "imagePath": "atlas-vtt/assets/The_Red_Thread_Witch_1796471559998_x6mx6s-2.webp",
+    "size": 1.5,
+    "statblockPath": "03 Mothers/Mother Laveeda.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/The_Red_Thread_Witch_1796471559998_x6mx6s-28a804ba-2.webp",
+    "id": "token-1796471582366-4i5k15",
+    "createdAt": 1796471582375,
+    "modifiedAt": 1796471582375
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "format": 1,
+  "campaignId": "44e1b0d7-c608-4c31-9632-0c45b5f0ea6c",
+  "characters": {
+    "token-1791394162760-qmkl5o": {
+      "resources": {
+        "hp": {
+          "current": 21,
+          "max": 21
+        },
+        "1st-spell-slots": {
+          "current": 2,
+          "max": 2
+        },
+        "2nd-spell-slots": {
+          "current": 1,
+          "max": 1
+        },
+        "temp-hp": {
+          "current": 21,
+          "max": 21
+        },
+        "ac": {
+          "current": 16,
+          "max": 16
+        },
+        "pp": {
+          "current": 12,
+          "max": 12
+        },
+        "passive-insight": {
+          "current": 16,
+          "max": 16
+        },
+        "passive-investigation": {
+          "current": 12,
+          "max": 12
+        }
+      }
+    },
+    "token-1791394162760-lp92ui": {
+      "resources": {
+        "hp": {
+          "current": 20,
+          "max": 20
+        },
+        "2nd-spell-slots": {
+          "current": 2,
+          "max": 2
+        },
+        "ability-3": {
+          "current": 0,
+          "max": 3
+        },
+        "ability": {
+          "current": 0,
+          "max": 4
+        },
+        "1st-spell-slots": {
+          "current": 4,
+          "max": 4
+        },
+        "temp-hp": {
+          "current": 20,
+          "max": 20
+        },
+        "pp": {
+          "current": 10,
+          "max": 10
+        },
+        "passive-investigation": {
+          "current": 15,
+          "max": 15
+        },
+        "ac": {
+          "current": 12,
+          "max": 12
+        },
+        "passive-insight": {
+          "current": 12,
+          "max": 12
+        }
+      }
+    },
+    "token-1791394162760-ervpz0": {
+      "resources": {
+        "hp": {
+          "current": 21,
+          "max": 21
+        },
+        "1st-spell-slots": {
+          "current": 4,
+          "max": 4
+        },
+        "2nd-spell-slots": {
+          "current": 2,
+          "max": 2
+        },
+        "temp-hp": {
+          "current": 21,
+          "max": 21
+        },
+        "ac": {
+          "current": 18,
+          "max": 18
+        },
+        "pp": {
+          "current": 14,
+          "max": 16
+        },
+        "passive-insight": {
+          "current": 14,
+          "max": 14
+        },
+        "passive-investigation": {
+          "current": 11,
+          "max": 11
+        }
+      }
+    },
+    "token-1791399810169-cvv9lh": {
+      "resources": {
+        "hp": {
+          "current": 28,
+          "max": 28
+        },
+        "1st-spell-slots": {
+          "current": 1,
+          "max": 1
+        },
+        "2nd-spell-slots": {
+          "current": 2,
+          "max": 2
+        },
+        "ability-3": {
+          "current": 3,
+          "max": 3
+        },
+        "ability": {
+          "current": 4,
+          "max": 4
+        },
+        "temp-hp": {
+          "current": 28,
+          "max": 28
+        },
+        "ac": {
+          "current": 11,
+          "max": 16
+        },
+        "pp": {
+          "current": 11,
+          "max": 11
+        },
+        "passive-insight": {
+          "current": 9,
+          "max": 9
+        },
+        "passive-investigation": {
+          "current": 13,
+          "max": 13
+        }
+      }
+    },
+    "token-1791055072094-jchbrj": {
+      "resources": {
+        "hp": {
+          "current": 11,
+          "max": 11
+        },
+        "ac": {
+          "current": 15,
+          "max": 15
+        }
+      }
+    },
+    "token-1791055072096-xcex2d": {
+      "resources": {
+        "hp": {
+          "current": 15,
+          "max": 15
+        },
+        "ac": {
+          "current": 13,
+          "max": 13
+        }
+      }
+    },
+    "token-1792245823187-21uu0n": {
+      "resources": {
+        "hp": {
+          "current": 12,
+          "max": 12
+        },
+        "ac": {
+          "current": 18,
+          "max": 18
+        }
+      }
+    },
+    "token-1791399810169-3ux33z": {
+      "resources": {
+        "hp": {
+          "current": 24,
+          "max": 24
+        },
+        "temp-hp": {
+          "current": 24,
+          "max": 24
+        },
+        "ac": {
+          "current": 12,
+          "max": 12
+        },
+        "pp": {
+          "current": 15,
+          "max": 15
+        },
+        "passive-insight": {
+          "current": 13,
+          "max": 13
+        },
+        "passive-investigation": {
+          "current": 11,
+          "max": 11
+        }
+      }
+    },
+    "token-1793202460886-2z88z0": {
+      "resources": {
+        "hp": {
+          "current": 33,
+          "max": 33
+        },
+        "ac": {
+          "current": 13,
+          "max": 13
+        }
+      }
+    },
+    "token-1793446054835-df4iee": {
+      "resources": {
+        "hp": {
+          "current": 5,
+          "max": 5
+        },
+        "ac": {
+          "current": 13,
+          "max": 13
+        }
+      }
+    },
+    "token-1795380068970-bx9bb6": {
+      "resources": {
+        "hp": {
+          "current": 20,
+          "max": 20
+        },
+        "ac": {
+          "current": 12,
+          "max": 12
+        }
+      }
+    },
+    "token-1795380059683-4bfe21": {
+      "resources": {
+        "hp": {
+          "current": 28,
+          "max": 28
+        },
+        "ac": {
+          "current": 11,
+          "max": 18
+        }
+      }
+    },
+    "token-1795887662169-v8qcor": {
+      "resources": {
+        "hp": {
+          "current": 18,
+          "max": 18
+        },
+        "ac": {
+          "current": 12,
+          "max": 12
+        }
+      }
+    },
+    "token-1795887662169-mqptd0": {
+      "resources": {
+        "hp": {
+          "current": 21,
+          "max": 21
+        },
+        "ac": {
+          "current": 15,
+          "max": 15
+        }
+      }
+    },
+    "token-1795887662169-6rzdsc": {
+      "resources": {
+        "hp": {
+          "current": 24,
+          "max": 24
+        },
+        "ac": {
+          "current": 11,
+          "max": 11
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-class-fighter",
+    "name": "Fighter",
+    "imagePath": "atlas-vtt/assets/Fighter_1793904621312_vcqtkw.webp",
+    "collection": "Default",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Fighter_1793904621312_vcqtkw-bf78d0df.webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Deer",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/deer.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Deer.md",
+    "size": 1,
+    "id": "token-955541bd-777c-41e7-b7ca-effece9060e9",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/deer-ffaced31.webp"
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "description": "Encounter with 10 tokens",
+  "tokens": [
+    {
+      "id": "tok_1791460019061_3pmfgmcj3",
+      "name": "Jin",
+      "imagePath": "atlas-vtt/assets/Jin_1791399810165_r7bvyg.webp",
+      "cell": {
+        "q": 0,
+        "r": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "state": {
+        "imagePath": "atlas-vtt/assets/Jin_1791399810165_r7bvyg.webp",
+        "kind": "character",
+        "name": "Jin",
+        "size": 1,
+        "showRing": true,
+        "statblockPath": "Jin (Dragonborn Rogue).md",
+        "hp": {
+          "current": 24,
+          "max": 24
+        }
+      },
+      "size": 1,
+      "statblockPath": "Characters/Team 1/Jin.md"
+    },
+    {
+      "id": "tok_1791460063431_expjk9z2o",
+      "name": "Quickling",
+      "imagePath": "atlas-vtt/assets/Quickling_1791217157184_60nbpo.webp",
+      "cell": {
+        "q": 0,
+        "r": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "state": {
+        "imagePath": "atlas-vtt/assets/Quickling_1791217157184_60nbpo.webp",
+        "kind": "character",
+        "name": "Quickling",
+        "size": 1,
+        "showRing": true,
+        "statblockPath": "quickling.md",
+        "difficulty": "CR 1",
+        "layer": 2,
+        "hp": {
+          "current": 10,
+          "max": 10
+        }
+      },
+      "size": 1,
+      "statblockPath": "Enemies & Hazards/quickling.md"
+    },
+    {
+      "id": "tok_1791460019060_mmyyywvm9",
+      "name": "Sequoia",
+      "imagePath": "atlas-vtt/assets/Sequoia_1791394162755_13gkb5.webp",
+      "cell": {
+        "q": 0,
+        "r": -1
+      },
+      "offset": {
+        "x": 0,
+        "y": -1.000000000000001
+      },
+      "state": {
+        "imagePath": "atlas-vtt/assets/Sequoia_1791394162755_13gkb5.webp",
+        "kind": "character",
+        "name": "Sequoia",
+        "size": 1,
+        "showRing": true,
+        "statblockPath": "Sequoia (Human Wizard).md",
+        "hp": {
+          "current": 20,
+          "max": 20
+        }
+      },
+      "size": 1,
+      "statblockPath": "Characters/Team 1/Sequoia.md"
+    },
+    {
+      "id": "tok_1791460032092_kr5gnv2h2",
+      "name": "Satyr",
+      "imagePath": "atlas-vtt/assets/Satyr_1791217157190_ptlvy7.webp",
+      "cell": {
+        "q": 0,
+        "r": -1
+      },
+      "offset": {
+        "x": 0,
+        "y": -1.000000000000001
+      },
+      "state": {
+        "imagePath": "atlas-vtt/assets/Satyr_1791217157190_ptlvy7.webp",
+        "kind": "character",
+        "name": "Satyr",
+        "size": 1,
+        "showRing": true,
+        "statblockPath": "Satyr.md",
+        "difficulty": "CR 1/2",
+        "layer": 1,
+        "hp": {
+          "current": 31,
+          "max": 31
+        }
+      },
+      "size": 1,
+      "statblockPath": "Enemies & Hazards/Satyr.md"
+    },
+    {
+      "id": "tok_1791460063431_bwyd5eu2y",
+      "name": "Quickling",
+      "imagePath": "atlas-vtt/assets/Quickling_1791217157184_60nbpo.webp",
+      "cell": {
+        "q": 1,
+        "r": 0
+      },
+      "offset": {
+        "x": 1.000000000000001,
+        "y": 0
+      },
+      "state": {
+        "imagePath": "atlas-vtt/assets/Quickling_1791217157184_60nbpo.webp",
+        "kind": "character",
+        "name": "Quickling",
+        "size": 1,
+        "showRing": true,
+        "statblockPath": "quickling.md",
+        "difficulty": "CR 1",
+        "layer": 3,
+        "hp": {
+          "current": 10,
+          "max": 10
+        }
+      },
+      "size": 1,
+      "statblockPath": "Enemies & Hazards/quickling.md"
+    },
+    {
+      "id": "tok_1791460019061_6p5i3zsh1",
+      "name": "Atilla the Bloodborn",
+      "imagePath": "atlas-vtt/assets/Atilla_the_Bloodborn_1791399810112_hkr0lc.webp",
+      "cell": {
+        "q": -1,
+        "r": 0
+      },
+      "offset": {
+        "x": -0.9999999999999993,
+        "y": 0
+      },
+      "state": {
+        "imagePath": "atlas-vtt/assets/Atilla_the_Bloodborn_1791399810112_hkr0lc.webp",
+        "kind": "character",
+        "name": "Atilla the Bloodborn",
+        "size": 1,
+        "showRing": true,
+        "statblockPath": "Atila the Bloodbord (Goliath Paladin).md",
+        "hp": {
+          "current": 28,
+          "max": 28
+        }
+      },
+      "size": 1,
+      "statblockPath": "The Goat - Tepest/Monsters/Atila the Bloodbord (Goliath Paladin).md"
+    },
+    {
+      "id": "tok_1791460063431_c2hwsufn5",
+      "name": "Quickling",
+      "imagePath": "atlas-vtt/assets/Quickling_1791217157184_60nbpo.webp",
+      "cell": {
+        "q": 0,
+        "r": 1
+      },
+      "offset": {
+        "x": 0,
+        "y": 0.9999999999999993
+      },
+      "state": {
+        "imagePath": "atlas-vtt/assets/Quickling_1791217157184_60nbpo.webp",
+        "kind": "character",
+        "name": "Quickling",
+        "size": 1,
+        "showRing": true,
+        "statblockPath": "quickling.md",
+        "difficulty": "CR 1",
+        "layer": 4,
+        "hp": {
+          "current": 10,
+          "max": 10
+        }
+      },
+      "size": 1,
+      "statblockPath": "Enemies & Hazards/quickling.md"
+    },
+    {
+      "id": "tok_1791460019061_i6x87xzx6",
+      "name": "SoKail's",
+      "imagePath": "atlas-vtt/assets/SoKail_s_1791394162758_jfjt5q.webp",
+      "cell": {
+        "q": 1,
+        "r": -1
+      },
+      "offset": {
+        "x": 1.000000000000001,
+        "y": -1.000000000000001
+      },
+      "state": {
+        "imagePath": "atlas-vtt/assets/SoKail_s_1791394162758_jfjt5q.webp",
+        "kind": "character",
+        "name": "SoKail's",
+        "size": 1,
+        "showRing": true,
+        "statblockPath": "SoKail's (Elf Druid).md",
+        "hp": {
+          "current": 21,
+          "max": 21
+        }
+      },
+      "size": 1,
+      "statblockPath": "Characters/Team 1/SoKail.md"
+    },
+    {
+      "id": "tok_1791460019060_mm0qvq9ur",
+      "name": "Marcus Aurelius Maximus",
+      "imagePath": "atlas-vtt/assets/Marcus_Aurelius_Maximus_1791394162747_irg5og.webp",
+      "cell": {
+        "q": -1,
+        "r": -1
+      },
+      "offset": {
+        "x": -0.9999999999999993,
+        "y": -1.000000000000001
+      },
+      "state": {
+        "imagePath": "atlas-vtt/assets/Marcus_Aurelius_Maximus_1791394162747_irg5og.webp",
+        "kind": "character",
+        "name": "Marcus Aurelius Maximus",
+        "size": 1,
+        "showRing": true,
+        "statblockPath": "Marcus Aurelius Maximus (Goliath Cleric - Rogue).md",
+        "hp": {
+          "current": 21,
+          "max": 21
+        }
+      },
+      "size": 1,
+      "statblockPath": "The Goat - Tepest/Monsters/Marcus Aurelius Maximus (Goliath Cleric - Rogue).md"
+    },
+    {
+      "id": "tok_1791460063431_66drw9iom",
+      "name": "Quickling",
+      "imagePath": "atlas-vtt/assets/Quickling_1791217157184_60nbpo.webp",
+      "cell": {
+        "q": 1,
+        "r": 1
+      },
+      "offset": {
+        "x": 1.000000000000001,
+        "y": 0.9999999999999993
+      },
+      "state": {
+        "imagePath": "atlas-vtt/assets/Quickling_1791217157184_60nbpo.webp",
+        "kind": "character",
+        "name": "Quickling",
+        "size": 1,
+        "showRing": true,
+        "statblockPath": "quickling.md",
+        "difficulty": "CR 1",
+        "layer": 5,
+        "hp": {
+          "current": 10,
+          "max": 10
+        }
+      },
+      "size": 1,
+      "statblockPath": "Enemies & Hazards/quickling.md"
+    }
+  ],
+  "difficulty": "medium",
+  "formation": {
+    "gridType": "square",
+    "pitch": 32.71
+  },
+  "atlasRecord": {
+    "format": 1,
+    "name": "Quickling ambush\\",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailUrl": "app://1a5357a7f7c6591069137889de300301e63e/Users/bartt/Downloads/Incerto%20Haerere/atlas-vtt/assets/encounter-thumbnails/encounter-1791460086448.png?1791460086449",
+    "id": "encounter-1791460086450-53ikp1",
+    "createdAt": 1791460086450,
+    "modifiedAt": 1791460086450,
+    "type": "encounter"
+  }
+}

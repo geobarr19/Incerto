@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Vulture",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-vulture.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Vulture.md",
+    "size": 1.5,
+    "id": "token-e503d685-28f9-4e85-a141-3c10bbee951d",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-vulture-98abc3dc.webp"
+  }
+}

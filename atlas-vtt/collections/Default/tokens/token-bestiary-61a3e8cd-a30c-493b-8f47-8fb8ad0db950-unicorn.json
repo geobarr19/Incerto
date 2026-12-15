@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-unicorn",
+    "name": "Unicorn",
+    "imagePath": "atlas-vtt/assets/Unicorn_1793904621987_a1ukpm.webp",
+    "collection": "Default",
+    "tags": [
+      "Celestials"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Unicorn.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Unicorn_1793904621987_a1ukpm-5c19a769.webp"
+  }
+}

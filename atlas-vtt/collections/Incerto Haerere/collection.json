@@ -1,0 +1,284 @@
+{
+  "format": 1,
+  "uid": "20bb9213-3942-4680-a72e-eb1a635ee090",
+  "version": 1,
+  "tags": {
+    "maps:world": {
+      "id": "world",
+      "name": "world",
+      "group": "maps"
+    },
+    "tokens:player": {
+      "id": "player",
+      "name": "Player",
+      "group": "tokens"
+    },
+    "maps:photo": {
+      "id": "photo",
+      "name": "photo",
+      "group": "maps"
+    },
+    "maps:map": {
+      "id": "map",
+      "name": "map",
+      "group": "maps"
+    },
+    "maps:dungeon": {
+      "id": "dungeon",
+      "name": "dungeon",
+      "group": "maps"
+    },
+    "tokens:class": {
+      "id": "class",
+      "name": "Class",
+      "group": "tokens"
+    },
+    "maps:combat": {
+      "id": "combat",
+      "name": "combat",
+      "group": "maps"
+    },
+    "tokens:undead": {
+      "id": "undead",
+      "name": "Undead",
+      "group": "tokens"
+    }
+  },
+  "settings": {
+    "conditions": [
+      {
+        "id": "dnd5e-blinded",
+        "name": "Blinded",
+        "color": "#475569",
+        "icon": "blindfold",
+        "effect": "blinded"
+      },
+      {
+        "id": "dnd5e-charmed",
+        "name": "Charmed",
+        "color": "#db2777",
+        "icon": "heart"
+      },
+      {
+        "id": "dnd5e-deafened",
+        "name": "Deafened",
+        "color": "#0891b2",
+        "icon": "hearing-disabled"
+      },
+      {
+        "id": "dnd5e-exhaustion",
+        "name": "Exhaustion",
+        "color": "#92400e",
+        "icon": "tired-eye",
+        "valued": true
+      },
+      {
+        "id": "dnd5e-frightened",
+        "name": "Frightened",
+        "color": "#7c3aed",
+        "icon": "terror"
+      },
+      {
+        "id": "dnd5e-grappled",
+        "name": "Grappled",
+        "color": "#ea580c",
+        "icon": "grab"
+      },
+      {
+        "id": "dnd5e-incapacitated",
+        "name": "Incapacitated",
+        "color": "#b91c1c",
+        "icon": "knockout"
+      },
+      {
+        "id": "dnd5e-invisible",
+        "name": "Invisible",
+        "color": "#c7d2fe",
+        "icon": "invisible",
+        "effect": "invisible"
+      },
+      {
+        "id": "dnd5e-paralyzed",
+        "name": "Paralyzed",
+        "color": "#38bdf8",
+        "icon": "frozen-body"
+      },
+      {
+        "id": "dnd5e-petrified",
+        "name": "Petrified",
+        "color": "#78716c",
+        "icon": "stoned-skull"
+      },
+      {
+        "id": "dnd5e-poisoned",
+        "name": "Poisoned",
+        "color": "#16a34a",
+        "icon": "poison"
+      },
+      {
+        "id": "dnd5e-prone",
+        "name": "Prone",
+        "color": "#d97706",
+        "icon": "foot-trip"
+      },
+      {
+        "id": "dnd5e-restrained",
+        "name": "Restrained",
+        "color": "#0d9488",
+        "icon": "imprisoned"
+      },
+      {
+        "id": "dnd5e-stunned",
+        "name": "Stunned",
+        "color": "#facc15",
+        "icon": "knocked-out-stars"
+      },
+      {
+        "id": "dnd5e-unconscious",
+        "name": "Unconscious",
+        "color": "#1e3a8a",
+        "icon": "sleepy"
+      },
+      {
+        "id": "e48ea8eb-9104-4f13-a484-33af653f0de9",
+        "name": "Concentrating",
+        "color": "#d57fd7",
+        "icon": "magic"
+      },
+      {
+        "id": "0daddbc6-8f17-4fd2-ada7-5fa1a263db27",
+        "name": "Possessed",
+        "color": "#98adc8",
+        "icon": "ghost"
+      }
+    ],
+    "gridDefaults": {
+      "unitType": "custom",
+      "unitDistance": 5,
+      "measurementMode": "metric",
+      "diagonalRule": "equidistant",
+      "coneAngle": 53.13,
+      "abstractRangeBands": []
+    },
+    "defaultWidgets": {
+      "hpBar": true,
+      "stressBar": false,
+      "initiativeTracker": true,
+      "timer": true
+    },
+    "resources": [
+      {
+        "key": "hp",
+        "name": "HP",
+        "field": "hp",
+        "direction": "drains",
+        "color": "#22c55e",
+        "defeatedWhenSpent": true,
+        "visibleToPlayers": false,
+        "slot": 0
+      },
+      {
+        "key": "ac",
+        "name": "AC",
+        "field": "ac",
+        "direction": "static",
+        "color": "#f59e0b",
+        "visibleToPlayers": false,
+        "slot": 4
+      }
+    ],
+    "systemPresetId": "builtin:dnd5e",
+    "widgets": {
+      "counter-1791394553481": {
+        "id": "counter-1791394553481",
+        "label": "Day",
+        "icon": "moon",
+        "color": "#ffc107",
+        "scope": "collection",
+        "visible": true,
+        "visibleToPlayers": true,
+        "order": 0,
+        "type": "counter",
+        "value": 6
+      },
+      "counter-1791395932266": {
+        "id": "counter-1791395932266",
+        "label": "Hour of Day",
+        "icon": "hourglass",
+        "color": "#ff5d05",
+        "scope": "collection",
+        "visible": true,
+        "visibleToPlayers": true,
+        "order": 1,
+        "type": "counter",
+        "value": 20
+      }
+    },
+    "customCreatureFilters": [],
+    "hiddenCreatureFilters": [],
+    "lootBases": [
+      "Items/Loot/Loot1.base",
+      "Items/Weapons1/Simple ranged weapons.base",
+      "Items/Weapons3/Martial ranged weapons.base",
+      "Items/Weapons2/Martial melee weapons.base",
+      "Items/mele weapons/Simple melee weapons.base",
+      "Items/Magic items/Magic items.base",
+      "Items/Foreshadow loot/Foreshadow loot.base",
+      "Items/Tools/Tools.base",
+      "Items/Items/Items.base",
+      "Items/Armors/Armor.base",
+      "Items/All items.base"
+    ],
+    "lootCurrency": "GP",
+    "diceSetId": "builtin:d20",
+    "statblockRoles": [
+      {
+        "id": "monster",
+        "name": "Monster",
+        "templateId": "character-sheet-dnd-focwhj"
+      },
+      {
+        "id": "npc",
+        "name": "NPC",
+        "templateId": "character-sheet-dnd-focwhj"
+      },
+      {
+        "id": "character",
+        "name": "Character",
+        "templateId": "character-sheet-dnd-focwhj"
+      }
+    ],
+    "randomTables": [
+      {
+        "path": "Places - Tepest/The Crying River.md",
+        "table": "Crying River Encounters",
+        "index": 0,
+        "kind": "text",
+        "noRepeats": true
+      },
+      {
+        "path": "Rumors.md",
+        "table": "Rumors",
+        "index": 0,
+        "kind": "text"
+      }
+    ],
+    "initiative": {
+      "mode": "turn-order",
+      "roll": "1d20",
+      "modifier": {
+        "field": "initiative"
+      },
+      "modifierFallback": {
+        "field": "stats.1",
+        "abilityScore": true
+      },
+      "firstSide": "players",
+      "rollHitPoints": true
+    },
+    "party": []
+  },
+  "createdAt": 1791055281615,
+  "modifiedAt": 1796507297286,
+  "publisherId": "137599a6-6e7f-431e-9f37-a1bd389bec14"
+}

@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "name": "Chill adventuring",
+  "fadeSeconds": 4,
+  "music": {
+    "tracks": [
+      "sound-14f6t28nxmq"
+    ],
+    "shuffle": false,
+    "levelDb": 0,
+    "repeat": "one",
+    "reverb": 0.75
+  },
+  "layers": [
+    {
+      "sound": "sound-2fbw9wspnlr",
+      "levelDb": 0,
+      "reverb": 0.74
+    }
+  ],
+  "room": "hall",
+  "id": "mood-1793907268335-4mdwn4",
+  "order": 0,
+  "tone": "gules"
+}

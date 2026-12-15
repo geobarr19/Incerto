@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "name": "Emotional Fight",
+  "fadeSeconds": 4,
+  "music": {
+    "tracks": [
+      "sound-1i4xcfyg1bn"
+    ],
+    "shuffle": false,
+    "levelDb": 0,
+    "reverb": 1
+  },
+  "layers": [
+    {
+      "sound": "sound-1plgd3udg4n",
+      "levelDb": -16,
+      "reverb": 1
+    }
+  ],
+  "room": "hall",
+  "id": "mood-1795340679958-a918er",
+  "order": 4,
+  "icon": "bow-arrow"
+}

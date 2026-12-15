@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Bone Devil",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/bone-devil.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Bone Devil.md",
+    "size": 1.5,
+    "id": "token-1e236ee8-53f1-4e20-9c78-6381f736f18d",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/bone-devil-731dbe6a.webp"
+  }
+}

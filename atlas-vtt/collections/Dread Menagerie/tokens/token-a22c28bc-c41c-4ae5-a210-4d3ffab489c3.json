@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Priest Acolyte",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "humanoid"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/priest-acolyte.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Priest Acolyte.md",
+    "size": 1,
+    "id": "token-a22c28bc-c41c-4ae5-a210-4d3ffab489c3",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/priest-acolyte-773e6534.webp"
+  }
+}

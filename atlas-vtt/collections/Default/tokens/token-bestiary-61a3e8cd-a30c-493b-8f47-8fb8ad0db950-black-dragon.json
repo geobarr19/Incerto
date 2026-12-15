@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-black-dragon",
+    "name": "Black Dragon",
+    "imagePath": "atlas-vtt/assets/Black_Dragon_1793904621353_65pxtn.webp",
+    "collection": "Default",
+    "tags": [
+      "Dragons"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Adult Black Dragon.md",
+    "size": 2,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Black_Dragon_1793904621353_65pxtn-4d53f73b.webp"
+  }
+}

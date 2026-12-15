@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Constrictor Snake",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/constrictor-snake.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Constrictor Snake.md",
+    "size": 1.5,
+    "id": "token-5fde1863-7ee2-45e3-a388-7447e742472c",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/constrictor-snake-66d2e2d4.webp"
+  }
+}

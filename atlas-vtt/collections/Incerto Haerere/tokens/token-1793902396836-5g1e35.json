@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Bogeyman",
+    "imagePath": "atlas-vtt/assets/Bogeyman_1793902396832_y2kqg3.webp",
+    "size": 1,
+    "statblockPath": "Enemies & Hazards/Bogeyman.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Bogeyman_1793902396832_y2kqg3-746d38f9.webp",
+    "id": "token-1793902396836-5g1e35",
+    "createdAt": 1793902396836,
+    "modifiedAt": 1793902410335
+  }
+}

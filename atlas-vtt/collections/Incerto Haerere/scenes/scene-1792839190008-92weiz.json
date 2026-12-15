@@ -1,0 +1,15 @@
+{
+  "mapPath": "atlas-vtt/collections/Incerto Haerere/scenes/forest fight.atlasmap",
+  "atlasRecord": {
+    "format": 1,
+    "type": "scene",
+    "name": "forest fight",
+    "collection": "Incerto Haerere",
+    "tags": [
+      "combat"
+    ],
+    "id": "scene-1792839190008-92weiz",
+    "createdAt": 1792839190008,
+    "modifiedAt": 1792839190008
+  }
+}

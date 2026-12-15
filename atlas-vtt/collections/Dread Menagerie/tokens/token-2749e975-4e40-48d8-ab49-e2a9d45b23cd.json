@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Spider",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-spider.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Spider.md",
+    "size": 1.5,
+    "id": "token-2749e975-4e40-48d8-ab49-e2a9d45b23cd",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-spider-1fa53346.webp"
+  }
+}

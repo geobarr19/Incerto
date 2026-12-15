@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Ghost",
+    "imagePath": "atlas-vtt/assets/Ghost_1796471559982_byoc2t.webp",
+    "size": 1,
+    "statblockPath": "Enemies & Hazards/Ghost.md",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Ghost_1796471559982_byoc2t-f0139b2d.webp",
+    "id": "token-1796471560002-0mna98",
+    "createdAt": 1796471560002,
+    "modifiedAt": 1796471560002
+  }
+}

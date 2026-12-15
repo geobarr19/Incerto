@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Gorgon",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "construct"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/gorgon.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Gorgon.md",
+    "size": 1.5,
+    "id": "token-8a76c0d5-a9de-4242-a205-8b40916f6741",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/gorgon-4a4d6da5.webp"
+  }
+}

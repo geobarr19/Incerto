@@ -1,0 +1,166 @@
+{
+  "state": {
+    "schema": "atlas-vtt",
+    "version": 4,
+    "mapPath": "atlas-vtt/collections/Incerto Haerere/scenes/lake kronov shore.atlasmap",
+    "background": "atlas-vtt/assets/lake_kronov_shore_1791212636657_cvbews.webp",
+    "grid": {
+      "enabled": true,
+      "visible": false,
+      "snapToGrid": true,
+      "type": "square",
+      "size": 70,
+      "offsetX": 0,
+      "offsetY": 0,
+      "opacity": 0.5,
+      "lineType": "solid",
+      "lineWidth": 1,
+      "unitType": "feet",
+      "unitDistance": 5,
+      "measurementType": "units"
+    },
+    "objects": {
+      "tokens": {
+        "tok_1792523439932_38rjr76ja": {
+          "x": 175,
+          "y": 385,
+          "imagePath": "atlas-vtt/assets/Ranger_1791055072094_jrh6px.webp",
+          "kind": "character",
+          "assetId": "token-1791055072094-jchbrj",
+          "showRing": true,
+          "vision": {
+            "enabled": true
+          },
+          "id": "tok_1792523439932_38rjr76ja",
+          "instanceNumber": 1,
+          "layer": 2,
+          "statblockPath": "Characters/Team 2/Valaerion.md",
+          "name": "Valaerion Windsense",
+          "difficulty": "Level 2",
+          "hp": {
+            "current": 20,
+            "max": 20
+          },
+          "statblockResources": {
+            "ac": {
+              "current": 15,
+              "max": 15
+            }
+          }
+        },
+        "tok_1792523439933_p1hp387id": {
+          "x": 315,
+          "y": 315,
+          "imagePath": "atlas-vtt/assets/Warlock_1791055072095_jekp7h.webp",
+          "kind": "character",
+          "assetId": "token-1791055072096-xcex2d",
+          "showRing": true,
+          "vision": {
+            "enabled": true
+          },
+          "id": "tok_1792523439933_p1hp387id",
+          "instanceNumber": 1,
+          "statblockPath": "Characters/Team 2/Cashiya.md",
+          "name": "Cashiya Meere",
+          "difficulty": "Level 2",
+          "hp": {
+            "current": 15,
+            "max": 15
+          },
+          "statblockResources": {
+            "ac": {
+              "current": 13,
+              "max": 13
+            }
+          }
+        },
+        "tok_1792523439933_pfts2yle0": {
+          "x": 385,
+          "y": 385,
+          "imagePath": "atlas-vtt/assets/Lokeros_1792245823175_xwl43j.webp",
+          "kind": "character",
+          "assetId": "token-1792245823187-21uu0n",
+          "size": 1,
+          "showRing": true,
+          "vision": {
+            "enabled": true
+          },
+          "id": "tok_1792523439933_pfts2yle0",
+          "instanceNumber": 1,
+          "layer": 3,
+          "conditions": [
+            "dnd5e-poisoned"
+          ],
+          "statblockPath": "Characters/Team 2/Lokeros.md",
+          "name": "Lokeros",
+          "difficulty": "Level 2",
+          "hp": {
+            "current": 20,
+            "max": 20
+          },
+          "statblockResources": {
+            "ac": {
+              "current": 18,
+              "max": 18
+            }
+          }
+        }
+      },
+      "fog": {},
+      "pins": {},
+      "texts": {},
+      "drawings": {},
+      "walls": {},
+      "lights": {},
+      "audios": {}
+    },
+    "camera": {
+      "x": 0,
+      "y": 0,
+      "scale": 1
+    },
+    "widgetValues": {},
+    "widgetSettings": {
+      "widgets": {},
+      "globalVisible": true,
+      "position": "top",
+      "scale": 1
+    },
+    "dmNotePath": null,
+    "tokenSettings": {
+      "showNameplates": false,
+      "hiddenResources": [
+        "stress"
+      ],
+      "showInstanceBadges": true,
+      "tokenRingSize": 1,
+      "showHPBars": true,
+      "showStressBars": false
+    },
+    "initiative": {
+      "entries": [],
+      "currentIndex": -1,
+      "round": 0,
+      "isActive": false,
+      "config": {
+        "autoSort": true
+      }
+    },
+    "initiativeTrackerOpen": false,
+    "diceLog": [],
+    "pinnedNotePreviews": {},
+    "lootRoller": {
+      "open": false,
+      "disabledViews": [],
+      "excludedRarities": [],
+      "count": 1,
+      "pane": "results"
+    },
+    "lighting": {
+      "enabled": false,
+      "ambient": 0.1
+    },
+    "exploredMask": null
+  },
+  "version": 4
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Pegasus",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "celestial"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/pegasus.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Pegasus.md",
+    "size": 1.5,
+    "id": "token-87784b20-180b-4270-ab91-9c9fc457e62c",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/pegasus-3caab6af.webp"
+  }
+}

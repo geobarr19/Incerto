@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-phoenix",
+    "name": "Phoenix",
+    "imagePath": "atlas-vtt/assets/Phoenix_1793904621777_508l33.webp",
+    "collection": "Default",
+    "tags": [
+      "Celestials"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Phoenix.md",
+    "size": 1.5,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Phoenix_1793904621777_508l33-9da5bc89.webp"
+  }
+}

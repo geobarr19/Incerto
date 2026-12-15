@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Eye Minion",
+    "imagePath": "atlas-vtt/assets/Eye_Minion_1791896696479_q2ggqa.webp",
+    "size": 1,
+    "statblockPath": "Enemies & Hazards/Eye minion.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Eye_Minion_1791896696479_q2ggqa-bdb72111.webp",
+    "id": "token-1791896696485-ar04u9",
+    "createdAt": 1791896696485,
+    "modifiedAt": 1791896696485
+  }
+}

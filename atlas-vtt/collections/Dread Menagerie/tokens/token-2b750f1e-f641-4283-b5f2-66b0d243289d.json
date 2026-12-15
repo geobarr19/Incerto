@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Roper",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "aberration"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/roper.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Roper.md",
+    "size": 1.5,
+    "id": "token-2b750f1e-f641-4283-b5f2-66b0d243289d",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/roper-27ab2aa5.webp"
+  }
+}

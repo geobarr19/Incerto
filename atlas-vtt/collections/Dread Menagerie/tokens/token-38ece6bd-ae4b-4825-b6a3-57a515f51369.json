@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Oni",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/oni.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Oni.md",
+    "size": 1.5,
+    "id": "token-38ece6bd-ae4b-4825-b6a3-57a515f51369",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/oni-b4ba9e57.webp"
+  }
+}

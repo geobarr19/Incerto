@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-1795887662169-mqptd0",
+    "name": "Cleric",
+    "imagePath": "atlas-vtt/assets/Cleric_1793904621311_c2obn9-2.webp",
+    "collection": "Incerto Haerere",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1795887662214,
+    "modifiedAt": 1795887743243,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Cleric_1793904621311_c2obn9-873145a0-2.webp",
+    "playerCharacter": true,
+    "statblockPath": "Characters/SoKaiL's.md"
+  }
+}

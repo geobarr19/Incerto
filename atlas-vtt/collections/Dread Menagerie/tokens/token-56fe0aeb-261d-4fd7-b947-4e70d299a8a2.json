@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Imp",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/imp.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Imp.md",
+    "size": 1,
+    "id": "token-56fe0aeb-261d-4fd7-b947-4e70d299a8a2",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/imp-441998c5.webp"
+  }
+}

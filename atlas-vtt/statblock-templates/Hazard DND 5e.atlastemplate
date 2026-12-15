@@ -1,0 +1,104 @@
+{
+  "format": "atlas-statblock-template",
+  "version": 1,
+  "id": "hazard-dnd-5e-b7z89o",
+  "derivedFrom": {
+    "templateId": "builtin:generic-hazard",
+    "revision": 2
+  },
+  "fields": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "text"
+    },
+    {
+      "key": "image",
+      "label": "Portrait",
+      "type": "image"
+    },
+    {
+      "key": "type",
+      "label": "Kind",
+      "type": "text",
+      "meaning": "creature-type"
+    },
+    {
+      "key": "level",
+      "label": "Level",
+      "type": "rating",
+      "meaning": "rating"
+    },
+    {
+      "key": "difficulty",
+      "label": "DC",
+      "type": "number"
+    },
+    {
+      "key": "trigger",
+      "label": "Trigger",
+      "type": "text"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "markdown"
+    },
+    {
+      "key": "effects",
+      "label": "Effects",
+      "type": "entries",
+      "prompt": "Add an effect"
+    },
+    {
+      "key": "countermeasures",
+      "label": "Countermeasures",
+      "type": "text"
+    },
+    {
+      "key": "hp",
+      "label": "HP",
+      "type": "number",
+      "meaning": "hit-points"
+    }
+  ],
+  "header": {
+    "hidden": [
+      "hp"
+    ]
+  },
+  "layout": {
+    "maxColumns": 2,
+    "columnWidth": 22,
+    "blocks": [
+      {
+        "id": "ghdiffic",
+        "type": "stat",
+        "field": "difficulty",
+        "look": "run-in"
+      },
+      {
+        "id": "ghtrigge",
+        "type": "stat",
+        "field": "trigger",
+        "look": "run-in"
+      },
+      {
+        "id": "gheffect",
+        "type": "entries",
+        "field": "effects",
+        "heading": "Effects",
+        "addLabel": "Add effect"
+      },
+      {
+        "id": "ghcounte",
+        "type": "stat",
+        "field": "countermeasures",
+        "look": "run-in"
+      }
+    ]
+  },
+  "sample": {
+    "name": "Hazard name"
+  }
+}

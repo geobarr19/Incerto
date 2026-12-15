@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Jackal",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/jackal.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Jackal.md",
+    "size": 1,
+    "id": "token-2d185f03-ed61-4f96-8893-c9baa4b0e7aa",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/jackal-7d3e4aeb.webp"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "sound-1wcbvemn9mt",
+  "name": "Juggernaut",
+  "tags": [],
+  "createdAt": 1797266199918,
+  "modifiedAt": 1797266339173,
+  "audioPath": "atlas-sound:music/Scott Buckley/Battle and glory/Instrumental/Juggernaut.opus",
+  "audioSize": 2695119,
+  "kind": "music",
+  "loop": {
+    "startFrame": 28234,
+    "endFrame": 2401586
+  }
+}

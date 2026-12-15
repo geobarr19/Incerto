@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Badger",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-badger.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Badger.md",
+    "size": 1,
+    "id": "token-a968aa3b-8ee4-41af-b917-f5f936bc1a11",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-badger-deefc8d0.webp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Hell Hound",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "fiend"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/hell-hound.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Hell Hound.md",
+    "size": 1,
+    "id": "token-7d333071-4d8e-43a1-8ca3-33c3e9f70146",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/hell-hound-d3733399.webp"
+  }
+}

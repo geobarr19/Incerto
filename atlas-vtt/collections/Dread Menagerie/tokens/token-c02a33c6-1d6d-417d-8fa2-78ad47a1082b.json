@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Giant Boar",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/giant-boar.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Giant Boar.md",
+    "size": 1.5,
+    "id": "token-c02a33c6-1d6d-417d-8fa2-78ad47a1082b",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/giant-boar-91a09335.webp"
+  }
+}

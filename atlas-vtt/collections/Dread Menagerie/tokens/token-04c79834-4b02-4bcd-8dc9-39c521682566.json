@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Draft Horse",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/draft-horse.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Draft Horse.md",
+    "size": 1.5,
+    "id": "token-04c79834-4b02-4bcd-8dc9-39c521682566",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/draft-horse-257bdf7e.webp"
+  }
+}

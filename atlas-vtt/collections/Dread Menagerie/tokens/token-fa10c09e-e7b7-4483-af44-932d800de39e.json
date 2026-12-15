@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Werewolf",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/werewolf.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Werewolf.md",
+    "size": 1,
+    "id": "token-fa10c09e-e7b7-4483-af44-932d800de39e",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/werewolf-2b9e34fa.webp"
+  }
+}

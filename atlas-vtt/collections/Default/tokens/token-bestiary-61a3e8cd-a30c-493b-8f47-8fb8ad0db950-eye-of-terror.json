@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-eye-of-terror",
+    "name": "Eye of Terror",
+    "imagePath": "atlas-vtt/assets/Eye_of_Terror_1793904621500_gb3jtk.webp",
+    "collection": "Default",
+    "tags": [
+      "Aberrations"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Eye of Terror.md",
+    "size": 1,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Eye_of_Terror_1793904621500_gb3jtk-a709c006.webp"
+  }
+}

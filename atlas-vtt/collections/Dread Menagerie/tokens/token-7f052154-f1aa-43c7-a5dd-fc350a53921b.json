@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Octopus",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/octopus.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Octopus.md",
+    "size": 1,
+    "id": "token-7f052154-f1aa-43c7-a5dd-fc350a53921b",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/octopus-1fbbeaf4.webp"
+  }
+}

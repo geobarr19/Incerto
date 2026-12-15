@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Talentale",
+    "imagePath": "atlas-vtt/assets/Talentale_1791218914447_uqol3e.webp",
+    "size": 1,
+    "statblockPath": "Enemies & Hazards/Talentale.md",
+    "collection": "Incerto Haerere",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Talentale_1791218914447_uqol3e-c5153309.webp",
+    "id": "token-1791218914451-7zh5tc",
+    "createdAt": 1791218914451,
+    "modifiedAt": 1791219044351
+  }
+}

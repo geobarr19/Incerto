@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "campaignId": "4ae787ca-8ce3-49bf-9204-7761372e4345",
+  "players": {
+    "5xx757v5rzlokknfa5oq": {
+      "name": "Valaerion",
+      "code": "243708",
+      "characters": [
+        "token-1791055072094-jchbrj"
+      ],
+      "addedAt": 1795364864836
+    },
+    "wa5vblhxchlzuncdu35a": {
+      "name": "Lokeros",
+      "code": "155406",
+      "characters": [
+        "token-1792245823187-21uu0n"
+      ],
+      "addedAt": 1795364866167
+    },
+    "3rzg4fuzxludl6qy6zda": {
+      "name": "Cashiya",
+      "code": "677885",
+      "characters": [
+        "token-1791055072096-xcex2d"
+      ],
+      "addedAt": 1796068709664
+    }
+  },
+  "link": "vt5berqguvkjew23swlwvrhkye",
+  "playerTokens": {
+    "atlas-vtt/collections/Incerto Haerere/scenes/Tepest (team 2).atlasmap": {
+      "tok_1792251297386_znsph664m": true,
+      "tok_1792751171216_hkmn578zf": true,
+      "tok_1792761729654_5ftfwle9c": true,
+      "tok_1792761729654_b0z9lurow": true,
+      "tok_1792844412417_bdb1npggd": true,
+      "tok_1792957396047_tkz0hm2yn": true,
+      "tok_1795032691149_z38hh1lzw": true,
+      "tok_1795032721268_vm8nken7w": true,
+      "tok_1795032758868_l0ys5141k": true,
+      "tok_1795342525317_srzmosfu2": true,
+      "tok_1795365217113_z7ol6g7am": true,
+      "tok_1795365217113_e9l8rat34": true,
+      "tok_1795365235029_d4epiuvx8": true,
+      "tok_1795380308038_q4zvgdi8n": true,
+      "tok_1795380308038_7mibn8z8i": true,
+      "tok_1795380308038_36yamih37": true
+    },
+    "atlas-vtt/collections/Incerto Haerere/scenes/Small Cave.atlasmap": {
+      "tok_1792780594403_9on75ei4k": true
+    },
+    "atlas-vtt/collections/Incerto Haerere/scenes/Forest dungeon.atlasmap": {
+      "tok_1793102700982_c3omf4w6b": true,
+      "tok_1793185315228_nte6zojle": true
+    },
+    "atlas-vtt/collections/Incerto Haerere/scenes/Weeping Woods 2.atlasmap": {
+      "tok_1794063291750_n0ofafbzm": true
+    }
+  }
+}

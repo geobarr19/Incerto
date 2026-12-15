@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Darkmantle",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "aberration"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/darkmantle.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Darkmantle.md",
+    "size": 1,
+    "id": "token-a67385c2-7111-410e-9e9d-860f72fca818",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/darkmantle-48291f6c.webp"
+  }
+}

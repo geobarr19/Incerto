@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Griffon",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/griffon.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Griffon.md",
+    "size": 1.5,
+    "id": "token-c345980c-f141-491f-91c7-7991a2ed6519",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/griffon-db72bf28.webp"
+  }
+}

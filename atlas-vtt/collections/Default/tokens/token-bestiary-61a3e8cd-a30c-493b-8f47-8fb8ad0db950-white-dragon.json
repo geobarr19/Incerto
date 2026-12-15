@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-61a3e8cd-a30c-493b-8f47-8fb8ad0db950-white-dragon",
+    "name": "White Dragon",
+    "imagePath": "atlas-vtt/assets/White_Dragon_1793904622029_h1ttdj.webp",
+    "collection": "Default",
+    "tags": [
+      "Dragons"
+    ],
+    "showRing": true,
+    "statblockPath": "atlas-vtt/collections/Default/statblocks/Adult White Dragon.md",
+    "size": 2,
+    "type": "token",
+    "createdAt": 1793904622060,
+    "modifiedAt": 1793904622060,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/White_Dragon_1793904622029_h1ttdj-1a6e8d2c.webp"
+  }
+}

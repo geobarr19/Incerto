@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "id": "sound-2gi0aun7s7g",
+  "name": "Inquisition",
+  "tags": [],
+  "createdAt": 1793905456872,
+  "modifiedAt": 1795340608560,
+  "audioPath": "atlas-sound:music/Inquisition.opus",
+  "audioSize": 2721449,
+  "kind": "music"
+}

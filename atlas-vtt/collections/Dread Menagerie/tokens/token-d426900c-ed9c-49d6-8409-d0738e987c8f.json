@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Ape",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "beast"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/ape.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Ape.md",
+    "size": 1,
+    "id": "token-d426900c-ed9c-49d6-8409-d0738e987c8f",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/ape-8003bf97.webp"
+  }
+}

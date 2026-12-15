@@ -1,0 +1,19 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "name": "Bulette",
+    "collection": "Dread Menagerie",
+    "tags": [
+      "monstrosity"
+    ],
+    "imagePath": "atlas-vtt/collections/Dread Menagerie/tokens/bulette.webp",
+    "statblockPath": "atlas-vtt/collections/Dread Menagerie/statblocks/Bulette.md",
+    "size": 1.5,
+    "id": "token-e98ca994-071b-4037-ac94-dbeaeadb54f1",
+    "createdAt": 1792179176375,
+    "modifiedAt": 1792179176375,
+    "showRing": false,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/bulette-bdbcb324.webp"
+  }
+}

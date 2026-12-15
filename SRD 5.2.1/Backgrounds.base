@@ -1,0 +1,14 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("SRD 5.2.1/backgrounds")
+views:
+  - type: table
+    name: All Backgrounds
+    order:
+      - file.name
+      - origin_feat
+      - abilities
+      - edition
+      - source
+    indentProperties: false
